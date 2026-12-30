@@ -37,7 +37,7 @@ window.SITE = {
   preferredName: "Sam",
   domain: "hasamuelsarang.github.io",
   headline: "Accounting & AIS student at Rutgers Business School. Incoming PwC Tax intern.",
-  location: "New Brunswick, NJ",
+  location: "Hillsborough and New Brunswick, NJ",
   email: "hasamuelsarang@gmail.com",
   phone: "(740) 331-0590",
   linkedin: "https://www.linkedin.com/in/hasamuelsarang/",
@@ -108,7 +108,8 @@ window.SITE = {
   ],
   activities: ["Rutgers Road to CPA", "Accounting Association", "Student Orientation Leader", "ENGin Ambassador and Mentor"],
 
-  // Hobbies with photos open galleries; the music receipt opens the playlist.
+  // Hobbies with photos open galleries, the music receipt opens the playlist, and the soccer receipt opens the transfer desk.
+  // "transfer" is the made-up deal it starts with, in millions of dollars. Fees are multiples of 30 so every split comes out even.
   hobbies: [
     { id: "travel", title: "International Travel", photos: [
       { src: "photos/travel-2.png", caption: "Among the torii gates" },
@@ -127,9 +128,13 @@ window.SITE = {
       { src: "photos/animation-3.jpg", caption: "Kiki’s Delivery Service in concert" },
       { src: "photos/animation-8.jpg", caption: "The Wind Rises in concert" }
     ] },
-    { id: "music", title: "Hip-Hop & K-Pop" },
-    { id: "lifting", title: "Strength Training" }
+    { id: "music", title: "Hip-Hop, K-Pop & House" },
+    { id: "soccer", title: "Soccer", transfer: { fees: [30, 60, 90, 120], fee: 60, years: 5, sold: 3, price: 40 } },
+    { id: "lifting", title: "Weightlifting" }
   ],
+
+  // Worded as on the resume. Prints in the resume ledger.
+  interests: "Soccer, Weightlifting, Traveling in Asia, Cooking East Asian Food, Anime, Hip-Hop, K-Pop, and House Music",
 
   playlist: [
     { song: "ETA", artist: "NewJeans", genre: "K-Pop", cover: "photos/cat-6.png", url: "https://music.apple.com/us/song/1695951900" },
@@ -382,7 +387,7 @@ main{min-height:60vh}
 .obj:hover .hint,.obj:focus-visible .hint{opacity:1;transform:none}
 .art{position:relative;height:84px;width:100%;display:grid;place-items:center}
 /* ledger book */
-.book{width:66px;height:82px;background:var(--ledger);border-radius:3px 6px 6px 3px;position:relative;box-shadow:inset 6px 0 0 rgba(0,0,0,.22),3px 3px 0 var(--paper-2),5px 5px 0 rgba(0,0,0,.15)}
+.book{width:66px;height:82px;background:var(--ledger-fill);border-radius:3px 6px 6px 3px;position:relative;box-shadow:inset 6px 0 0 rgba(0,0,0,.22),3px 3px 0 var(--paper-2),5px 5px 0 rgba(0,0,0,.15)}
 .book::before{content:"";position:absolute;left:12px;right:6px;top:12px;height:18px;border:1.5px solid var(--gold)}
 .book::after{content:"S·H";position:absolute;left:12px;right:6px;top:15px;text-align:center;font:600 .55rem/1 var(--f-mono);color:var(--gold);letter-spacing:.1em}
 .book i{position:absolute;left:12px;right:6px;bottom:12px;height:3px;background:var(--gold);opacity:.7}
@@ -486,7 +491,7 @@ main{min-height:60vh}
 .also b{color:var(--ink)}
 
 /* ---------- Hobby receipts on a spike ---------- */
-.receipts{display:flex;gap:18px;overflow-x:auto;padding:18px 4px 26px;scroll-snap-type:x mandatory}
+.receipts{display:flex;gap:16px;overflow-x:auto;padding:18px 4px 26px;scroll-snap-type:x mandatory}
 .rcpt{flex:0 0 200px;scroll-snap-align:start;border:none;background:var(--paper);padding:18px 16px 26px;font:500 .74rem/1.55 var(--f-mono);text-align:left;color:var(--ink);
   box-shadow:var(--shadow);transition:transform .25s;
   -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 8px repeat-x;
@@ -495,12 +500,17 @@ main{min-height:60vh}
 .rcpt:nth-child(even){transform:rotate(1.2deg) translateY(8px)}
 button.rcpt{cursor:pointer}
 button.rcpt:hover,.rcpt:focus-visible{transform:translateY(-6px) rotate(0)}
-.rcpt .shop{display:block;text-align:center;font:400 1.05rem/1.2 var(--f-display);margin-bottom:6px}
+.rcpt .shop{display:grid;place-items:center;min-height:2.4em;text-align:center;font:400 1.05rem/1.2 var(--f-display);margin-bottom:6px;text-wrap:balance}
 .rcpt .hr{display:block;border-top:1.5px dashed var(--ink-soft);margin:8px 0}
 .rcpt .ln{display:flex;justify-content:space-between;gap:6px}
 .rcpt .thanks{display:block;text-align:center;margin-top:8px;color:var(--carbon);font-weight:600}
 .rcpt .pic{height:60px;margin:6px 0;display:grid;place-items:center;color:var(--ledger)}
 .rcpt .pic svg{width:56px;height:56px}
+.nw{white-space:nowrap}
+div.rcpt .thanks{color:var(--ink-soft)}
+/* Phones scroll the receipts sideways. Tablets get two rows of three, and wide screens one row. */
+@media (min-width:640px) and (max-width:1079px){.receipts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px;overflow:visible}}
+@media (min-width:1080px){.receipts{overflow:visible}.rcpt{flex:1 1 0;min-width:0}}
 
 /* ---------- Contact: remittance slip ---------- */
 .remit{position:relative;margin-block:60px 20px;background:var(--paper);box-shadow:var(--shadow);border-top:2px dashed var(--ink-soft)}
@@ -528,10 +538,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{border:1.5px solid var(--ink-soft);background:transparent;border-radius:999px;padding:6px 12px;font:600 .74rem/1 var(--f-mono);cursor:pointer;color:var(--ink-soft)}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--desk)}
+.chip[disabled]{opacity:.35;cursor:default}
 .wp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
 .wp{position:relative;background:var(--paper);box-shadow:var(--shadow);padding:0 0 18px}
 .wp-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:16px 18px 12px;background:var(--paper);border-bottom:2px solid var(--ledger)}
 .wp-top h2{margin-top:7px;font-size:1.25rem}
+.wp-top .src span{display:inline-block}
 .wp-top .src{font:500 .72rem/1.4 var(--f-mono);color:var(--ink-soft);margin-top:4px}
 .wpref{align-self:start;font:600 .9rem/1 var(--f-mono);color:var(--red);border:2px solid var(--red);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;transform:rotate(-8deg)}
 .wp ul{list-style:none;margin:0;padding:4px 18px 0;display:grid;background:linear-gradient(transparent 27px,var(--rule) 27px) 0 4px/100% 28px}
@@ -765,6 +777,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .doc.report h4{margin-top:10px;padding-right:150px}
 @media (max-width:560px){.doc.report .rubber{position:static;display:inline-block;margin-bottom:14px}.doc.report h4{padding-right:0}}
 .nb-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+/* transfer desk */
+.transfer .lead{margin-top:10px;max-width:60ch;color:var(--ink-soft)}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin-top:18px}
+.terms .k{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;font:600 .68rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.terms output{color:var(--ink);letter-spacing:0;text-transform:none;font-size:.84rem}
+.terms .opts{display:flex;flex-wrap:wrap;gap:6px}
+.terms .chip{min-width:40px;min-height:32px}
+.terms input{display:block;width:100%;height:32px;margin:0;accent-color:var(--ledger);cursor:pointer}
+.transfer th+th,.transfer td+td{text-align:right}
+.transfer td+td{font:500 .86rem/1.5 var(--f-mono)}
+.transfer td{padding:7px 8px}
+.transfer .sale td{border-bottom-style:dotted}
+.transfer .sale:first-child td{border-top:2px solid var(--ink)}
+.transfer .net td{border-top:1px solid var(--ink);border-bottom:4px double var(--ink);font-weight:700}
+.verdict{display:flex;align-items:center;gap:20px;margin-top:18px}
+.verdict p{flex:1;max-width:56ch}
+.verdict .rubber{position:static;flex:none;transform:rotate(-6deg)}
+.transfer .fine{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font:500 .74rem/1.6 var(--f-mono);color:var(--ink-soft)}
+@media (max-width:560px){.terms{grid-template-columns:minmax(0,1fr)}.verdict{flex-direction:column;align-items:flex-start;gap:14px}}
 /* resume notebook */
 .nb{background:var(--paper);box-shadow:var(--shadow);border-left:22px solid var(--ledger);padding:22px 22px 22px 26px;min-height:380px;
   background-image:linear-gradient(90deg,transparent 0 30px,color-mix(in srgb,var(--red) 40%,transparent) 30px 31px,transparent 31px),linear-gradient(var(--rule) 1px,transparent 1px);background-size:100% 100%,100% 30px;background-position:-26px 0,0 58px}
@@ -910,7 +941,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
       </div>
 
       <div class="section" id="hobbies">
-        <div class="section-head"><h2>Off the books</h2><p>Photos from my travels, kitchen, and a Studio Ghibli concert, plus six favorites from my playlist.</p></div>
+        <div class="section-head"><h2>Off the books</h2><p>Photos from my travels, kitchen, and a Studio Ghibli concert, six favorites from my playlist, and a soccer transfer to run through the books.</p></div>
         <div class="receipts" id="receipts"></div>
       </div>
     </div>
@@ -1057,6 +1088,7 @@ var vouchGroups = [
   {label:"Campus involvement", go:"involvement", keys:S.involvement.map(function(x){return "inv-"+x.id})},
   {label:"Photo receipts", go:"hobbies", keys:S.hobbies.filter(function(h){return h.photos && h.photos.length}).map(function(h){return "hob-"+h.id})},
   {label:"Playlist", go:"hobbies", keys:["playlist"]},
+  {label:"Transfer desk", go:"hobbies", keys:["transfer"]},
   {label:"Resume ledger", go:"home", keys:["resume"]},
   {label:"Practice reconciliation", go:"practice", keys:["recon"]},
   {label:"Travel map", go:"travel", keys:["map"]},
@@ -1187,6 +1219,7 @@ var hobbyIcons = {
   travel:'<svg viewBox="0 0 60 60"><rect x="12" y="8" width="36" height="46" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="28" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M21 28h18M30 19c4 5 4 13 0 18M30 19c-4 5-4 13 0 18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 45h20" stroke="currentColor" stroke-width="3"/></svg>',
   food:'<svg viewBox="0 0 60 60"><path d="M8 32h44a22 18 0 0 1-44 0z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 8l22 20M22 6l18 22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M20 52h20" stroke="currentColor" stroke-width="3"/></svg>',
   lifting:'<svg viewBox="0 0 60 60"><path d="M14 30h32" stroke="currentColor" stroke-width="4"/><rect x="6" y="18" width="8" height="24" rx="2" fill="currentColor"/><rect x="46" y="18" width="8" height="24" rx="2" fill="currentColor"/><rect x="1" y="23" width="5" height="14" rx="2" fill="currentColor"/><rect x="54" y="23" width="5" height="14" rx="2" fill="currentColor"/></svg>',
+  soccer:'<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 20l9.5 6.9-3.6 11.2H24.1l-3.6-11.2z" fill="currentColor"/><path d="M30 20V7M39.5 26.9l12.4-4M35.9 38.1l7.6 10.5M24.1 38.1l-7.6 10.5M20.5 26.9l-12.4-4" stroke="currentColor" stroke-width="2.5"/></svg>',
   music:'<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="30" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".6"/><circle cx="30" cy="30" r="6" fill="currentColor"/></svg>',
   anime:'<svg viewBox="0 0 60 60"><rect x="8" y="12" width="44" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M25 21l12 7-12 7z" fill="currentColor"/><path d="M22 52l8-8 8 8" fill="none" stroke="currentColor" stroke-width="3"/></svg>'
 };
@@ -1194,9 +1227,11 @@ function renderReceipts(){
   $("#receipts").innerHTML = S.hobbies.map(function(h,i){
     var n = (h.photos||[]).length;
     var music = h.id==="music";
-    var contents = '<span class="shop">'+esc(h.title)+'</span><span class="pic" aria-hidden="true">'+(hobbyIcons[h.id]||hobbyIcons.music)+'</span><span class="hr"></span>';
+    var contents = '<span class="shop"><span>'+esc(h.title).replace(/[^\s,]+-[^\s,]+/g,'<span class="nw">$&</span>')+'</span></span><span class="pic" aria-hidden="true">'+(hobbyIcons[h.id]||hobbyIcons.music)+'</span><span class="hr"></span>';
     if(music) return '<button class="rcpt" type="button" data-act="playlist">'+contents+
       '<span class="ln"><span>TRACKS</span><span class="tnum">'+S.playlist.length+'</span></span><span class="thanks">OPEN PLAYLIST →</span></button>';
+    if(h.transfer) return '<button class="rcpt" type="button" data-act="transfer">'+contents+
+      '<span class="ln"><span>SAMPLE DEAL</span><span class="tnum">1</span></span><span class="thanks">SIGN A STRIKER →</span></button>';
     if(!n) return '<div class="rcpt">'+contents+'<span class="thanks">INTEREST</span></div>';
     return '<button class="rcpt" type="button" data-hob="'+i+'">'+contents+
       '<span class="ln"><span>PHOTOS</span><span class="tnum">'+n+'</span></span><span class="thanks">VIEW PHOTOS →</span></button>';
@@ -1227,7 +1262,7 @@ function resumePages(){
     {title:"Ledger · Education", key:"resume", html:'<div class="nb"><h4>Education</h4><div class="entry"><b>'+esc(E.school)+'</b><span>'+esc(E.place)+'</span><ul><li>'+esc(E.degree)+', expected '+esc(E.expected)+'</li><li>Minor in '+esc(E.minor)+'</li><li>GPA '+esc(E.gpa)+'</li><li>'+esc(E.cpa)+'</li><li>Honors: '+S.honors.map(esc).join(", ")+'</li><li>Coursework: '+S.coursework.map(function(c){return esc(c.name)+(c.when?" ("+esc(c.when)+")":"")}).join(", ")+'</li></ul></div></div>'+pdf},
     {title:"Ledger · Experience", key:"resume", html:'<div class="nb"><h4>Professional experience</h4>'+S.experience.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(roleLabel(x))+' · '+esc(x.place)+' · '+esc(x.dates)+'</span>'+(x.bullets.length?'<ul>'+x.bullets.map(function(b){return "<li>"+esc(b.text)+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div>'+pdf},
     {title:"Ledger · Leadership", key:"resume", html:'<div class="nb"><h4>Leadership experience</h4>'+S.involvement.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(x.role)+' · '+esc(x.dates)+'</span><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>'+pdf},
-    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; interests</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+S.hobbies.map(function(h){return esc(h.title)}).join(", ")+'</li></ul></div></div>'+pdf}
+    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; interests</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+esc(S.interests)+'</li></ul></div></div>'+pdf}
   ];
 }
 function playlistPage(){
@@ -1244,6 +1279,7 @@ document.addEventListener("click", function(e){
     var a = o.dataset.act;
     if(a==="resume") openModal(resumePages(),0);
     else if(a==="playlist") openModal([playlistPage()],0);
+    else if(a==="transfer") openTransfer();
     else location.hash = a;
     return;
   }
@@ -1251,6 +1287,67 @@ document.addEventListener("click", function(e){
 });
 $("#openResume").addEventListener("click", function(){ openModal(resumePages(),0) });
 $("#goJournal").addEventListener("click", function(e){ e.preventDefault(); $("#journal").scrollIntoView({behavior: reduce?"auto":"smooth"}) });
+
+/* ---------- Transfer desk ----------
+   How a soccer club books a player: the fee becomes an asset, an equal share of it is charged each contract year, and a
+   sale is measured against what is left. All figures are in millions of dollars. */
+var deal = null, maxYears = 5;
+function money(n){ return "$"+(n%1 ? n.toFixed(1) : n)+"M"; }
+function ledgerFigure(n){ return n<0 ? "("+Math.abs(n).toFixed(1)+")" : n.toFixed(1); }
+function dealResult(d){
+  var yearly = d.fee/d.years, charged = yearly*d.sold, left = d.fee-charged;
+  return {yearly:yearly, charged:charged, left:left, profit:d.price-left};
+}
+function dealNote(d, r){
+  if(r.profit<0) return "The player sold for less than the "+money(r.left)+" still on the books, so the club reports a "+money(-r.profit)+" loss.";
+  if(r.profit===0) return "The sale price matches what was left on the books, so the club reports no profit and no loss.";
+  if(d.price<d.fee) return "The club got back "+money(d.fee-d.price)+" less than it paid and still reports a "+money(r.profit)+" profit, because "+money(r.charged)+" of the fee was already charged to earlier years.";
+  if(d.price===d.fee) return "The club only got its money back, yet it reports a "+money(r.profit)+" profit. That is the earlier charges coming back.";
+  return "Only "+money(d.price-d.fee)+" of the "+money(r.profit)+" profit is money above the original fee. The other "+money(r.charged)+" is earlier charges coming back.";
+}
+function openTransfer(){
+  var t = S.hobbies.filter(function(h){return h.transfer})[0].transfer, years = [], sales = [];
+  deal = {fee:t.fee, years:t.years, sold:t.sold, price:t.price};
+  for(var y=1;y<=maxYears;y++){ if(y>1) years.push(y); if(y<maxYears) sales.push(y); }
+  var group = function(term, label, values, show){
+    return '<div role="group" aria-label="'+label+'"><span class="k" aria-hidden="true">'+label+'</span><div class="opts">'+values.map(function(v){
+      return '<button class="chip" type="button" data-term="'+term+'" data-value="'+v+'">'+show(v)+'</button>' }).join("")+'</div></div>';
+  };
+  var plain = function(v){return v};
+  openModal([{title:"Transfer desk", key:"transfer", html:'<div class="doc transfer"><p class="eyebrow">Player registration</p><h4>Sign a striker</h4>'+
+    '<p class="lead">To a fan, a transfer fee is the price of a player. To the club\'s accountant, it buys an asset that gets used up a little each year of the contract. Change this made-up deal and see what the books say.</p>'+
+    '<div class="terms">'+group("fee","Transfer fee",t.fees,money)+group("years","Contract, in years",years,plain)+group("sold","Sold after, in years",sales,plain)+
+    '<div><label class="k" for="dealPrice"><span>Sale price</span><output id="dealPriceOut" for="dealPrice"></output></label><input type="range" id="dealPrice" min="0" max="150" step="5"></div></div>'+
+    '<table><thead><tr><th>$ in millions</th><th>Charged</th><th>Left on books</th></tr></thead><tbody id="dealYears"></tbody><tbody id="dealSale"></tbody></table>'+
+    '<div class="verdict"><p id="dealNote" role="status"></p><span class="rubber" id="dealStamp" aria-hidden="true"></span></div>'+
+    '<p class="fine"><span id="dealTie"></span><br>Real clubs spread fees this way, and UEFA limits the spread to five years however long the contract runs. Wages and agent fees are left out here.</p></div>'}]);
+  $("#dealPrice").value = deal.price;
+  drawDeal();
+}
+function drawDeal(){
+  var d = deal, r = dealResult(d), row = function(a,b,c){ return '<tr><td>'+a+'</td><td>'+b+'</td><td>'+c+'</td></tr>' };
+  var saleRow = function(cls,a,b){ return '<tr class="'+cls+'"><td colspan="2">'+a+'</td><td>'+b+'</td></tr>' };
+  $("#mBody").querySelectorAll("[data-term]").forEach(function(b){
+    b.setAttribute("aria-pressed", String(d[b.dataset.term]===+b.dataset.value));
+    if(b.dataset.term==="sold") b.disabled = +b.dataset.value>=d.years;
+  });
+  $("#dealPriceOut").textContent = money(d.price); $("#dealPrice").setAttribute("aria-valuetext", "$"+d.price+" million");
+  var rows = row("Signed", "", ledgerFigure(d.fee));
+  for(var y=1;y<=d.sold;y++) rows += row("Year "+y, ledgerFigure(r.yearly), ledgerFigure(d.fee-r.yearly*y));
+  $("#dealYears").innerHTML = rows;
+  $("#dealSale").innerHTML = saleRow("sale","Sale price",ledgerFigure(d.price))+saleRow("sale","Less what was left on the books",ledgerFigure(-r.left))+
+    saleRow("net",(r.profit<0?"Loss":"Profit")+" on the sale",ledgerFigure(r.profit));
+  $("#dealNote").textContent = dealNote(d, r);
+  $("#dealStamp").textContent = r.profit>0 ? "PROFIT" : r.profit<0 ? "LOSS" : "BREAK EVEN";
+  $("#dealTie").textContent = "Ties out: "+money(r.charged)+" charged "+(r.profit<0?"plus the "+money(-r.profit)+" loss":"less the "+money(r.profit)+" profit")+" equals the "+money(d.fee)+" fee less the "+money(d.price)+" sale.";
+}
+$("#mBody").addEventListener("click", function(e){
+  var b = e.target.closest("[data-term]"); if(!b) return;
+  deal[b.dataset.term] = +b.dataset.value;
+  deal.sold = Math.min(deal.sold, deal.years-1);
+  drawDeal();
+});
+$("#mBody").addEventListener("input", function(e){ if(e.target.id==="dealPrice"){ deal.price = +e.target.value; drawDeal(); } });
 
 /* ---------- Modal ---------- */
 var M = {items:[], i:0, last:null};
@@ -1294,7 +1391,7 @@ function renderProjects(){
   var tags = ["All"].concat(S.projects.map(function(p){return p.tag}).filter(function(t,i,a){return a.indexOf(t)===i}));
   $("#projFilters").innerHTML = tags.map(function(t){return '<button class="chip" type="button" aria-pressed="'+(t===projFilter)+'" data-tag="'+esc(t)+'">'+esc(t)+'</button>'}).join("");
   $("#wpGrid").innerHTML = S.projects.filter(function(p){return projFilter==="All"||p.tag===projFilter}).map(function(p){
-    return '<article class="wp" id="'+paperId(p.ref)+'"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h2>'+esc(p.title)+'</h2><p class="src">'+esc(p.source)+' · '+esc(p.dates)+'</p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
+    return '<article class="wp" id="'+paperId(p.ref)+'"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h2>'+esc(p.title)+'</h2><p class="src">'+esc(p.source)+' · <span>'+esc(p.dates)+'</span></p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
       '<ul>'+p.facts.map(function(f){return '<li><span class="tick" aria-hidden="true">✓</span><span>'+esc(f)+'</span></li>'}).join("")+'</ul>'+
       (p.practice?'<p class="try"><a href="#practice">Try a sample version</a></p>':'')+
       (p.tools.length?'<div class="tools">'+p.tools.map(function(t){return "<span>"+esc(t)+"</span>"}).join("")+'</div>':'')+
@@ -1557,7 +1654,7 @@ function passportPages(){
 // Every face of the booklet in reading order: cover, inside cover, numbered pages, back endpaper.
 function bookFaces(){
   var F = [{cls:"cover", html:'<span class="emb" aria-hidden="true"></span><b>PASSPORT</b><small>'+esc(S.name.toUpperCase())+'<br>'+esc(S.domain.toUpperCase())+'</small><span class="open-cue">tap to open</span>'},
-           {cls:"endpaper", html:'<small>This passport belongs to</small><p>'+esc(S.name)+'</p><small>Home · '+esc(S.location)+'</small>'}];
+           {cls:"endpaper", html:'<small>This passport belongs to</small><p>'+esc(S.name)+'</p><small>Home · '+esc((S.places.filter(function(p){return p.type==="home"})[0]||{}).name||S.location)+'</small>'}];
   passportPages().forEach(function(p,i){ F.push({cls:"", html:p.html+'<span class="pno">'+(i+1)+'</span>'}) });
   if(F.length%2===0) F.push({cls:"endpaper", html:'<small>More pages to come</small>'});
   return F;
