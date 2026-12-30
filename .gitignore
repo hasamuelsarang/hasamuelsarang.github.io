@@ -1,0 +1,18 @@
+# Local notes and tools
+CLAUDE.md
+.claude/
+*.zip
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# System and temporary files
+desktop.ini
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+~$*
