@@ -87,11 +87,7 @@ window.SITE = {
     { id: "nyu", org: "NYU GROW Research Group", role: "Research Assistant", status: "completed", place: "New York, NY (Remote)", dates: "Aug 2024 – Sep 2026", short: "Co-authored 2 studies on adolescent mental health.", doc: "workpaper",
       bullets: [
         { text: "Co-authored 2 research studies, including an abstract accepted for presentation at the 2026 CLS Conference in the UK", metric: "2" },
-        { text: "Analyzed data from 7,000+ adolescents to compare mental health outcomes across ethnicity, sex, and social support", metric: "7,000+" } ] },
-    { id: "arlen", org: "Arlen Law Firm LLC", role: "Legal Intern", status: "completed", place: "Hillsborough, NJ", dates: "Sep 2024 – Jan 2025", short: "Built the intern onboarding guide.", doc: "legalpad",
-      bullets: [
-        { text: "Developed a streamlined onboarding and knowledge transfer guide for new interns" },
-        { text: "Coordinated case documentation and insurance communication for injury cases" } ] }
+        { text: "Analyzed data from 7,000+ adolescents to compare mental health outcomes across ethnicity, sex, and social support", metric: "7,000+" } ] }
   ],
 
   // Campus involvement. "object": rolodex, taxform, card, ticket, nametag. "highlight" prints on the front.
@@ -108,12 +104,9 @@ window.SITE = {
                 "Assembled 50+ hygiene kits for nonprofit Elijah's Promise while running the chapter's largest collaborative social event"] },
     { id: "ksa", org: "Rutgers University Korean Student Association", role: "Event Coordination Chair", dates: "Apr 2026 – Present", object: "ticket", highlight: "500+ attendees", ticket: "Admit one · Fall game show",
       bullets: ["Co-planned and emceed a 500+ attendee, 12-contestant game show with the startup Inyo, the club's biggest fall event",
-                "Raised $3K+ in club funds alongside the fundraising team through bake sales and ticket sales across multiple events"] },
-    { id: "orientation", org: "Rutgers Student Orientation and Transition Programs", role: "Orientation Leader", dates: "May 2026 – Aug 2026", object: "nametag",
-      bullets: ["Led 10 orientation groups serving 120+ incoming students through peer advising, group facilitation, and campus tours",
-                "Stepped in to lead 3 activity sessions during a staffing shortage, earning a group award for initiative and adaptability"] }
+                "Raised $3K+ in club funds alongside the fundraising team through bake sales and ticket sales across multiple events"] }
   ],
-  activities: ["Rutgers University Road to CPA", "Accounting Association", "Pre-Law Society", "ENGin Ambassador and Mentor"],
+  activities: ["Rutgers Road to CPA", "Accounting Association", "Student Orientation Leader", "ENGin Ambassador and Mentor"],
 
   // Hobbies with photos open galleries; the music receipt opens the playlist.
   hobbies: [
@@ -147,30 +140,34 @@ window.SITE = {
     { song: "Timeless", artist: "The Weeknd & Playboi Carti", genre: "Hip-Hop", cover: "photos/cat-7.png", url: "https://music.apple.com/us/song/1770380890" }
   ],
 
-  // Working papers. basis "prior" prints a PY mark for work that is no longer on the one-page resume.
+  // Working papers. "from" is the id of the job or campus role behind the work, and links the two together.
   // "practice" adds a link to the sample reconciliation.
   projects: [
-    { ref: "A-1", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
+    { ref: "A-1", from: "cjps", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
       facts: ["Reconciled 1,000+ overdue invoices totaling $100K+", "Logged Zelle payments and check deposits"], tools: ["Stripe", "Excel"] },
-    { ref: "A-2", tag: "Reconciliation", title: "Affidavit checks with AI agents", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
+    { ref: "A-2", from: "cjps", tag: "Reconciliation", title: "Affidavit checks with AI agents", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
       facts: ["Verified 200+ affidavits", "Built AI agents that flagged discrepancies between affidavits and invoices"], tools: ["ServeManager"], practice: true },
-    { ref: "A-3", tag: "Reconciliation", title: "Study abroad budgeting & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
+    { ref: "A-3", from: "rgsa", tag: "Reconciliation", title: "Study abroad budgeting & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
       facts: ["Processed financial records for 90+ study abroad programs", "Supported tracking and reporting of $9M+ in transactions", "Worked from purchase order and requisition data"], tools: ["RU Marketplace"] },
-    { ref: "B-1", tag: "Research", title: "Adolescent mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
+    { ref: "B-1", from: "nyu", tag: "Research", title: "Adolescent mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
       facts: ["Co-authored 2 research studies", "Abstract accepted for presentation at the 2026 CLS Conference in the UK", "Compared outcomes for 7,000+ adolescents across ethnicity, sex, and social support"], tools: [] },
-    { ref: "C-1", tag: "Tax", title: "VITA free tax filing program", source: "Beta Alpha Psi", dates: "Apr 2026 – Present",
+    { ref: "C-1", from: "bap", tag: "Tax", title: "VITA free tax filing program", source: "Beta Alpha Psi", dates: "Apr 2026 – Present",
       facts: ["Oversee 100+ student volunteers in the IRS-sponsored VITA program", "Reviewed 150+ federal and state returns for low-income residents", "Promoted to director"], tools: ["TaxSlayer Pro"] },
-    { ref: "D-1", tag: "Leadership", title: "Corporate partnerships outreach", source: "Phi Chi Theta", dates: "Dec 2026 – Present",
+    { ref: "D-1", from: "pct", tag: "Leadership", title: "Corporate partnerships outreach", source: "Phi Chi Theta", dates: "Dec 2026 – Present",
       facts: ["Manage outreach to 10 prospective partner firms", "Maintain a shared record of recruiter and alumni contacts", "Invite 5 employer representatives to a spring career panel"], tools: [] },
-    { ref: "D-2", tag: "Leadership", title: "KSA fall game show", source: "Rutgers University Korean Student Association", dates: "Nov 2026",
+    { ref: "D-2", from: "ksa", tag: "Leadership", title: "KSA fall game show", source: "Rutgers University Korean Student Association", dates: "Nov 2026",
       facts: ["Co-planned and emceed a 500+ attendee, 12-contestant show with the startup Inyo", "The club's biggest fall event"], tools: [] },
-    { ref: "D-3", tag: "Leadership", title: "Intern onboarding guide", source: "Arlen Law Firm LLC", dates: "Sep 2024 – Jan 2025", basis: "prior",
-      facts: ["Streamlined onboarding and knowledge transfer guide for new interns"], tools: [] }
+    { ref: "D-3", from: "ascend", tag: "Leadership", title: "Hygiene kits for Elijah's Promise", source: "Ascend Pan-Asian Leaders", dates: "Apr 2026 – Present",
+      facts: ["Assembled 50+ kits for the nonprofit", "Ran the chapter's largest collaborative social event"], tools: [] }
   ],
 
-  // Sample reconciliation on the Projects page. Every record is made up. "issue" marks an exception.
-  // "effect" is the label for its dollar difference on the tape.
+  // Sample reconciliations on the Projects page. Every record is made up. Rows with a "side" are bank items, and "side"
+  // is the balance that needs the adjustment. In the invoice round, "issue" marks an exception and "effect" labels its
+  // dollar difference on the tape.
   practice: [
+    { id: "invoices", tab: "Invoices", heads: ["Invoice", "Service record"], marks: [["ok", "✓ Agrees"], ["ex", "✕ Exception"]],
+      intro: "Six sample invoices beside six sample service records, all made up. Mark each pair, then sign off to see how the books tie out.",
+      rows: [
     { ref: "1041", job: "Summons and complaint", billed: "Oct 2", amount: 85, served: "Oct 2", fee: 85 },
     { ref: "1042", job: "Subpoena", billed: "Oct 5", amount: 172, served: "Oct 5", fee: 127, effect: "Swapped digits",
       issue: "Swapped digits: $172 on the invoice, $127 on the record. The $45 difference divides evenly by 9, a classic sign of two digits trading places." },
@@ -180,6 +177,23 @@ window.SITE = {
     { ref: "1045", job: "Summons and complaint", billed: "Oct 12", amount: 85, served: "Oct 21", fee: 85,
       issue: "Billed too early: the invoice is dated nine days before the papers were served. The amount is right, so the date needs fixing and the dollars don't." },
     { ref: "1046", job: "Subpoena", billed: "Oct 14", amount: 140, served: "Oct 14", fee: 140 }
+      ] },
+    { id: "bank", tab: "Bank account", heads: ["Item", "What happened"], marks: [["bank", "Fix the bank"], ["book", "Fix the books"]], bank: 4760, book: 5018,
+      intro: "A made-up company's bank statement says $4,760 and its books say $5,018. Decide which balance each item should change, then sign off to see whether they meet.",
+      rows: [
+        { ref: "Dep 1031", job: "Night deposit", amount: 650, side: "bank", story: "Dropped off after closing on October 31. It isn't on the October statement.",
+          why: "The books already counted this deposit and the bank hadn't yet. It's a deposit in transit." },
+        { ref: "Chk 118", job: "Check to a supplier", amount: -275, side: "bank", story: "Mailed on October 29. The supplier hasn't cashed it.",
+          why: "The books already took this out, and the bank won't until the check clears. It's an outstanding check." },
+        { ref: "Trf 204", job: "Customer transfer", amount: 240, side: "book", story: "On the statement for October 30. Nobody entered it in the books.",
+          why: "The bank has the money and the books don't know yet, so the books record the receipt." },
+        { ref: "Fee", job: "Bank service fee", amount: -18, side: "book", story: "On the statement for October 31, and news to everyone at the company.",
+          why: "The bank already took its fee, so the books record the expense." },
+        { ref: "Rtn 96", job: "Returned customer check", amount: -45, side: "book", story: "Deposited on October 24, then sent back unpaid by the customer's bank.",
+          why: "The books counted money that never arrived, so they take it back out." },
+        { ref: "Chk 4471", job: "Mystery check", amount: 60, side: "bank", story: "Charged to the account on October 27. The company's checks only go up to 119.",
+          why: "The bank charged someone else's check to this account, so the bank has to put the money back." }
+      ] }
   ],
 
   // Travel map. type: "home", "visited", or "wishlist". lat/lon in decimal degrees.
@@ -208,13 +222,14 @@ window.SITE = {
     { name: "Rome, Italy", lat: 41.9028, lon: 12.4964, type: "wishlist" }
   ],
 
-  // Calculator keys on the Skills page. "uses" prints on the tape; "name" is the full name when the key is short.
+  // Calculator keys on the Skills page. "uses" prints on the tape, "wp" is the working paper that supports it,
+  // and "name" is the full name when the key is short.
   skills: [
-    { key: "Excel", name: "Microsoft Excel", uses: "Logged Zelle payments and check deposits against overdue invoices" },
-    { key: "Stripe", uses: "Reconciled 1,000+ overdue invoices totaling $100K+" },
-    { key: "TaxSlayer Pro", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
-    { key: "ServeManager", uses: "Verified 200+ affidavits" },
-    { key: "RU Marketplace", uses: "Purchase order and requisition data behind $9M+ in transactions" },
+    { key: "Excel", name: "Microsoft Excel", wp: "A-1", uses: "Logged Zelle payments and check deposits against overdue invoices" },
+    { key: "Stripe", wp: "A-1", uses: "Reconciled 1,000+ overdue invoices totaling $100K+" },
+    { key: "TaxSlayer Pro", wp: "C-1", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
+    { key: "ServeManager", wp: "A-2", uses: "Verified 200+ affidavits" },
+    { key: "RU Marketplace", wp: "A-3", uses: "Purchase order and requisition data behind $9M+ in transactions" },
     { key: "Claude Code", uses: "AI coding tool" },
     { key: "Grok Bot", uses: "AI agent configuration" },
     { key: "PowerPoint", uses: "Microsoft Office" },
@@ -222,9 +237,6 @@ window.SITE = {
   ],
   certifications: [
     { name: "VITA/TCE Basic Certification", issuer: "Internal Revenue Service", date: "Feb 2026" },
-    { name: "VITA/TCE Intake/Interview & Quality Review", issuer: "Internal Revenue Service", date: "Feb 2026" },
-    { name: "VITA/TCE Site Coordinator", issuer: "Internal Revenue Service", date: "Feb 2026" },
-    { name: "VITA/TCE Volunteer Standards of Conduct", issuer: "Internal Revenue Service", date: "Feb 2026" },
     { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" },
     { name: "Business Tax Foundations", issuer: "LinkedIn Learning", date: "Nov 11, 2026" }
   ],
@@ -232,8 +244,7 @@ window.SITE = {
   // "when" labels courses that haven't finished yet. Remove it once a course is complete.
   coursework: [
     { name: "Intermediate Accounting I" }, { name: "Intermediate Accounting II", when: "Spring 2027" },
-    { name: "Accounting Information Systems", when: "Spring 2027" }, { name: "Financial Management", when: "Spring 2027" },
-    { name: "Financial Accounting" }, { name: "International Business (Honors)" }, { name: "Business Calculus" }
+    { name: "Accounting Information Systems", when: "Spring 2027" }, { name: "Financial Management", when: "Spring 2027" }
   ],
   languages: [ { name: "English", level: "Native" }, { name: "Korean", level: "Conversational" } ]
 };
@@ -455,7 +466,7 @@ main{min-height:60vh}
 .f-card .bc span{display:block;font:500 .62rem/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
 /* raffle ticket */
 .f-ticket{background:var(--desk-2);display:grid;place-items:center;padding:16px}
-.tk{display:grid;grid-template-columns:1fr 64px;width:100%;background:var(--manila);color:var(--manila-ink);border-radius:6px;transform:rotate(2deg);
+.tk{display:grid;grid-template-columns:1fr 64px;width:min(100%,420px);background:var(--manila);color:var(--manila-ink);border-radius:6px;transform:rotate(2deg);
   -webkit-mask:radial-gradient(circle 8px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 8px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat;
           mask:radial-gradient(circle 8px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 8px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
 .tk>div{padding:16px 12px}
@@ -530,8 +541,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .wp .tools span{font:600 .68rem/1 var(--f-mono);padding:5px 8px;border-radius:4px;background:var(--paper-2);border:1px solid var(--rule)}
 .wp .prep{display:flex;justify-content:space-between;gap:10px;padding:12px 18px 0;font:500 .68rem/1.4 var(--f-mono);color:var(--ink-soft)}
 .wp .prep i{font:400 1.2rem/1 var(--f-hand);font-style:normal;color:var(--ink)}
-.wp li .py{font:600 .68rem/28px var(--f-mono);color:var(--red)}
 .wp .try{padding:12px 18px 0}
+.wp .prep .linkbtn,.wp .prep a{padding:0;color:var(--carbon);font-weight:600}
+.wp.hit{animation:hit 2.4s ease-out}
+@keyframes hit{0%,55%{outline:3px solid var(--carbon);outline-offset:5px}100%{outline:3px solid transparent;outline-offset:5px}}
+.xref{margin-top:16px;font:500 .78rem/1.6 var(--f-mono);color:var(--ink-soft)}
+.xref a{color:var(--carbon);font-weight:600}
 .legend{margin-top:22px;font:500 .74rem/1.6 var(--f-mono);color:var(--ink-soft)}
 
 /* ---------- Practice reconciliation ---------- */
@@ -546,6 +561,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .rrow .no{font:600 .68rem/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--carbon)}
 .rrow .amt{display:flex;flex-wrap:wrap;gap:0 10px;font:500 .8rem/1.5 var(--f-mono);color:var(--ink-soft)}
 .rrow .none b{color:var(--red)}
+.rrow .story{font-size:.92rem;line-height:1.5;color:var(--ink-soft)}
+.recon-side{display:grid;gap:10px}
+.recon-foot span:first-child{margin-right:auto}
 .marks{display:flex;gap:8px;align-items:center}
 .mk{flex:1;min-height:40px;padding:6px;white-space:nowrap;border:1.5px solid var(--ink-soft);border-radius:6px;background:transparent;color:var(--ink);font:600 .72rem/1.1 var(--f-mono);cursor:pointer}
 .mk:hover:not([disabled]){background:var(--paper-2)}
@@ -564,7 +582,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   .rhead{display:none}
   .rrow{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rrow>div{padding:12px 14px}
-  .rrow>.marks{grid-column:1/-1;border-left:0;padding-top:0}
+  .rrow>.marks,.rrow>.story{grid-column:1/-1;border-left:0;padding-top:0}
+  .rrow.bank>div:first-child{grid-column:1/-1}
 }
 
 /* ---------- Travel ---------- */
@@ -687,7 +706,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .tape .t-total{border-top:2px solid var(--ink);margin-top:6px;padding-top:6px;font-weight:600;color:var(--red)}
 @keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 .tape .hint{color:var(--ink-soft)}
-.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
 .cert{position:relative;background:var(--paper);box-shadow:var(--shadow);padding:22px 20px 20px 20px;border:1px solid var(--rule);outline:4px double var(--rule);outline-offset:-10px;min-height:170px;display:flex;flex-direction:column;gap:6px}
 .cert .seal{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,var(--gold) 55%,transparent 56%),repeating-conic-gradient(var(--gold) 0 10deg,transparent 10deg 20deg);opacity:.9}
 .cert h3{margin:4px 0 0;font:400 1.1rem/1.25 var(--f-display);padding-right:44px}
@@ -821,6 +840,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   .map-ui button{width:32px;height:32px}
   .map-key{position:static;padding:10px;border-top:1px solid var(--rule)}
 }
+.doc .eyebrow+h4,.remit .eyebrow+h2{margin-top:9px}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 }
@@ -903,15 +923,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
         <div class="section-head"><h1>Working papers</h1><p>The projects behind the job titles, filed the way an auditor files evidence: a reference, the facts, and a tick mark once each fact checks out against my resume. You can also <a href="#practice">try a reconciliation yourself</a>.</p></div>
         <div class="filters" id="projFilters" role="group" aria-label="Filter projects"></div>
         <div class="wp-grid" id="wpGrid"></div>
-        <p class="legend">Tick-mark legend: <span style="color:var(--red);font-family:var(--f-hand);font-size:1.3rem">✓</span> agreed to resume without exception. <span style="color:var(--red);font-weight:600">PY</span> carried forward from an earlier resume.</p>
+        <p class="legend">Tick-mark legend: <span style="color:var(--red);font-family:var(--f-hand);font-size:1.3rem">✓</span> agreed to resume without exception. Each paper links to the job or campus role behind it.</p>
       </div>
       <div class="section" id="practice">
-        <div class="section-head"><h2>Reconcile it yourself</h2><p>Six sample invoices beside six sample service records, all made up. Mark each pair, then sign off to see how the books tie out.</p></div>
+        <div class="section-head"><h2>Reconcile it yourself</h2><p id="reconIntro"></p></div>
+        <div class="filters" id="reconRounds" role="group" aria-label="Choose a reconciliation"></div>
         <div class="recon">
           <div class="paper">
-            <div class="rhead" aria-hidden="true"><div>Invoice</div><div>Service record</div><div>Your mark</div></div>
+            <div class="rhead" id="reconHead" aria-hidden="true"></div>
             <ol id="reconRows"></ol>
-            <div class="recon-foot"><span id="reconCount" role="status"></span><button class="btn primary" type="button" id="reconSign">Sign off</button></div>
+            <div class="recon-foot"><span id="reconCount" role="status"></span><button class="btn" type="button" id="reconNext" hidden></button><button class="btn primary" type="button" id="reconSign">Sign off</button></div>
           </div>
           <div class="tape" id="reconTape" role="status"></div>
         </div>
@@ -1104,11 +1125,24 @@ function markJournal(){
   var seen = S.experience.filter(function(x){return vouched["exp-"+x.id]}).length;
   $("#journalFoot").textContent = S.experience.length+" entries · "+seen+" reviewed";
 }
+function openDocument(i){
+  openModal(S.experience.map(function(x,j){return {title:x.org, html:docHTML(x,j)+paperLinks(x.id), key:"exp-"+x.id}}), i);
+}
 $("#journalRows").addEventListener("click", function(e){
-  var r = e.target.closest(".jrow"); if(!r) return;
-  var i = +r.dataset.exp;
-  openModal(S.experience.map(function(x,j){return {title:x.org, html:docHTML(x,j), key:"exp-"+x.id}}), i);
+  var r = e.target.closest(".jrow"); if(r) openDocument(+r.dataset.exp);
 });
+
+/* Cross-references: jobs point to their working papers, papers point back, and skills point to the paper that supports them. */
+function paperId(ref){ return "wp-"+ref.toLowerCase(); }
+function paperLink(ref){ return '<a href="#'+paperId(ref)+'" data-close>'+esc(ref)+'</a>'; }
+function paperLinks(id){
+  var refs = S.projects.filter(function(p){return p.from===id}).map(function(p){return paperLink(p.ref)});
+  return refs.length ? '<p class="xref">Working papers: '+refs.join(", ")+'</p>' : "";
+}
+function sourceLink(p){
+  var i = S.experience.map(function(x){return x.id}).indexOf(p.from);
+  return i<0 ? '<a href="#involvement">Campus record</a>' : '<button class="linkbtn" type="button" data-doc="'+i+'" aria-label="Open source document J-'+(i+1)+', '+esc(S.experience[i].org)+'">J-'+(i+1)+'</button>';
+}
 
 function docHTML(x,i){
   var ref = "J-"+(i+1), rows = (x.bullets||[]);
@@ -1260,50 +1294,79 @@ function renderProjects(){
   var tags = ["All"].concat(S.projects.map(function(p){return p.tag}).filter(function(t,i,a){return a.indexOf(t)===i}));
   $("#projFilters").innerHTML = tags.map(function(t){return '<button class="chip" type="button" aria-pressed="'+(t===projFilter)+'" data-tag="'+esc(t)+'">'+esc(t)+'</button>'}).join("");
   $("#wpGrid").innerHTML = S.projects.filter(function(p){return projFilter==="All"||p.tag===projFilter}).map(function(p){
-    return '<article class="wp"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h2>'+esc(p.title)+'</h2><p class="src">'+esc(p.source)+' · '+esc(p.dates)+'</p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
-      '<ul>'+p.facts.map(function(f){return '<li>'+(p.basis==="prior"?'<span class="py" title="From an earlier resume">PY</span>':'<span class="tick" aria-hidden="true">✓</span>')+'<span>'+esc(f)+'</span></li>'}).join("")+'</ul>'+
+    return '<article class="wp" id="'+paperId(p.ref)+'"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h2>'+esc(p.title)+'</h2><p class="src">'+esc(p.source)+' · '+esc(p.dates)+'</p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
+      '<ul>'+p.facts.map(function(f){return '<li><span class="tick" aria-hidden="true">✓</span><span>'+esc(f)+'</span></li>'}).join("")+'</ul>'+
       (p.practice?'<p class="try"><a href="#practice">Try a sample version</a></p>':'')+
       (p.tools.length?'<div class="tools">'+p.tools.map(function(t){return "<span>"+esc(t)+"</span>"}).join("")+'</div>':'')+
-      '<div class="prep"><span>Prepared by <i>S.H.</i></span><span>W/P '+esc(p.ref)+'</span></div></article>';
+      '<div class="prep"><span>Prepared by <i>S.H.</i></span><span>Source: '+sourceLink(p)+'</span></div></article>';
   }).join("");
 }
 $("#projFilters").addEventListener("click", function(e){ var c=e.target.closest(".chip"); if(!c) return; projFilter=c.dataset.tag; renderProjects(); });
+$("#wpGrid").addEventListener("click", function(e){ var b=e.target.closest("[data-doc]"); if(b) openDocument(+b.dataset.doc); });
 
 /* ---------- Practice reconciliation ---------- */
-var recon = {marks:{}, done:false};
+var recon = {round:0, marks:{}, done:false};
 function dollars(n){ return "$"+n.toFixed(2); }
+function figures(n){ return (n<0?"-":"")+Math.abs(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,","); }
+function reconAnswer(r){ return r.side || (r.issue ? "ex" : "ok"); }
+function reconScore(rows){ return rows.filter(function(r,i){return recon.marks[i]===reconAnswer(r)}).length; }
+function reconNote(r, hit){
+  if(r.side) return (hit?"<strong>Right side.</strong> ":"<strong>Other side.</strong> ")+esc(r.why);
+  if(r.issue) return (hit?"<strong>Good catch.</strong> ":"<strong>Missed.</strong> ")+esc(r.issue);
+  return (hit?"<strong>Correct.</strong> ":"<strong>No exception here.</strong> ")+"The date and the amount both agree.";
+}
+function reconCells(r){
+  if(r.side) return '<div><span class="no">'+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum">'+dollars(Math.abs(r.amount))+'</span></div><div class="story">'+esc(r.story)+'</div>';
+  return '<div><span class="no">Invoice '+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum"><span>Billed '+esc(r.billed)+'</span><span>'+dollars(r.amount)+'</span></span></div>'+
+    (r.served ? '<div><span class="no">Record '+esc(r.ref)+'</span><b>Served '+esc(r.served)+'</b><span class="amt tnum">Fee '+dollars(r.fee)+'</span></div>' : '<div class="none"><span class="no">Record '+esc(r.ref)+'</span><b>Nothing on file</b></div>');
+}
 function renderRecon(){
-  $("#reconRows").innerHTML = S.practice.map(function(r,i){
-    var want = r.issue ? "ex" : "ok", hit = recon.marks[i]===want;
-    var mark = function(v,text){ return '<button class="mk '+v+'" type="button" data-mark="'+v+'" aria-pressed="'+(recon.marks[i]===v)+'"'+(recon.done?" disabled":"")+'>'+text+'</button>' };
-    var note = r.issue ? (hit?"<strong>Good catch.</strong> ":"<strong>Missed.</strong> ")+esc(r.issue) : (hit?"<strong>Correct.</strong> ":"<strong>No exception here.</strong> ")+"The date and the amount both agree.";
-    return '<li class="rrow'+(recon.done && !hit?" miss":"")+'" data-row="'+i+'">'+
-      '<div><span class="no">Invoice '+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum"><span>Billed '+esc(r.billed)+'</span><span>'+dollars(r.amount)+'</span></span></div>'+
-      (r.served ? '<div><span class="no">Record '+esc(r.ref)+'</span><b>Served '+esc(r.served)+'</b><span class="amt tnum">Fee '+dollars(r.fee)+'</span></div>' : '<div class="none"><span class="no">Record '+esc(r.ref)+'</span><b>Nothing on file</b></div>')+
-      '<div class="marks" role="group" aria-label="Your mark for invoice '+esc(r.ref)+'">'+mark("ok","✓ Agrees")+mark("ex","✕ Exception")+'</div>'+
-      (recon.done?'<p class="rnote">'+note+'</p>':'')+'</li>';
+  var round = S.practice[recon.round];
+  $("#reconIntro").textContent = round.intro;
+  $("#reconRounds").innerHTML = S.practice.map(function(p,i){return '<button class="chip" type="button" data-round="'+i+'" aria-pressed="'+(i===recon.round)+'">'+esc(p.tab)+'</button>'}).join("");
+  $("#reconHead").innerHTML = round.heads.concat("Your mark").map(function(h){return "<div>"+esc(h)+"</div>"}).join("");
+  $("#reconRows").innerHTML = round.rows.map(function(r,i){
+    var hit = recon.marks[i]===reconAnswer(r);
+    return '<li class="rrow '+round.id+(recon.done && !hit?" miss":"")+'" data-row="'+i+'">'+reconCells(r)+
+      '<div class="marks" role="group" aria-label="Your mark for '+esc(r.job+", "+r.ref)+'">'+round.marks.map(function(m){
+        return '<button class="mk'+(m[0]==="ex"?" ex":"")+'" type="button" data-mark="'+m[0]+'" aria-pressed="'+(recon.marks[i]===m[0])+'"'+(recon.done?" disabled":"")+'>'+esc(m[1])+'</button>';
+      }).join("")+'</div>'+(recon.done?'<p class="rnote">'+reconNote(r,hit)+'</p>':'')+'</li>';
   }).join("");
   countRecon(); drawReconTape();
 }
 function countRecon(){
-  var n = Object.keys(recon.marks).length, t = S.practice.length;
+  var n = Object.keys(recon.marks).length, t = S.practice[recon.round].rows.length, next = S.practice[(recon.round+1)%S.practice.length];
   $("#reconCount").textContent = recon.done ? "Signed off. Sample data only." : n+" of "+t+" marked";
   $("#reconSign").textContent = recon.done ? "Try again" : "Sign off";
   $("#reconSign").disabled = !recon.done && n<t;
+  $("#reconNext").hidden = !recon.done; $("#reconNext").textContent = "Next: "+next.tab.toLowerCase();
 }
 function drawReconTape(){
-  var tape = $("#reconTape");
-  if(!recon.done){ tape.innerHTML = '<div class="t-line"><span class="hint">Tape ready. Mark every pair, then sign off.</span><span></span></div>'; return; }
+  var tape = $("#reconTape"), round = S.practice[recon.round], rows = round.rows;
+  if(!recon.done){ tape.innerHTML = '<div class="t-line"><span class="hint">Tape ready. Mark every line, then sign off.</span><span></span></div>'; return; }
   var line = function(a,b,cls){ return '<div class="t-line new'+(cls?" "+cls:"")+'"><span>'+esc(a)+'</span><span class="tnum">'+b+'</span></div>' };
-  var sum = function(key){ return S.practice.reduce(function(n,r){return n+r[key]},0) };
-  var billed = sum("amount"), served = sum("fee"), gap = billed-served;
-  var parts = S.practice.filter(function(r){return r.effect}), explained = parts.reduce(function(n,r){return n+r.amount-r.fee},0);
-  var right = S.practice.filter(function(r,i){return recon.marks[i]===(r.issue?"ex":"ok")}).length, all = S.practice.length;
-  tape.innerHTML = line("PER INVOICES", billed.toFixed(2)) + line("PER SERVICE RECORDS", "-"+served.toFixed(2)) + line("DIFFERENCE", gap.toFixed(2), "t-total") +
-    parts.map(function(r){ return line(r.effect+", "+r.ref, "-"+(r.amount-r.fee).toFixed(2)) }).join("") + line("UNEXPLAINED", (gap-explained).toFixed(2), "t-total") +
-    '<div class="t-line new"><span>YOUR MARKS</span><span class="tnum">'+right+' of '+all+' correct</span></div>' +
-    '<span class="rubber">'+(right===all?"TIED OUT":"REVIEW NOTES")+'</span>';
+  var out;
+  if(round.id==="bank"){
+    var part = function(side){ return rows.filter(function(r){return r.side===side}) };
+    var total = function(side){ return part(side).reduce(function(n,r){return n+r.amount}, round[side]) };
+    var list = function(side){ return part(side).map(function(r){return line(r.ref, figures(r.amount))}).join("") };
+    out = line("PER BANK", figures(round.bank))+list("bank")+line("CORRECTED BANK", figures(total("bank")), "t-total")+
+      line("PER BOOKS", figures(round.book))+list("book")+line("CORRECTED BOOKS", figures(total("book")), "t-total")+
+      line("DIFFERENCE", figures(total("bank")-total("book")));
+  } else {
+    var sum = function(key){ return rows.reduce(function(n,r){return n+r[key]},0) };
+    var gap = sum("amount")-sum("fee"), parts = rows.filter(function(r){return r.effect}), explained = parts.reduce(function(n,r){return n+r.amount-r.fee},0);
+    out = line("PER INVOICES", figures(sum("amount")))+line("PER SERVICE RECORDS", figures(-sum("fee")))+line("DIFFERENCE", figures(gap), "t-total")+
+      parts.map(function(r){ return line(r.effect+", "+r.ref, figures(r.fee-r.amount)) }).join("")+line("UNEXPLAINED", figures(gap-explained), "t-total");
+  }
+  var right = reconScore(rows);
+  tape.innerHTML = out+line("YOUR MARKS", right+" of "+rows.length+" correct")+'<span class="rubber">'+(right===rows.length?"TIED OUT":"REVIEW NOTES")+'</span>';
 }
+function startRound(i){ recon = {round:i, marks:{}, done:false}; renderRecon(); }
+$("#reconRounds").addEventListener("click", function(e){
+  var b = e.target.closest("[data-round]"); if(!b) return;
+  startRound(+b.dataset.round); $("#reconRounds [aria-pressed='true']").focus();
+});
 $("#reconRows").addEventListener("click", function(e){
   var b = e.target.closest("[data-mark]"); if(!b || recon.done) return;
   recon.marks[b.closest("[data-row]").dataset.row] = b.dataset.mark;
@@ -1311,8 +1374,12 @@ $("#reconRows").addEventListener("click", function(e){
   countRecon();
 });
 $("#reconSign").addEventListener("click", function(){
-  if(recon.done) recon = {marks:{}, done:false}; else { recon.done = true; vouch("recon"); }
-  renderRecon();
+  if(recon.done){ startRound(recon.round); return; }
+  recon.done = true; vouch("recon"); renderRecon();
+});
+$("#reconNext").addEventListener("click", function(){
+  startRound((recon.round+1)%S.practice.length);
+  $("#practice").scrollIntoView(); $("#reconRounds [aria-pressed='true']").focus({preventScroll:true});
 });
 
 /* ---------- Travel map ---------- */
@@ -1586,7 +1653,7 @@ function drawTape(newIdx){
   if(!tapeLines.length){ t.innerHTML='<div class="t-line"><span class="hint">Tape ready. Press a key.</span><span></span></div>'; return; }
   t.innerHTML = tapeLines.map(function(l,i){
     if(l.total) return '<div class="t-line t-total'+(i===newIdx?" new":"")+'"><span>SKILLS ON TAPE</span><span class="tnum">'+l.total+' ✓</span></div>';
-    return '<div class="t-line'+(i>=newIdx?" new":"")+'"><span>'+esc(l.key.toUpperCase())+'</span><span>+</span><small>'+esc(l.uses)+'</small></div>';
+    return '<div class="t-line'+(i>=newIdx?" new":"")+'"><span>'+esc(l.key.toUpperCase())+'</span><span>+</span><small>'+esc(l.uses)+(l.wp?' · W/P '+paperLink(l.wp):'')+'</small></div>';
   }).join("");
 }
 $("#keys").addEventListener("click", function(e){
@@ -1621,12 +1688,14 @@ var anchors = {journal:"home", involvement:"home", hobbies:"home", practice:"pro
 var homeTitle = document.title, pageTitles = {projects:"Projects", travel:"Travel", skills:"Skills and certifications"};
 function route(){
   var raw = location.hash.replace("#",""), anchor = anchors.hasOwnProperty(raw) ? raw : "", h = anchor ? anchors[raw] : raw;
+  if(S.projects.some(function(p){return paperId(p.ref)===raw})){ anchor = raw; h = "projects"; if(projFilter!=="All"){ projFilter = "All"; renderProjects(); } }
   if(routes.indexOf(h)<0) h="home";
   document.querySelectorAll(".page").forEach(function(p){ p.hidden = p.dataset.page!==h });
   document.querySelectorAll(".tab").forEach(function(t){ if(t.dataset.route===h) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current") });
   if(h==="travel"){ if(!mapBuilt){ buildMap(); mapBuilt=true } renderPassport() }
   document.title = pageTitles[h] ? pageTitles[h]+" | "+S.name : homeTitle;
   var target = anchor ? $("#"+anchor) : $("#page-"+h+" h1");
+  if(anchor===raw && raw.indexOf("wp-")===0){ target.classList.remove("hit"); void target.offsetWidth; target.classList.add("hit"); }
   if(anchor) target.scrollIntoView(); else window.scrollTo({top:0, behavior:"instant"});
   if(routed){ target.setAttribute("tabindex","-1"); target.focus({preventScroll:true}); }
   routed = true;
