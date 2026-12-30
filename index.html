@@ -136,13 +136,21 @@ window.SITE = {
   // Worded as on the resume. Prints in the resume ledger.
   interests: "Soccer, Weightlifting, Traveling in Asia, Cooking East Asian Food, Anime, Hip-Hop, K-Pop, and House Music",
 
+  // Picks from my 100 most-played songs of 2026, in order. "rank" is the spot on that list. Keep explicit songs off.
+  // "alt" describes the cat on the cover.
   playlist: [
-    { song: "ETA", artist: "NewJeans", genre: "K-Pop", cover: "photos/cat-6.png", url: "https://music.apple.com/us/song/1695951900" },
-    { song: "CRAZY", artist: "LE SSERAFIM", genre: "K-Pop", cover: "photos/cat-4.png", url: "https://music.apple.com/us/song/1766314540" },
-    { song: "MARS", artist: "TWICE", genre: "K-Pop", cover: "photos/cat-2.png", url: "https://music.apple.com/us/song/1813491006" },
-    { song: "Passionfruit", artist: "Drake", genre: "Hip-Hop", cover: "photos/cat-3.png", url: "https://music.apple.com/us/song/1440891494" },
-    { song: "MY EYES", artist: "Travis Scott", genre: "Hip-Hop", cover: "photos/cat-1.png", url: "https://music.apple.com/us/song/1699712644" },
-    { song: "Timeless", artist: "The Weeknd & Playboi Carti", genre: "Hip-Hop", cover: "photos/cat-7.png", url: "https://music.apple.com/us/song/1770380890" }
+    { rank: 4, song: "I CAN'T STOP ME", artist: "TWICE", genre: "K-Pop", cover: "photos/cat-sideeye.jpg", alt: "Orange cat giving the camera a wide-eyed side glance", url: "https://music.apple.com/us/song/1535654244" },
+    { rank: 15, song: "Gee", artist: "Girls' Generation", genre: "K-Pop", cover: "photos/cat-shelf.jpg", alt: "Orange cat looking up from a shelf", url: "https://music.apple.com/us/song/854890654" },
+    { rank: 17, song: "ETA", artist: "NewJeans", genre: "K-Pop", cover: "photos/cat-railing.jpg", alt: "Orange cat waiting behind a stair railing", url: "https://music.apple.com/us/song/1695951900" },
+    { rank: 23, song: "Perfect Night", artist: "LE SSERAFIM", genre: "K-Pop", cover: "photos/cat-porch.jpg", alt: "Orange cat on a deck lit by string lights at night", url: "https://music.apple.com/us/song/1712731159" },
+    { rank: 24, song: "Just Keep Watching", artist: "Tate McRae", genre: "Pop", cover: "photos/cat-bag.jpg", alt: "Orange cat watching from inside a paper bag", url: "https://music.apple.com/us/song/1810796703" },
+    { rank: 29, song: "Moonshot", artist: "Hoshimachi Suisei", genre: "J-Pop", cover: "photos/cat-cap.jpg", alt: "Orange cat wearing a red graduation cap", url: "https://music.apple.com/us/song/1858184301" },
+    { rank: 37, song: "Lose My Mind", artist: "Don Toliver & Doja Cat", genre: "Hip-Hop & R&B", cover: "photos/cat-sprawl.jpg", alt: "Orange cat stretched out asleep on its back", url: "https://music.apple.com/us/song/1810796700" },
+    { rank: 45, song: "SHADOWS", artist: "John Summit & LAVINIA", genre: "House", cover: "photos/cat-stairs.jpg", alt: "Orange cat lying across a stair, half in shadow", url: "https://music.apple.com/us/song/1874015654" },
+    { rank: 48, song: "ADRENA", artist: "YOASOBI", genre: "J-Pop", cover: "photos/cat-asleep.jpg", alt: "Orange cat fast asleep with its chin in the air", url: "https://music.apple.com/us/song/1861370949" },
+    { rank: 51, song: "Where You Are", artist: "John Summit & HAYLA", genre: "House", cover: "photos/cat-path.jpg", alt: "Orange cat seen from behind, looking down a brick path", url: "https://music.apple.com/us/song/1673828907" },
+    { rank: 66, song: "Clarity (BUNT. Remix)", artist: "Zedd & Foxes", genre: "House", cover: "photos/cat-closeup.jpg", alt: "Close view of an orange cat's green eyes and whiskers", url: "https://music.apple.com/us/song/1884195294" },
+    { rank: 89, song: "One Dance", artist: "Drake, Wizkid & Kyla", genre: "Hip-Hop & R&B", cover: "photos/cat-kitchen.jpg", alt: "Orange cat sitting upright on a tiled kitchen floor", url: "https://music.apple.com/us/song/1440841384" }
   ],
 
   // Working papers. "from" is the id of the job or campus role behind the work, and links the two together.
@@ -815,17 +823,49 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .concert .ph{aspect-ratio:4/3}
 .concert img{object-position:50% 66%}
 @media (max-width:460px){.gal.concert{grid-template-columns:minmax(0,1fr)}}
-/* Playlist sleeves */
-.crate{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.sleeve{display:flex;flex-direction:column;height:100%;padding:8px;background:var(--paper);box-shadow:var(--shadow);color:var(--ink);text-decoration:none}
-.sleeve:hover{outline:2px solid var(--ledger);outline-offset:1px}
-.sleeve img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--paper-2)}
-.track-info{display:grid;gap:4px;padding:10px 4px}
+/* Playlist: a turntable that stays in view, above a crate of sleeves */
+.disc{position:relative;display:block;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#1a211d 0 2px,#262e29 2px 4px);box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 8%,rgba(255,255,255,.16) 13%,transparent 18% 58%,rgba(255,255,255,.16) 63%,transparent 68%)}
+.disc img{position:absolute;inset:24%;width:52%;height:52%;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--manila)}
+.disc::after{content:"";position:absolute;inset:48.5%;border-radius:50%;background:#fbfcf6;box-shadow:0 0 0 1.5px #1a211d}
+.rcpt .pic .disc{width:60px}
+.deck{position:sticky;top:48px;z-index:1;display:grid;grid-template-columns:184px minmax(0,1fr);align-items:center;gap:22px;padding:14px 18px 14px 14px;background:var(--paper);border-top:6px solid var(--ledger);box-shadow:var(--shadow)}
+.platter{position:relative;padding:8px 34px 8px 8px;border-radius:8px;background:var(--desk-2)}
+.platter .disc{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.arm{position:absolute;top:12px;right:14px;width:5px;height:66%;border-radius:3px;background:var(--ink-soft);transform-origin:50% 6px;transform:rotate(19deg)}
+.arm::before{content:"";position:absolute;top:-4px;left:-6px;width:17px;height:17px;border-radius:50%;background:var(--ink)}
+.arm::after{content:"";position:absolute;bottom:-3px;left:-3px;width:11px;height:16px;border-radius:2px;background:var(--red-fill)}
+.deck h4{margin:6px 0 2px;font:400 1.6rem/1.15 var(--f-display);overflow-wrap:anywhere}
+.deck p{color:var(--ink-soft)}
+.deck .btn i{font-style:normal}
+.deck .btn{margin-top:14px;gap:.3em;white-space:nowrap}
+.crate-lead{margin:20px 0 14px;max-width:62ch;color:var(--ink-soft)}
+.crate{list-style:none;margin:0;padding:12px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 16px}
+.track{position:relative;display:flex;flex-direction:column;background:var(--paper);box-shadow:var(--shadow)}
+/* the record rises out of its sleeve on hover, and stays up while it is on the turntable */
+.track>.disc{position:absolute;z-index:-1;top:0;left:9%;width:82%;transition:transform .3s cubic-bezier(.2,.8,.2,1.2)}
+.crate{position:relative;z-index:0}
+.track:hover>.disc,.track.on>.disc{transform:translateY(-22px)}
+.sleeve{display:block;width:100%;padding:8px 8px 0;border:0;background:var(--paper);color:var(--ink);text-align:left;cursor:pointer}
+.sleeve img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:var(--paper-2)}
+.track.on .sleeve img{outline:3px solid var(--ledger);outline-offset:-3px}
+.track-info{display:grid;gap:4px;padding:10px 4px 4px}
 .track-info b{font:400 1.12rem/1.2 var(--f-display);overflow-wrap:anywhere}
-.track-info small{font:600 .67rem/1.3 var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft)}
-.track-info span:last-child{color:var(--carbon);font:600 .68rem/1.3 var(--f-mono)}
-.sleeve:hover .track-info span:last-child{text-decoration:underline}
-@media (max-width:560px){.crate{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.track-info span{font-size:.9rem;line-height:1.4;color:var(--ink-soft)}
+.track-info small,.deck small{font:600 .67rem/1.3 var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft)}
+.track>a{margin-top:auto;padding:4px 12px 12px;color:var(--carbon);font:600 .7rem/1.5 var(--f-mono)}
+@media (max-width:560px){
+  .crate{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}
+  .deck{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:10px}
+  .platter{padding:6px 22px 6px 6px}
+  .arm{right:9px;width:4px}.arm::before{left:-5px;width:14px;height:14px}.arm::after{width:9px;height:12px}
+  .deck h4{font-size:1.15rem;margin:3px 0 0}
+  .deck p{font-size:.86rem;line-height:1.35}
+  .deck .btn i{display:none}
+  .deck .btn{margin-top:8px;padding:8px 11px;font-size:.78rem}
+}
+@media (max-height:560px){.deck{position:static}}
 
 /* ---------- First-visit intro: adding machine tape ---------- */
 .intro{position:fixed;inset:0;z-index:100;background:var(--desk);display:grid;place-items:start center;overflow:auto;
@@ -941,7 +981,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
       </div>
 
       <div class="section" id="hobbies">
-        <div class="section-head"><h2>Off the books</h2><p>Photos from my travels, kitchen, and a Studio Ghibli concert, six favorites from my playlist, and a soccer transfer to run through the books.</p></div>
+        <div class="section-head"><h2>Off the books</h2><p>Photos from my travels, kitchen, and a Studio Ghibli concert, twelve of my most-played songs of 2026, and a soccer transfer to run through the books.</p></div>
         <div class="receipts" id="receipts"></div>
       </div>
     </div>
@@ -1220,14 +1260,13 @@ var hobbyIcons = {
   food:'<svg viewBox="0 0 60 60"><path d="M8 32h44a22 18 0 0 1-44 0z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 8l22 20M22 6l18 22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M20 52h20" stroke="currentColor" stroke-width="3"/></svg>',
   lifting:'<svg viewBox="0 0 60 60"><path d="M14 30h32" stroke="currentColor" stroke-width="4"/><rect x="6" y="18" width="8" height="24" rx="2" fill="currentColor"/><rect x="46" y="18" width="8" height="24" rx="2" fill="currentColor"/><rect x="1" y="23" width="5" height="14" rx="2" fill="currentColor"/><rect x="54" y="23" width="5" height="14" rx="2" fill="currentColor"/></svg>',
   soccer:'<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 20l9.5 6.9-3.6 11.2H24.1l-3.6-11.2z" fill="currentColor"/><path d="M30 20V7M39.5 26.9l12.4-4M35.9 38.1l7.6 10.5M24.1 38.1l-7.6 10.5M20.5 26.9l-12.4-4" stroke="currentColor" stroke-width="2.5"/></svg>',
-  music:'<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="30" r="15" fill="none" stroke="currentColor" stroke-width="1" opacity=".6"/><circle cx="30" cy="30" r="6" fill="currentColor"/></svg>',
   anime:'<svg viewBox="0 0 60 60"><rect x="8" y="12" width="44" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M25 21l12 7-12 7z" fill="currentColor"/><path d="M22 52l8-8 8 8" fill="none" stroke="currentColor" stroke-width="3"/></svg>'
 };
 function renderReceipts(){
   $("#receipts").innerHTML = S.hobbies.map(function(h,i){
     var n = (h.photos||[]).length;
     var music = h.id==="music";
-    var contents = '<span class="shop"><span>'+esc(h.title).replace(/[^\s,]+-[^\s,]+/g,'<span class="nw">$&</span>')+'</span></span><span class="pic" aria-hidden="true">'+(hobbyIcons[h.id]||hobbyIcons.music)+'</span><span class="hr"></span>';
+    var contents = '<span class="shop"><span>'+esc(h.title).replace(/[^\s,]+-[^\s,]+/g,'<span class="nw">$&</span>')+'</span></span><span class="pic" aria-hidden="true">'+(music ? disc(S.playlist[0].cover) : hobbyIcons[h.id]||"")+'</span><span class="hr"></span>';
     if(music) return '<button class="rcpt" type="button" data-act="playlist">'+contents+
       '<span class="ln"><span>TRACKS</span><span class="tnum">'+S.playlist.length+'</span></span><span class="thanks">OPEN PLAYLIST →</span></button>';
     if(h.transfer) return '<button class="rcpt" type="button" data-act="transfer">'+contents+
@@ -1265,20 +1304,49 @@ function resumePages(){
     {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; interests</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+esc(S.interests)+'</li></ul></div></div>'+pdf}
   ];
 }
-function playlistPage(){
-  var body = '<ul class="crate">'+S.playlist.map(function(t){
-    return '<li><a class="sleeve" href="'+esc(t.url)+'" target="_blank" rel="noopener">'+
-      '<img src="'+esc(t.cover)+'" alt="">'+
-      '<span class="track-info"><small>'+esc(t.genre)+'</small><b>'+esc(t.song)+'</b><span>'+esc(t.artist)+'</span><span>Apple Music ↗</span></span></a></li>';
-  }).join("")+'</ul>';
-  return {title:"My playlist", key:"playlist", html:body};
+function disc(src, alt){ return '<span class="disc">'+(src ? '<img src="'+esc(src)+'" alt="'+esc(alt||"")+'" loading="lazy">' : '')+'</span>'; }
+function trackTag(t){ return "No. "+t.rank+" · "+t.genre; }
+var crate = {on:0, genre:"All"};
+function openPlaylist(){
+  crate = {on:0, genre:"All"};
+  var genres = ["All"].concat(S.playlist.map(function(t){return t.genre}).filter(function(g,i,a){return a.indexOf(g)===i}));
+  openModal([{title:"My playlist", key:"playlist", html:'<div class="deck"><div class="platter" id="platter"></div><div id="deckInfo" role="status"></div></div>'+
+    '<p class="crate-lead">'+S.playlist.length+' picks from my 100 most-played songs of 2026, with my cat on every cover. The number is each song\'s spot on that list. Pick a sleeve to put it on the turntable.</p>'+
+    '<div class="filters" role="group" aria-label="Filter songs by genre">'+genres.map(function(g){return '<button class="chip" type="button" data-genre="'+esc(g)+'">'+esc(g)+'</button>'}).join("")+'</div>'+
+    '<ul class="crate" id="crate"></ul>'}]);
+  drawCrate(); drawDeck();
 }
+function drawCrate(){
+  $("#mBody").querySelectorAll("[data-genre]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.dataset.genre===crate.genre)) });
+  $("#crate").innerHTML = S.playlist.map(function(t,i){
+    if(crate.genre!=="All" && t.genre!==crate.genre) return "";
+    return '<li class="track" data-track="'+i+'">'+disc()+'<button class="sleeve" type="button" aria-label="Put '+esc(t.song)+' by '+esc(t.artist)+' on the turntable">'+
+      '<img src="'+esc(t.cover)+'" alt="" width="600" height="600"><span class="track-info"><small>'+esc(trackTag(t))+'</small><b>'+esc(t.song)+'</b><span>'+esc(t.artist)+'</span></span></button>'+
+      '<a href="'+esc(t.url)+'" target="_blank" rel="noopener" aria-label="'+esc(t.song)+' on Apple Music">Apple Music ↗</a></li>';
+  }).join("");
+  markTrack();
+}
+function markTrack(){
+  $("#crate").querySelectorAll(".track").forEach(function(li){
+    var on = +li.dataset.track===crate.on; li.classList.toggle("on", on); $(".sleeve",li).setAttribute("aria-pressed", String(on));
+  });
+}
+function drawDeck(){
+  var t = S.playlist[crate.on];
+  $("#platter").innerHTML = disc(t.cover, t.alt)+'<span class="arm" aria-hidden="true"></span>';
+  $("#deckInfo").innerHTML = '<small>'+esc(trackTag(t))+'</small><h4>'+esc(t.song)+'</h4><p>'+esc(t.artist)+'</p><a class="btn" href="'+esc(t.url)+'" target="_blank" rel="noopener" aria-label="Listen to '+esc(t.song)+' on Apple Music"><i>Listen on</i> Apple Music ↗</a>';
+}
+$("#mBody").addEventListener("click", function(e){
+  var g = e.target.closest("[data-genre]"), s = e.target.closest(".sleeve");
+  if(g){ crate.genre = g.dataset.genre; drawCrate(); }
+  if(s){ crate.on = +s.parentNode.dataset.track; markTrack(); drawDeck(); }
+});
 document.addEventListener("click", function(e){
   var o = e.target.closest("[data-act]");
   if(o){
     var a = o.dataset.act;
     if(a==="resume") openModal(resumePages(),0);
-    else if(a==="playlist") openModal([playlistPage()],0);
+    else if(a==="playlist") openPlaylist();
     else if(a==="transfer") openTransfer();
     else location.hash = a;
     return;

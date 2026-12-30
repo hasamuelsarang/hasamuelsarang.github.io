@@ -23,6 +23,11 @@ th,td{padding:9px 6px;border-bottom:1px solid var(--rule);text-align:left}
 th{font-weight:600;color:var(--ledger)}
 th+th,td+td{text-align:right}
 .stamp{display:inline-block;margin-top:22px;padding:6px 12px;border:3px solid var(--red);border-radius:6px;color:var(--red);font:600 1rem/1 "IBM Plex Mono",Menlo,monospace;letter-spacing:.14em;transform:rotate(-4deg)}
+figure{float:right;width:168px;margin:0 -8px 12px 20px;padding:8px 8px 10px;background:#fbfcf6;color:#1b2a23;box-shadow:0 6px 16px -6px rgba(0,0,0,.45);transform:rotate(3deg)}
+figure img{display:block;width:100%;height:auto}
+figcaption{margin-top:8px;font-size:.8rem;line-height:1.35;text-align:center}
+table{clear:both}
+@media (max-width:460px){figure{float:none;width:200px;margin:18px auto 22px}}
 nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:24px}
 a{color:var(--ledger);font-weight:600}
 a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -30,6 +35,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 </head>
 <body>
 <main>
+  <figure><img src="/photos/cat-bag.jpg" width="600" height="600" alt="Orange cat watching from inside a paper bag"><figcaption>Has seen nothing.</figcaption></figure>
   <p class="mono" style="margin:0">Journal entry 404</p>
   <h1>This entry was never posted.</h1>
   <p>The page you asked for isn't in the ledger. It may have moved, or the address may have a typo.</p>
