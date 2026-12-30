@@ -3,8 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Samuel Ha's Ledger</title>
-<meta name="description" content="Samuel Ha — Accounting & Accounting Information Systems student at Rutgers Business School, incoming PwC Tax intern.">
+<title>Samuel Ha | Rutgers Accounting Student and Incoming PwC Tax Intern</title>
+<meta name="description" content="Portfolio of Samuel Ha, an accounting student at Rutgers Business School and incoming PwC tax intern: reconciliation, tax, and leadership work, plus travel and hobbies.">
+<link rel="canonical" href="https://hasamuelsarang.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#dbe4dc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101915" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Samuel Ha's Ledger">
+<meta property="og:title" content="Samuel Ha | Rutgers Accounting Student and Incoming PwC Tax Intern">
+<meta property="og:description" content="Open the books: career journal, working papers, a reconciliation you can try, and a travel passport.">
+<meta property="og:url" content="https://hasamuelsarang.github.io/">
+<meta property="og:image" content="https://hasamuelsarang.github.io/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Samuel Ha's portrait clipped to a manila folder beside a ledger page listing Rutgers Business School, PwC tax intern, and class of 2029">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Samuel Ha","alternateName":"Sam Ha","url":"https://hasamuelsarang.github.io/","image":"https://hasamuelsarang.github.io/photos/headshot.jpg","jobTitle":"Accounting student","affiliation":{"@type":"CollegeOrUniversity","name":"Rutgers Business School"},"knowsAbout":["Accounting","Tax","Account reconciliation","Accounting information systems"],"sameAs":["https://www.linkedin.com/in/hasamuelsarang/"]}}
+</script>
+<script>try{var lamp=localStorage.getItem("sh-lamp");if(lamp)document.documentElement.setAttribute("data-theme",lamp==="on"?"light":"dark")}catch(e){}</script>
 
 <!-- ================================================================
      ✏️  EDIT YOUR CONTENT HERE
@@ -16,18 +35,28 @@
 window.SITE = {
   name: "Samuel Ha",
   preferredName: "Sam",
-  domain: "samuelha06.github.io",
+  domain: "hasamuelsarang.github.io",
   headline: "Accounting & AIS student at Rutgers Business School. Incoming PwC Tax intern.",
   location: "New Brunswick, NJ",
   email: "hasamuelsarang@gmail.com",
   phone: "(740) 331-0590",
   linkedin: "https://www.linkedin.com/in/hasamuelsarang/",
   photo: "photos/headshot.jpg",
+  resume: "Samuel-Ha-Resume.pdf",
 
   about: [
-    "I'm Samuel Ha, an Honors College student at Rutgers Business School studying Accounting & Accounting Information Systems, with a minor in Philosophy, Politics, and Economics.",
-    "I like work where the numbers have to tie out: reconciling invoices, processing study-abroad transactions, and reviewing tax returns for low-income families through VITA. In summer 2028 I'll join PwC's New York Tax practice as a Destination CPA Tax Intern."
+    "I'm Samuel Ha, an Honors College student at Rutgers Business School studying Accounting & Accounting Information Systems, with a minor in Philosophy, Politics, and Economics. On campus, I direct community service for Beta Alpha Psi and corporate partnerships for Phi Chi Theta.",
+    "I like work where the numbers have to tie out: reconciling invoices, processing study-abroad transactions, and reviewing tax returns for low-income families through VITA. In summer 2028 I'll join PwC's New York Tax practice as a Tax Intern."
   ],
+
+  // Adding-machine tape shown when the site opens: [label, figure]
+  intro: {
+    lines: [
+      ["RUTGERS BUSINESS SCHOOL", "HONORS"], ["B.S. ACCOUNTING & AIS", "2029"], ["GPA", "4.00"],
+      ["VITA RETURNS REVIEWED", "150+"], ["INVOICES RECONCILED", "1,000+"], ["STUDY ABROAD $ TRACKED", "$9M+"], ["PwC TAX INTERN", "SUM 2028"]
+    ],
+    welcome: "Accounting student, tax volunteer, and incoming PwC intern. Welcome to my books."
+  },
 
   education: {
     school: "Rutgers University, Rutgers Business School, Honors College",
@@ -35,44 +64,52 @@ window.SITE = {
     degree: "B.S. Accounting & Accounting Information Systems",
     minor: "Philosophy, Politics, and Economics",
     expected: "May 2029",
+    classYear: "2029",
     gpa: "4.0 / 4.0",
-    cpa: "CPA Education (NY): expected May 2029"
+    cpa: "CPA eligibility: on track to complete 150 credits by graduation",
+    // Personnel file card beside the introduction
+    file: [["School", "Rutgers Business School"], ["Program", "Honors College"], ["Major", "Accounting & AIS"], ["Minor", "PPE"], ["GPA", "4.0 / 4.0"], ["Class of", "May 2029"]]
   },
 
-  // Career timeline. "doc" picks the paper object: envelope, invoice, requisition, workpaper, legalpad
+  // Career timeline. "status" is incoming, current, or completed; change it when the resume does.
+  // "doc" picks the paper object: envelope, invoice, requisition, workpaper, legalpad
   experience: [
-    { org: "PwC", role: "Destination CPA Tax Intern (incoming)", place: "New York, NY", dates: "Summer 2028", short: "Joining the New York City Tax practice.", doc: "envelope",
+    { id: "pwc", org: "PwC", role: "Tax Intern", status: "incoming", place: "New York, NY", dates: "Summer 2028", short: "Joining the New York City Tax practice.", doc: "envelope",
       bullets: [] },
-    { org: "Central Jersey Process Service LLC", role: "Process Service Coordinator Intern", place: "New Brunswick, NJ", dates: "Sep 2026 – Present", short: "Reconciling overdue invoices in Stripe.", doc: "invoice",
+    { id: "cjps", org: "Central Jersey Process Service", role: "Process Service Coordinator Intern", status: "completed", place: "New Brunswick, NJ", dates: "Sep 2026 – Dec 2026", short: "Reconciled 1,000+ overdue invoices and built AI agents to flag discrepancies.", doc: "invoice",
       bullets: [
-        { text: "Reconcile 1,000+ overdue invoices totaling $100K+ in Stripe against service-of-process billing and case information", metric: "$100K+" },
-        { text: "Verify 200+ affidavits and invoices in ServeManager using API-imported Excel data to match job and service records", metric: "200+" } ] },
-    { org: "Rutgers Global Study Abroad", role: "Business Office Intern", place: "New Brunswick, NJ", dates: "Mar 2026 – Present", short: "Processing records for 90+ programs.", doc: "requisition",
+        { text: "Reconciled 1,000+ overdue invoices totaling $100K+ in Stripe, logging Zelle payments and check deposits in Excel", metric: "$100K+" },
+        { text: "Verified 200+ ServeManager affidavits and built AI agents that flagged discrepancies between affidavits and invoices", metric: "200+" } ] },
+    { id: "rgsa", org: "Rutgers Global Study Abroad", role: "Business Office Intern", status: "completed", place: "New Brunswick, NJ", dates: "Mar 2026 – Sep 2026", short: "Processed financial records for 90+ programs.", doc: "requisition",
       bullets: [
-        { text: "Process financial records for 90+ study abroad programs, supporting tracking and reporting of $9M+ in transactions", metric: "$9M+" },
-        { text: "Improve budgeting and reconciliation efficiency by 40% using purchase order and requisition data in RU Marketplace", metric: "40%" } ] },
-    { org: "NYU GROW Research Group", role: "Research Assistant", place: "New York, NY (Remote)", dates: "Aug 2024 – Present", short: "Co-authoring 2 studies on adolescent mental health.", doc: "workpaper",
+        { text: "Processed financial records for 90+ Rutgers study abroad programs, performing budgeting and account reconciliation", metric: "90+" },
+        { text: "Supported tracking and reporting of $9M+ in transactions using RU Marketplace purchase order and requisition data", metric: "$9M+" } ] },
+    { id: "nyu", org: "NYU GROW Research Group", role: "Research Assistant", status: "completed", place: "New York, NY (Remote)", dates: "Aug 2024 – Sep 2026", short: "Co-authored 2 studies on adolescent mental health.", doc: "workpaper",
       bullets: [
-        { text: "Co-author 2 research studies, including an outline accepted for presentation at the 2026 CLS Conference in the UK", metric: "2" },
-        { text: "Analyze mental health data from 7,000+ adolescents using regression models across ethnicity, sex, and social support", metric: "7,000+" } ] },
-    { org: "Arlen Law Firm LLC", role: "Legal Intern", place: "Hillsborough, NJ", dates: "Sep 2024 – Jan 2025", short: "Built the intern onboarding guide.", doc: "legalpad",
+        { text: "Co-authored 2 research studies, including an abstract accepted for presentation at the 2026 CLS Conference in the UK", metric: "2" },
+        { text: "Analyzed data from 7,000+ adolescents to compare mental health outcomes across ethnicity, sex, and social support", metric: "7,000+" } ] },
+    { id: "arlen", org: "Arlen Law Firm LLC", role: "Legal Intern", status: "completed", place: "Hillsborough, NJ", dates: "Sep 2024 – Jan 2025", short: "Built the intern onboarding guide.", doc: "legalpad",
       bullets: [
-        { text: "Accelerated training by 60% by developing a streamlined onboarding and knowledge transfer guide for new interns", metric: "60%" },
-        { text: "Reduced client call delays by 20% by coordinating case documentation and insurance communication for injury cases", metric: "20%" } ] }
+        { text: "Developed a streamlined onboarding and knowledge transfer guide for new interns" },
+        { text: "Coordinated case documentation and insurance communication for injury cases" } ] }
   ],
 
-  // Campus involvement. "object": taxform, card, ticket, nametag
+  // Campus involvement. "object": rolodex, taxform, card, ticket, nametag. "highlight" prints on the front.
   involvement: [
-    { org: "Beta Alpha Psi International Honor Society", role: "Community Service Director", dates: "Apr 2026 – Present", object: "taxform",
+    { id: "pct", org: "Phi Chi Theta Professional Business Fraternity", role: "Director of Corporate Partnerships", dates: "Dec 2026 – Present", object: "rolodex",
+      cards: [["Prospective partner firms", "10"], ["Career panel invitations", "5"]],
+      bullets: ["Manage outreach to 10 prospective partner firms and maintain a shared record of their recruiter and alumni contacts",
+                "Invite 5 employer representatives to speak on a spring career panel that will connect Rutgers students with recruiters"] },
+    { id: "bap", org: "Beta Alpha Psi International Honor Society", role: "Community Service Director", dates: "Apr 2026 – Present", object: "taxform", highlight: "150+ returns reviewed",
       bullets: ["Oversee 100+ student volunteers administering the IRS-sponsored Volunteer Income Tax Assistance (VITA) program",
-                "Review 150+ federal and state tax returns using TaxSlayer Pro for low-income New Brunswick community members"] },
-    { org: "Ascend Pan-Asian Leaders", role: "Social Chair", dates: "Apr 2026 – Present", object: "card",
-      bullets: ["Increase member engagement by 30% through organizing monthly networking events for 50+ active student members",
-                "Expand strategic partnerships by collaborating with 4+ Ascend chapters and business organizations on joint initiatives"] },
-    { org: "Rutgers University Korean Student Association", role: "Event Coordination Chair", dates: "Apr 2026 – Present", object: "ticket",
-      bullets: ["Manage planning and logistics for a 400+ attendee intercollegiate event featuring 8 contestants and a $6,000+ budget",
-                "Contribute to raising $1,000+ from bake sales and event raffle ticket sales, supporting fundraising and outreach efforts"] },
-    { org: "Rutgers Student Orientation and Transition Programs", role: "Orientation Leader", dates: "May 2026 – Aug 2026", object: "nametag",
+                "Reviewed 150+ federal and state tax returns in TaxSlayer Pro for low-income residents, earning a promotion to director"] },
+    { id: "ascend", org: "Ascend Pan-Asian Leaders", role: "Social Chair", dates: "Apr 2026 – Present", object: "card",
+      bullets: ["Engage the chapter's 60+ active student members by organizing networking and social events during the school year",
+                "Assembled 50+ hygiene kits for nonprofit Elijah's Promise while running the chapter's largest collaborative social event"] },
+    { id: "ksa", org: "Rutgers University Korean Student Association", role: "Event Coordination Chair", dates: "Apr 2026 – Present", object: "ticket", highlight: "500+ attendees", ticket: "Admit one · Fall game show",
+      bullets: ["Co-planned and emceed a 500+ attendee, 12-contestant game show with the startup Inyo, the club's biggest fall event",
+                "Raised $3K+ in club funds alongside the fundraising team through bake sales and ticket sales across multiple events"] },
+    { id: "orientation", org: "Rutgers Student Orientation and Transition Programs", role: "Orientation Leader", dates: "May 2026 – Aug 2026", object: "nametag",
       bullets: ["Led 10 orientation groups serving 120+ incoming students through peer advising, group facilitation, and campus tours",
                 "Stepped in to lead 3 activity sessions during a staffing shortage, earning a group award for initiative and adaptability"] }
   ],
@@ -98,7 +135,7 @@ window.SITE = {
       { src: "photos/animation-8.jpg", caption: "The Wind Rises in concert" }
     ] },
     { id: "music", title: "Hip-Hop & K-Pop" },
-    { id: "lifting", title: "Weightlifting" }
+    { id: "lifting", title: "Strength Training" }
   ],
 
   playlist: [
@@ -110,21 +147,39 @@ window.SITE = {
     { song: "Timeless", artist: "The Weeknd & Playboi Carti", genre: "Hip-Hop", cover: "photos/cat-7.png", url: "https://music.apple.com/us/song/1770380890" }
   ],
 
+  // Working papers. basis "prior" prints a PY mark for work that is no longer on the one-page resume.
+  // "practice" adds a link to the sample reconciliation.
   projects: [
-    { ref: "A-1", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service LLC", dates: "Sep 2026 – Present",
-      facts: ["Reconcile 1,000+ overdue invoices totaling $100K+", "Match Stripe records against service-of-process billing and case information"], tools: ["Stripe"] },
-    { ref: "A-2", tag: "Reconciliation", title: "Affidavit & invoice verification", source: "Central Jersey Process Service LLC", dates: "Sep 2026 – Present",
-      facts: ["Verify 200+ affidavits and invoices in ServeManager", "Use API-imported Excel data to match job and service records"], tools: ["ServeManager", "Excel"] },
-    { ref: "A-3", tag: "Reconciliation", title: "Study abroad budgeting & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Present",
-      facts: ["Financial records for 90+ study abroad programs", "Supports tracking and reporting of $9M+ in transactions", "40% more efficient budgeting and reconciliation using purchase order and requisition data"], tools: ["RU Marketplace"] },
-    { ref: "B-1", tag: "Research", title: "Adolescent mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Present",
-      facts: ["Co-author on 2 research studies", "Outline accepted for presentation at the 2026 CLS Conference in the UK", "Regression models on data from 7,000+ adolescents across ethnicity, sex, and social support"], tools: ["Regression models"] },
+    { ref: "A-1", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
+      facts: ["Reconciled 1,000+ overdue invoices totaling $100K+", "Logged Zelle payments and check deposits"], tools: ["Stripe", "Excel"] },
+    { ref: "A-2", tag: "Reconciliation", title: "Affidavit checks with AI agents", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
+      facts: ["Verified 200+ affidavits", "Built AI agents that flagged discrepancies between affidavits and invoices"], tools: ["ServeManager"], practice: true },
+    { ref: "A-3", tag: "Reconciliation", title: "Study abroad budgeting & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
+      facts: ["Processed financial records for 90+ study abroad programs", "Supported tracking and reporting of $9M+ in transactions", "Worked from purchase order and requisition data"], tools: ["RU Marketplace"] },
+    { ref: "B-1", tag: "Research", title: "Adolescent mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
+      facts: ["Co-authored 2 research studies", "Abstract accepted for presentation at the 2026 CLS Conference in the UK", "Compared outcomes for 7,000+ adolescents across ethnicity, sex, and social support"], tools: [] },
     { ref: "C-1", tag: "Tax", title: "VITA free tax filing program", source: "Beta Alpha Psi", dates: "Apr 2026 – Present",
-      facts: ["Oversee 100+ student volunteers in the IRS-sponsored VITA program", "Review 150+ federal and state returns for low-income New Brunswick community members"], tools: ["TaxSlayer Pro"] },
-    { ref: "D-1", tag: "Leadership", title: "Intern onboarding guide", source: "Arlen Law Firm LLC", dates: "Sep 2024 – Jan 2025",
-      facts: ["Streamlined onboarding and knowledge transfer guide for new interns", "Training accelerated by 60%"], tools: [] },
-    { ref: "D-2", tag: "Leadership", title: "Intercollegiate KSA event", source: "Rutgers University Korean Student Association", dates: "Apr 2026 – Present",
-      facts: ["400+ attendees, 8 contestants, $6,000+ budget", "Helped raise $1,000+ through bake sales and raffle ticket sales"], tools: [] }
+      facts: ["Oversee 100+ student volunteers in the IRS-sponsored VITA program", "Reviewed 150+ federal and state returns for low-income residents", "Promoted to director"], tools: ["TaxSlayer Pro"] },
+    { ref: "D-1", tag: "Leadership", title: "Corporate partnerships outreach", source: "Phi Chi Theta", dates: "Dec 2026 – Present",
+      facts: ["Manage outreach to 10 prospective partner firms", "Maintain a shared record of recruiter and alumni contacts", "Invite 5 employer representatives to a spring career panel"], tools: [] },
+    { ref: "D-2", tag: "Leadership", title: "KSA fall game show", source: "Rutgers University Korean Student Association", dates: "Nov 2026",
+      facts: ["Co-planned and emceed a 500+ attendee, 12-contestant show with the startup Inyo", "The club's biggest fall event"], tools: [] },
+    { ref: "D-3", tag: "Leadership", title: "Intern onboarding guide", source: "Arlen Law Firm LLC", dates: "Sep 2024 – Jan 2025", basis: "prior",
+      facts: ["Streamlined onboarding and knowledge transfer guide for new interns"], tools: [] }
+  ],
+
+  // Sample reconciliation on the Projects page. Every record is made up. "issue" marks an exception.
+  // "effect" is the label for its dollar difference on the tape.
+  practice: [
+    { ref: "1041", job: "Summons and complaint", billed: "Oct 2", amount: 85, served: "Oct 2", fee: 85 },
+    { ref: "1042", job: "Subpoena", billed: "Oct 5", amount: 172, served: "Oct 5", fee: 127, effect: "Swapped digits",
+      issue: "Swapped digits: $172 on the invoice, $127 on the record. The $45 difference divides evenly by 9, a classic sign of two digits trading places." },
+    { ref: "1043", job: "Eviction notice", billed: "Oct 6", amount: 95, served: "Oct 6", fee: 95 },
+    { ref: "1044", job: "Small claims notice", billed: "Oct 9", amount: 110, served: "", fee: 0, effect: "No service record",
+      issue: "No support: the job was billed, but nothing on file shows the papers were served." },
+    { ref: "1045", job: "Summons and complaint", billed: "Oct 12", amount: 85, served: "Oct 21", fee: 85,
+      issue: "Billed too early: the invoice is dated nine days before the papers were served. The amount is right, so the date needs fixing and the dollars don't." },
+    { ref: "1046", job: "Subpoena", billed: "Oct 14", amount: 140, served: "Oct 14", fee: 140 }
   ],
 
   // Travel map. type: "home", "visited", or "wishlist". lat/lon in decimal degrees.
@@ -153,17 +208,17 @@ window.SITE = {
     { name: "Rome, Italy", lat: 41.9028, lon: 12.4964, type: "wishlist" }
   ],
 
-  // Calculator keys on the Skills page. "uses" prints on the adding-machine tape.
+  // Calculator keys on the Skills page. "uses" prints on the tape; "name" is the full name when the key is short.
   skills: [
-    { key: "Excel", uses: "API-imported Excel data to match 200+ job and service records" },
-    { key: "Stripe", uses: "Reconciling 1,000+ overdue invoices totaling $100K+" },
+    { key: "Excel", name: "Microsoft Excel", uses: "Logged Zelle payments and check deposits against overdue invoices" },
+    { key: "Stripe", uses: "Reconciled 1,000+ overdue invoices totaling $100K+" },
     { key: "TaxSlayer Pro", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
-    { key: "ServeManager", uses: "Verified 200+ affidavits and invoices" },
-    { key: "RU Marketplace", uses: "Purchase order and requisition data, 40% faster reconciliation" },
-    { key: "Regression", uses: "Models on 7,000+ adolescents' mental health data" },
+    { key: "ServeManager", uses: "Verified 200+ affidavits" },
+    { key: "RU Marketplace", uses: "Purchase order and requisition data behind $9M+ in transactions" },
+    { key: "Claude Code", uses: "AI coding tool" },
+    { key: "Grok Bot", uses: "AI agent configuration" },
     { key: "PowerPoint", uses: "Microsoft Office" },
-    { key: "Word", uses: "Microsoft Office" },
-    { key: "Grok Bot AI", uses: "AI agent configuration" }
+    { key: "Word", uses: "Microsoft Office" }
   ],
   certifications: [
     { name: "VITA/TCE Basic Certification", issuer: "Internal Revenue Service", date: "Feb 2026" },
@@ -173,8 +228,13 @@ window.SITE = {
     { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" },
     { name: "Business Tax Foundations", issuer: "LinkedIn Learning", date: "Nov 11, 2026" }
   ],
-  honors: ["Dean's List (All Terms)", "Beta Alpha Psi Meritorious Award", "Beta Alpha Psi Academic Excellence Award"],
-  coursework: ["Intermediate Accounting I", "Financial Accounting", "International Business (Honors)", "Business Calculus"],
+  honors: ["Dean's List (Every Term)", "Beta Alpha Psi Meritorious Award", "Beta Alpha Psi Academic Excellence Award"],
+  // "when" labels courses that haven't finished yet. Remove it once a course is complete.
+  coursework: [
+    { name: "Intermediate Accounting I" }, { name: "Intermediate Accounting II", when: "Spring 2027" },
+    { name: "Accounting Information Systems", when: "Spring 2027" }, { name: "Financial Management", when: "Spring 2027" },
+    { name: "Financial Accounting" }, { name: "International Business (Honors)" }, { name: "Business Calculus" }
+  ],
   languages: [ { name: "English", level: "Native" }, { name: "Korean", level: "Conversational" } ]
 };
 </script>
@@ -198,6 +258,8 @@ window.SITE = {
   --ledger:#2c6a4d;     /* ledger green (accent) */
   --rule:#a9cbb8;       /* ruling lines */
   --red:#b3352b;        /* red ink, stamps */
+  --red-fill:#b3352b;   /* red and green surfaces that carry white text */
+  --ledger-fill:#2c6a4d;
   --carbon:#2d4f8e;     /* carbon-copy blue */
   --manila:#e6cf98;
   --manila-ink:#5a4520;
@@ -212,11 +274,11 @@ window.SITE = {
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --desk:#101915;--desk-2:#16221c;--paper:#1c2822;--paper-2:#22302a;--ink:#e3ece6;--ink-soft:#a3b5ab;
-  --ledger:#6cc39a;--rule:#2f4b3e;--red:#ff7d6e;--carbon:#93b3ff;--manila:#8a7342;--manila-ink:#f5e6c2;
+  --ledger:#6cc39a;--rule:#2f4b3e;--red:#ff7d6e;--red-fill:#a5382d;--ledger-fill:#2f7354;--carbon:#93b3ff;--manila:#715d31;--manila-ink:#f5e6c2;
   --navy:#2a3c63;--gold:#d9b862;--shadow:0 1px 0 rgba(0,0,0,.4),0 12px 28px -12px rgba(0,0,0,.8);color-scheme:dark}}
 :root[data-theme="dark"]{
   --desk:#101915;--desk-2:#16221c;--paper:#1c2822;--paper-2:#22302a;--ink:#e3ece6;--ink-soft:#a3b5ab;
-  --ledger:#6cc39a;--rule:#2f4b3e;--red:#ff7d6e;--carbon:#93b3ff;--manila:#8a7342;--manila-ink:#f5e6c2;
+  --ledger:#6cc39a;--rule:#2f4b3e;--red:#ff7d6e;--red-fill:#a5382d;--ledger-fill:#2f7354;--carbon:#93b3ff;--manila:#715d31;--manila-ink:#f5e6c2;
   --navy:#2a3c63;--gold:#d9b862;--shadow:0 1px 0 rgba(0,0,0,.4),0 12px 28px -12px rgba(0,0,0,.8);color-scheme:dark}
 
 *,*::before,*::after{box-sizing:border-box}
@@ -234,6 +296,8 @@ button{font:inherit;color:inherit}
 .mono{font-family:var(--f-mono)}
 .eyebrow{font:600 .72rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sr:focus{position:fixed;top:10px;left:10px;z-index:70;width:auto;height:auto;clip:auto;padding:10px 16px;background:var(--paper);border:2px solid var(--ink);border-radius:6px}
+#main:focus,h1:focus{outline:none}
 .tnum{font-variant-numeric:tabular-nums}
 
 /* ---------- Top bar with folder tabs ---------- */
@@ -258,13 +322,16 @@ button{font:inherit;color:inherit}
   .tabs::-webkit-scrollbar{display:none}
   .tab{padding:8px 12px 7px;font-size:.8rem}
 }
+.brand i{font-style:normal}
+@media (max-width:480px){.brand .long{display:none}}
+@media (max-width:360px){.tabs{gap:2px}.tab{padding:8px 8px 7px;font-size:.74rem}}
 
 /* ---------- Page scaffolding ---------- */
 main{min-height:60vh}
 .page[hidden]{display:none}
 .section{padding-block:56px 8px}
 .section-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:22px}
-.section-head h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}
+.section-head h1,.section-head h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}
 .section-head p{color:var(--ink-soft);max-width:60ch}
 .paper{background:var(--paper);box-shadow:var(--shadow);border-radius:3px}
 
@@ -277,9 +344,9 @@ main{min-height:60vh}
 .photo{position:relative;aspect-ratio:4/5;max-width:100%;background:var(--paper-2);border:6px solid var(--paper);box-shadow:0 2px 6px rgba(0,0,0,.18);transform:rotate(2.5deg);display:grid;place-items:center;overflow:hidden}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 40%;display:block}
 .photo .mono-ph{font:400 4.2rem/1 var(--f-display);color:var(--ledger);opacity:.85}
-.clip{position:absolute;top:-14px;left:50%;width:22px;height:46px;border:3px solid #8b9690;border-radius:12px;transform:translateX(-50%) rotate(4deg);z-index:2}
+.clip{position:absolute;top:2px;left:50%;width:22px;height:46px;border:3px solid #8b9690;border-radius:12px;transform:translateX(-50%) rotate(4deg);z-index:2}
 .folder dl{margin:18px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.82rem}
-.folder dt{font:600 .66rem/1.7 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.folder dt{font:600 .66rem/1.7 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;opacity:.92}
 .folder dd{margin:0;font-weight:600}
 .intro-copy h1{font-size:clamp(2.6rem,6vw,4.4rem);letter-spacing:-.01em}
 .intro-copy h1 .hand{display:block;font:400 clamp(1.6rem,3vw,2.1rem)/1 var(--f-hand);color:var(--red);transform:rotate(-2deg);margin-bottom:4px}
@@ -322,14 +389,15 @@ main{min-height:60vh}
 
 /* ---------- Journal (career timeline) ---------- */
 .journal{overflow:hidden}
-.journal-head,.jrow{display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:0;align-items:stretch}
+.journal-head,.jrow{display:grid;grid-template-columns:184px minmax(0,1fr) 92px;gap:0;align-items:stretch}
 .journal-head{background:var(--paper-2);border-bottom:2px solid var(--ledger);font:600 .7rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ledger)}
 .journal-head div,.jrow>*{padding:14px 16px}
 .journal-head div+div,.jrow>*+*{border-left:1px solid var(--rule)}
-.jrow{border:0;border-bottom:1px solid var(--rule);background:transparent;width:100%;text-align:left;cursor:pointer;transition:background .15s}
+.jrow{padding:0;border:0;border-bottom:1px solid var(--rule);background:transparent;width:100%;text-align:left;cursor:pointer;transition:background .15s}
 .jrow:hover{background:var(--paper-2)}
 .jrow:last-child{border-bottom:none}
 .jdate{font:500 .78rem/1.5 var(--f-mono);color:var(--ink-soft)}
+.jstat{display:inline-block;margin-top:6px;padding:3px 7px;border:1.5px solid var(--red);border-radius:4px;color:var(--red);font:600 .64rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;transform:rotate(-2deg)}
 .jacct b{display:block;font:700 1rem/1.35 var(--f-body);color:var(--ledger)}
 .jacct span{color:var(--ink-soft);font-size:.92rem}
 .jacct em{font-style:normal;font-weight:600;color:var(--ink)}
@@ -340,23 +408,37 @@ main{min-height:60vh}
   .journal-head{display:none}
   .jrow{grid-template-columns:minmax(0,1fr) 64px}
   .jrow .jdate{grid-column:1/-1;padding-bottom:0;border:none}
+  .jstat{margin:0 0 0 8px}
+  .jdate br{display:none}
   .jrow .jacct{border-left:none;padding-top:4px}
 }
 
 /* ---------- Involvement objects (flip) ---------- */
-.inv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-@media (max-width:1000px){.inv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:540px){.inv-grid{grid-template-columns:minmax(0,1fr)}}
-.flip{perspective:1200px;border:none;background:none;padding:0;cursor:pointer;text-align:left;min-height:290px}
-.flip-in{position:relative;height:100%;min-height:290px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+/* Three cards to a row. Any left over share a wider first row, so no card sits alone. */
+.inv-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.flip{position:relative;grid-column:span 2;perspective:1200px;min-height:290px}
+.flip.wide{grid-column:span 3}
+.flip-btn{position:absolute;inset:0;z-index:2;width:100%;padding:0;border:0;border-radius:6px;background:none;cursor:pointer}
+@media (max-width:1000px){.inv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.flip,.flip.wide{grid-column:auto}.flip.odd{grid-column:1/-1}}
+@media (max-width:620px){.inv-grid{grid-template-columns:minmax(0,1fr)}}
+.flip-in{display:grid;height:100%;min-height:290px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
 .flip.on .flip-in{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:6px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.face{position:relative;grid-area:1/1;min-width:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:6px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
 .face.back{transform:rotateY(180deg);background:var(--paper);padding:18px;gap:10px}
-.face.back h4{margin:0;font:400 1.05rem/1.25 var(--f-display)}
+.face.back h3{margin:0;font:400 1.05rem/1.25 var(--f-display)}
 .face.back ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:.88rem;color:var(--ink-soft)}
+.face.back .eyebrow{line-height:1.4}
 .face.back .dates{font:500 .72rem/1 var(--f-mono);color:var(--ink-soft)}
 .fobj{flex:1;min-height:0;display:flex;flex-direction:column}
-.f-card,.f-ticket,.f-tag{display:grid!important;place-items:center}
+.f-card,.f-ticket,.f-tag,.f-rolo{display:grid!important;place-items:center}
+/* rolodex: index cards on a spindle */
+.f-rolo{background:var(--desk-2);padding:30px 16px 18px}
+.rolo{position:relative;width:min(100%,340px);padding:12px 16px 26px;background:var(--paper);border-radius:5px;box-shadow:0 -7px 0 -3px var(--paper-2),0 -8px 0 -3px var(--rule),0 -14px 0 -6px var(--paper-2),0 -15px 0 -6px var(--rule),0 5px 12px rgba(0,0,0,.18)}
+.rolo::before{content:"PARTNERS";position:absolute;top:-17px;right:20px;padding:5px 10px 4px;border-radius:5px 5px 0 0;background:var(--red-fill);color:#fff;font:600 .6rem/1 var(--f-mono);letter-spacing:.12em}
+.rolo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:radial-gradient(circle 7px at 50% 100%,var(--desk-2) 97%,transparent) 0 0/50% 100%}
+.rolo b{display:block;padding-bottom:8px;border-bottom:2px solid var(--red);font:400 1.15rem/1.2 var(--f-display)}
+.rolo span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0 7px;border-bottom:1px solid var(--rule);font:500 .72rem/1.35 var(--f-mono)}
+.rolo i{font:400 1.5rem/1 var(--f-hand);color:var(--carbon)}
 .flip-cue{margin-top:auto;font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--carbon)}
 /* tax form */
 .f-tax{background:var(--paper);padding:14px;gap:8px;display:flex;flex-direction:column;font-family:var(--f-mono);font-size:.7rem;border-top:6px solid var(--carbon)}
@@ -368,7 +450,7 @@ main{min-height:60vh}
 .f-tax .sig i{display:block;font:400 1.5rem/1 var(--f-hand);color:var(--ink);font-style:normal}
 /* business card */
 .f-card{background:var(--desk-2);display:grid;place-items:center;padding:20px}
-.f-card .bc{width:100%;aspect-ratio:1.75;max-width:100%;background:var(--paper);box-shadow:0 4px 10px rgba(0,0,0,.15);transform:rotate(-3deg);padding:14px 16px;display:flex;flex-direction:column;justify-content:space-between;border-left:5px solid var(--red)}
+.f-card .bc{width:min(100%,320px);aspect-ratio:1.75;background:var(--paper);box-shadow:0 4px 10px rgba(0,0,0,.15);transform:rotate(-3deg);padding:14px 16px;display:flex;flex-direction:column;justify-content:space-between;border-left:5px solid var(--red)}
 .f-card .bc b{font:400 1.15rem/1.1 var(--f-display)}
 .f-card .bc span{display:block;font:500 .62rem/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
 /* raffle ticket */
@@ -383,7 +465,7 @@ main{min-height:60vh}
 .tk .stub{writing-mode:vertical-rl;display:grid;place-items:center;text-align:center}
 /* name tag */
 .f-tag{background:var(--desk-2);display:grid;place-items:center;padding:16px}
-.nt{width:100%;background:var(--red);border-radius:12px;padding:10px 0 12px;color:#fff;text-align:center;transform:rotate(-2deg);box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.nt{width:min(100%,340px);background:var(--red-fill);border-radius:12px;padding:10px 0 12px;color:#fff;text-align:center;transform:rotate(-2deg);box-shadow:0 4px 10px rgba(0,0,0,.18)}
 .nt b{display:block;font:700 1.35rem/1 var(--f-body);letter-spacing:.06em}
 .nt small{display:block;font:600 .62rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
 .nt div{margin:8px 10px 0;background:#fff;border-radius:4px;padding:14px 6px;color:#1b2a23;font:400 2rem/1 var(--f-hand)}
@@ -416,37 +498,74 @@ button.rcpt:hover,.rcpt:focus-visible{transform:translateY(-6px) rotate(0)}
 @media (max-width:760px){.remit-in{grid-template-columns:minmax(0,1fr);padding:22px 18px}}
 .remit h2{font-size:clamp(1.8rem,3.5vw,2.5rem)}
 .remit p{color:var(--ink-soft);margin-top:10px;max-width:46ch}
+.remit .micr{max-width:none;margin-top:16px;line-height:1.7;letter-spacing:.14em}
 .fields{display:grid;gap:10px;align-content:start}
 .field{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:10px;border-bottom:1px solid var(--rule);padding-bottom:8px}
 .field label,.field .k{font:600 .66rem/1.2 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
 .field .v{font:500 .95rem/1.4 var(--f-mono);overflow-wrap:anywhere;user-select:all}
 .field .v a{color:var(--carbon)}
-.copy{border:1.5px solid var(--ink-soft);background:transparent;border-radius:4px;padding:4px 8px;font:600 .66rem/1 var(--f-mono);cursor:pointer;color:var(--ink-soft)}
+@media (max-width:480px){.field{grid-template-columns:76px minmax(0,1fr) auto}.field .v{font-size:.86rem}}
+.copy{border:1.5px solid var(--ink-soft);background:transparent;border-radius:4px;padding:4px 10px;min-height:28px;font:600 .66rem/1 var(--f-mono);cursor:pointer;color:var(--ink-soft)}
 .micr{margin-top:14px;font:500 .8rem/1 var(--f-mono);letter-spacing:.24em;color:var(--ink-soft);overflow-wrap:anywhere}
 
 footer{padding-block:20px 50px;font:500 .74rem/1.6 var(--f-mono);color:var(--ink-soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
-.linkbtn{border:none;background:none;padding:0;color:var(--carbon);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.foot-tools{display:flex;flex-wrap:wrap;gap:4px 20px}
+.linkbtn{border:none;background:none;padding:4px 0;color:var(--carbon);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- Projects: working papers ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{border:1.5px solid var(--ink-soft);background:transparent;border-radius:999px;padding:6px 12px;font:600 .74rem/1 var(--f-mono);cursor:pointer;color:var(--ink-soft)}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--desk)}
 .wp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
-.wp{position:relative;background:var(--paper);box-shadow:var(--shadow);padding:0 0 18px;
-  background-image:linear-gradient(var(--rule) 1px,transparent 1px);background-size:100% 28px;background-position:0 74px}
+.wp{position:relative;background:var(--paper);box-shadow:var(--shadow);padding:0 0 18px}
 .wp-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:16px 18px 12px;background:var(--paper);border-bottom:2px solid var(--ledger)}
-.wp-top h3{font-size:1.25rem}
+.wp-top h2{margin-top:7px;font-size:1.25rem}
 .wp-top .src{font:500 .72rem/1.4 var(--f-mono);color:var(--ink-soft);margin-top:4px}
 .wpref{align-self:start;font:600 .9rem/1 var(--f-mono);color:var(--red);border:2px solid var(--red);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;transform:rotate(-8deg)}
-.wp ul{list-style:none;margin:0;padding:6px 18px 0 18px;display:grid}
+.wp ul{list-style:none;margin:0;padding:4px 18px 0;display:grid;background:linear-gradient(transparent 27px,var(--rule) 27px) 0 4px/100% 28px}
 .wp li{display:grid;grid-template-columns:22px minmax(0,1fr);line-height:28px;font-size:.93rem}
 .wp li .tick{font-size:1.5rem;line-height:28px}
 .wp .tools{display:flex;flex-wrap:wrap;gap:6px;padding:12px 18px 0}
 .wp .tools span{font:600 .68rem/1 var(--f-mono);padding:5px 8px;border-radius:4px;background:var(--paper-2);border:1px solid var(--rule)}
 .wp .prep{display:flex;justify-content:space-between;gap:10px;padding:12px 18px 0;font:500 .68rem/1.4 var(--f-mono);color:var(--ink-soft)}
 .wp .prep i{font:400 1.2rem/1 var(--f-hand);font-style:normal;color:var(--ink)}
+.wp li .py{font:600 .68rem/28px var(--f-mono);color:var(--red)}
+.wp .try{padding:12px 18px 0}
 .legend{margin-top:22px;font:500 .74rem/1.6 var(--f-mono);color:var(--ink-soft)}
+
+/* ---------- Practice reconciliation ---------- */
+.recon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:24px;align-items:start}
+.rhead,.rrow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 252px}
+.rhead{background:var(--paper-2);border-bottom:2px solid var(--ledger);font:600 .7rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ledger)}
+.rhead div,.rrow>div{padding:14px 16px}
+.rhead div+div,.rrow>div+div{border-left:1px solid var(--rule)}
+.recon ol{list-style:none;margin:0;padding:0}
+.rrow{border-bottom:1px solid var(--rule)}
+.rrow b{display:block;margin:2px 0;font:700 .95rem/1.35 var(--f-body)}
+.rrow .no{font:600 .68rem/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--carbon)}
+.rrow .amt{display:flex;flex-wrap:wrap;gap:0 10px;font:500 .8rem/1.5 var(--f-mono);color:var(--ink-soft)}
+.rrow .none b{color:var(--red)}
+.marks{display:flex;gap:8px;align-items:center}
+.mk{flex:1;min-height:40px;padding:6px;white-space:nowrap;border:1.5px solid var(--ink-soft);border-radius:6px;background:transparent;color:var(--ink);font:600 .72rem/1.1 var(--f-mono);cursor:pointer}
+.mk:hover:not([disabled]){background:var(--paper-2)}
+.mk[aria-pressed="true"]{background:var(--ledger-fill);border-color:var(--ledger-fill);color:#fff}
+.mk.ex[aria-pressed="true"]{background:var(--red-fill);border-color:var(--red-fill)}
+.mk[disabled]{cursor:default}
+.mk[disabled][aria-pressed="false"]{opacity:.4}
+.rnote{grid-column:1/-1;margin:0;padding:10px 16px 12px;border-top:1px dashed var(--rule);background:var(--paper-2);font-size:.9rem;color:var(--ink-soft)}
+.rnote strong{color:var(--ledger)}
+.rrow.miss .rnote strong{color:var(--red)}
+.recon-foot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:14px 16px;background:var(--paper-2);border-top:2px double var(--ledger);font:500 .78rem/1.5 var(--f-mono);color:var(--ink-soft)}
+.btn[disabled]{opacity:.45;box-shadow:none;cursor:default;transform:none}
+.tape .rubber{position:static;display:inline-block;margin:18px 0 6px 4px;transform:rotate(-4deg)}
+@media (max-width:960px){.recon{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+  .rhead{display:none}
+  .rrow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rrow>div{padding:12px 14px}
+  .rrow>.marks{grid-column:1/-1;border-left:0;padding-top:0}
+}
 
 /* ---------- Travel ---------- */
 .travel-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
@@ -470,7 +589,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .map-ui{position:absolute;right:calc(10px + env(safe-area-inset-right,0px));top:10px;display:grid;gap:6px}
 .map-ui button{width:36px;height:36px;border-radius:6px;border:1.5px solid var(--ink);background:var(--paper);font:600 1rem/1 var(--f-mono);cursor:pointer}
 .map-key{position:absolute;left:10px;bottom:10px;display:flex;flex-wrap:wrap;gap:6px}
-.map-key button{display:flex;align-items:center;gap:6px;padding:5px 9px;border-radius:999px;border:1.5px solid var(--ink-soft);background:var(--paper);font:600 .68rem/1 var(--f-mono);cursor:pointer;color:var(--ink)}
+.map-key button{display:flex;align-items:center;gap:6px;min-height:28px;padding:5px 9px;border-radius:999px;border:1.5px solid var(--ink-soft);background:var(--paper);font:600 .68rem/1 var(--f-mono);cursor:pointer;color:var(--ink)}
 .map-key button[aria-pressed="false"]{opacity:.45;text-decoration:line-through}
 .sw{width:10px;height:10px;border-radius:50%;display:inline-block}
 .sw.home{background:var(--red)}.sw.visited{background:var(--ledger)}.sw.wishlist{border:2px solid var(--carbon)}
@@ -479,7 +598,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .pop small{font:500 .68rem/1.4 var(--f-mono);color:var(--ink-soft);text-transform:uppercase;letter-spacing:.08em}
 .pop-close{position:absolute;top:4px;right:4px;width:28px;height:28px;border:0;background:transparent;color:var(--ink);font-size:1.15rem;cursor:pointer}
 .itin{background:var(--paper);box-shadow:var(--shadow)}
-.itin h3{font-size:1.1rem;padding:14px 16px;border-bottom:2px solid var(--ledger)}
+.itin h2{font-size:1.1rem;padding:14px 16px;border-bottom:2px solid var(--ledger)}
 .itin ol{list-style:none;margin:0;padding:0;max-height:23rem;overflow:auto}
 .itin .itin-group{position:sticky;top:0;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule)}
 .itin li button{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:11px 16px;border:none;border-bottom:1px solid var(--rule);background:transparent;cursor:pointer;text-align:left;font-size:.9rem}
@@ -504,9 +623,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .ppage.cover .emb::after{content:"";position:absolute;inset:14px 26px;border:2px solid var(--gold);border-radius:50%}
 .ppage.cover b{font:600 1.05rem/1 var(--f-mono);letter-spacing:.3em}
 .ppage.cover small{font:500 .7rem/1.4 var(--f-mono);letter-spacing:.18em}
-.ppage.cover .open-cue{margin-top:18px;font:400 1.5rem/1 var(--f-hand);color:var(--paper);opacity:.8}
+.ppage.cover .open-cue{margin-top:18px;font:400 1.5rem/1 var(--f-hand);color:#fbfcf6;opacity:.85}
 .ppage.endpaper{background:var(--navy);background-image:repeating-linear-gradient(45deg,transparent 0 10px,rgba(255,255,255,.05) 10px 11px);color:var(--gold);justify-content:center;text-align:center}
-.ppage.endpaper p{font:400 1.6rem/1.2 var(--f-hand);color:var(--paper)}
+.ppage.endpaper p{font:400 1.6rem/1.2 var(--f-hand);color:#fbfcf6}
 .ppage.endpaper small{font:500 .66rem/1.5 var(--f-mono);letter-spacing:.14em;text-transform:uppercase}
 .ppage.blank{background-color:var(--paper)}
 /* the turning leaf */
@@ -527,7 +646,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   .pbook.closed{transform:none}
 }
 .ppage .pno{position:absolute;bottom:8px;right:12px;font:500 .62rem/1 var(--f-mono);color:var(--ink-soft)}
-.ppage h4{margin:0;font:600 .66rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--carbon)}
+.ppage h3{margin:0;font:600 .66rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--carbon)}
 .idpage{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px}
 .idpage .photo{border-width:4px;transform:none}
 .idpage dl{margin:0;display:grid;gap:6px;font-size:.82rem}
@@ -556,8 +675,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
 .key{border:none;border-radius:10px;min-height:56px;padding:6px;background:#eef1ea;color:#14231b;font:600 .72rem/1.15 var(--f-mono);cursor:pointer;box-shadow:0 4px 0 #9aa69f;transition:transform .08s,box-shadow .08s;overflow-wrap:anywhere}
 .key:active,.key.pressed{transform:translateY(3px);box-shadow:0 1px 0 #9aa69f}
-.key.op{background:var(--red);color:#fff;box-shadow:0 4px 0 #6d1d17}
-.key.eq{background:var(--ledger);color:#fff;box-shadow:0 4px 0 #173b2a}
+.key.op{background:var(--red-fill);color:#fff;box-shadow:0 4px 0 #6d1d17}
+.key.eq{background:var(--ledger-fill);color:#fff;box-shadow:0 4px 0 #173b2a}
 .tapebox{position:relative}
 .tape{background:var(--paper);width:min(100%,460px);padding:16px 18px 30px;font:500 .8rem/1.6 var(--f-mono);box-shadow:var(--shadow);min-height:220px;
   -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/12px 8px repeat-x;
@@ -571,7 +690,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}
 .cert{position:relative;background:var(--paper);box-shadow:var(--shadow);padding:22px 20px 20px 20px;border:1px solid var(--rule);outline:4px double var(--rule);outline-offset:-10px;min-height:170px;display:flex;flex-direction:column;gap:6px}
 .cert .seal{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,var(--gold) 55%,transparent 56%),repeating-conic-gradient(var(--gold) 0 10deg,transparent 10deg 20deg);opacity:.9}
-.cert h4{margin:4px 0 0;font:400 1.1rem/1.25 var(--f-display);padding-right:44px}
+.cert h3{margin:4px 0 0;font:400 1.1rem/1.25 var(--f-display);padding-right:44px}
 .cert .who{font:500 .74rem/1.4 var(--f-mono);color:var(--ink-soft);margin-top:auto;padding-right:52px}
 .mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
 @media (max-width:860px){.mini-grid{grid-template-columns:minmax(0,1fr)}}
@@ -609,13 +728,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .doc.workpaper{background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:22px 22px;background-color:var(--paper)}
 .doc.legalpad{background:#f7eda0;color:#1b2a23;background-image:linear-gradient(transparent 31px,#9db7d8 32px);background-size:100% 32px;padding-left:64px;box-shadow:inset 50px 0 0 -48px #d9534f,var(--shadow)}
 .doc.legalpad .meta{color:#4b5d54}
+.doc.legalpad .rubber{color:#a32c23;border-color:#a32c23}
 .doc.legalpad ul{font:400 1.45rem/32px var(--f-hand);padding-left:18px;margin:16px 0 0}
 .doc.envelope{background:var(--manila);color:var(--manila-ink);min-height:260px;display:grid;align-content:center;justify-items:center;text-align:center;gap:8px}
 .doc.envelope::before{content:"";position:absolute;inset:0 0 auto;height:55%;background:linear-gradient(to bottom right,transparent 49.6%,rgba(0,0,0,.12) 50%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49.6%,rgba(0,0,0,.12) 50%) right/50% 100% no-repeat}
-.wax{width:54px;height:54px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font:400 1.1rem/1 var(--f-display);box-shadow:inset 0 0 0 4px rgba(255,255,255,.25);z-index:1}
+.wax{width:54px;height:54px;border-radius:50%;background:var(--red-fill);display:grid;place-items:center;color:#fff;font:400 1.1rem/1 var(--f-display);box-shadow:inset 0 0 0 4px rgba(255,255,255,.25);z-index:1}
 .doc .signoff{margin-top:16px;display:flex;justify-content:space-between;gap:12px;font:500 .7rem/1.4 var(--f-mono);color:var(--ink-soft)}
 .doc .signoff i{font:400 1.5rem/1 var(--f-hand);font-style:normal;color:var(--ink);display:block}
 
+/* audit checklist and report */
+.audit{list-style:none;margin:18px 0 0;padding:0}
+.audit li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--rule)}
+.audit .tnum{font:500 .8rem/1 var(--f-mono);color:var(--ink-soft)}
+.audit a{color:var(--ink)}
+.doc.report p{margin-top:14px;max-width:58ch}
+.doc.report .eyebrow{margin-top:0}
+.doc.report h4{margin-top:10px;padding-right:150px}
+@media (max-width:560px){.doc.report .rubber{position:static;display:inline-block;margin-bottom:14px}.doc.report h4{padding-right:0}}
+.nb-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 /* resume notebook */
 .nb{background:var(--paper);box-shadow:var(--shadow);border-left:22px solid var(--ledger);padding:22px 22px 22px 26px;min-height:380px;
   background-image:linear-gradient(90deg,transparent 0 30px,color-mix(in srgb,var(--red) 40%,transparent) 30px 31px,transparent 31px),linear-gradient(var(--rule) 1px,transparent 1px);background-size:100% 100%,100% 30px;background-position:-26px 0,0 58px}
@@ -695,12 +825,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 }
 </style>
+</head>
+<body>
 
 <!-- ======================= MARKUP ======================= -->
-<a class="sr" href="#main">Skip to content</a>
+<a class="sr" id="skipLink" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="#home"><b id="brandName">Samuel Ha</b><span>General ledger · samuelha06.github.io</span></a>
+    <a class="brand" href="#home"><b id="brandName">Samuel Ha</b><span><i class="long">General ledger · </i><i id="brandDomain">hasamuelsarang.github.io</i></span></a>
     <button class="vouch" id="vouch" type="button" title="Items you've opened and checked"><span id="vouchText">Vouched 0/0</span></button>
     <nav class="tabs" aria-label="Pages">
       <a class="tab" href="#home" data-route="home">Home</a>
@@ -711,7 +843,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   </div>
 </header>
 
-<main id="main">
+<main id="main" tabindex="-1">
+  <noscript><div class="wrap" style="padding-block:32px"><h1>Samuel Ha</h1><p>Accounting &amp; AIS student at Rutgers Business School. Incoming PwC Tax intern.</p><p><a href="Samuel-Ha-Resume.pdf">Resume (PDF)</a> · <a href="mailto:hasamuelsarang@gmail.com">hasamuelsarang@gmail.com</a> · <a href="https://www.linkedin.com/in/hasamuelsarang/">LinkedIn</a></p><p>The rest of this ledger needs JavaScript to open.</p></div></noscript>
   <!-- HOME -->
   <section class="page" id="page-home" data-page="home">
     <div class="wrap">
@@ -727,7 +860,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
           <div class="body" id="heroAbout"></div>
           <div class="cta-row">
             <a class="btn primary" href="#home" id="goJournal">See my experience</a>
-            <button class="btn" type="button" id="openResume">Open the ledger (resume)</button>
+            <button class="btn" type="button" id="openResume">Resume ledger</button>
+            <a class="btn" id="heroResume" href="Samuel-Ha-Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
           </div>
         </div>
         <div class="tray" aria-label="Things on my desk">
@@ -735,7 +869,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
           <button class="obj" type="button" data-act="playlist"><span class="hint">Interact ↵</span><span class="art">
             <svg width="78" height="78" viewBox="0 0 80 80" aria-hidden="true"><path d="M14 46 V40 a26 26 0 0 1 52 0 v6" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><rect x="6" y="42" width="18" height="28" rx="7" fill="var(--red)"/><rect x="56" y="42" width="18" height="28" rx="7" fill="var(--red)"/><rect x="11" y="47" width="8" height="18" rx="3" fill="var(--ink)" opacity=".35"/><rect x="61" y="47" width="8" height="18" rx="3" fill="var(--ink)" opacity=".35"/></svg>
           </span><span class="label">Playlist</span></button>
-          <button class="obj" type="button" data-act="travel"><span class="hint">Interact ↵</span><span class="art"><span class="pass"></span></span><span class="label">Passport</span></button>
+          <button class="obj" type="button" data-act="passport"><span class="hint">Interact ↵</span><span class="art"><span class="pass"></span></span><span class="label">Passport</span></button>
           <button class="obj" type="button" data-act="skills"><span class="hint">Interact ↵</span><span class="art"><span class="calc-mini"><b></b><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span></span><span class="label">Calculator</span></button>
         </div>
       </div>
@@ -766,10 +900,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   <section class="page" id="page-projects" data-page="projects" hidden>
     <div class="wrap">
       <div class="section">
-        <div class="section-head"><h2>Working papers</h2><p>The projects behind the job titles, filed the way an auditor files evidence: a reference, the facts, and a tick mark once each fact checks out against my resume.</p></div>
+        <div class="section-head"><h1>Working papers</h1><p>The projects behind the job titles, filed the way an auditor files evidence: a reference, the facts, and a tick mark once each fact checks out against my resume. You can also <a href="#practice">try a reconciliation yourself</a>.</p></div>
         <div class="filters" id="projFilters" role="group" aria-label="Filter projects"></div>
         <div class="wp-grid" id="wpGrid"></div>
-        <p class="legend">Tick-mark legend: <span style="color:var(--red);font-family:var(--f-hand);font-size:1.3rem">✓</span> agreed to resume without exception.</p>
+        <p class="legend">Tick-mark legend: <span style="color:var(--red);font-family:var(--f-hand);font-size:1.3rem">✓</span> agreed to resume without exception. <span style="color:var(--red);font-weight:600">PY</span> carried forward from an earlier resume.</p>
+      </div>
+      <div class="section" id="practice">
+        <div class="section-head"><h2>Reconcile it yourself</h2><p>Six sample invoices beside six sample service records, all made up. Mark each pair, then sign off to see how the books tie out.</p></div>
+        <div class="recon">
+          <div class="paper">
+            <div class="rhead" aria-hidden="true"><div>Invoice</div><div>Service record</div><div>Your mark</div></div>
+            <ol id="reconRows"></ol>
+            <div class="recon-foot"><span id="reconCount" role="status"></span><button class="btn primary" type="button" id="reconSign">Sign off</button></div>
+          </div>
+          <div class="tape" id="reconTape" role="status"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -778,16 +923,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   <section class="page" id="page-travel" data-page="travel" hidden>
     <div class="wrap">
       <div class="section">
-        <div class="section-head"><h2>Travel ledger</h2><p>Where I live, where I've been, and where I want to go. Drag to pan, use + and − to zoom, or pick a place from the itinerary.</p></div>
+        <div class="section-head"><h1>Travel ledger</h1><p>Where I live, where I've been, and where I want to go. Drag to pan, use + and − to zoom, or pick a place from the itinerary.</p></div>
         <div class="travel-grid">
           <div class="mapbox" id="mapbox">
             <svg id="map" viewBox="0 0 1000 520" role="group" aria-label="World map of places"></svg>
             <div class="map-ui"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zhome" aria-label="Zoom to home region" title="Home region">⌂</button><button type="button" id="zworld" aria-label="Show whole world" title="Whole world">◯</button></div>
             <div class="map-key" id="mapKey"></div>
           </div>
-          <aside class="itin" aria-label="List of places"><h3>Itinerary</h3><ol id="itin"></ol></aside>
+          <aside class="itin" aria-label="List of places"><h2>Itinerary</h2><ol id="itin"></ol></aside>
         </div>
-        <div class="passport-wrap">
+        <div class="passport-wrap" id="passport">
           <div class="section-head" style="margin:0;justify-content:center;text-align:center"><h2>Passport</h2></div>
           <div class="pbook" id="pbook"><div class="ppage" id="pL"></div><div class="ppage" id="pR"></div></div>
           <div class="pnav"><button class="ibtn" type="button" id="pPrev" aria-label="Previous pages">←</button><span id="pCount"></span><button class="ibtn" type="button" id="pNext" aria-label="Next pages">→</button></div>
@@ -800,7 +945,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   <section class="page" id="page-skills" data-page="skills" hidden>
     <div class="wrap">
       <div class="section">
-        <div class="section-head"><h2>Skills</h2><p>Press a key. The tape prints where I've actually used that tool.</p></div>
+        <div class="section-head"><h1>Skills</h1><p>Press a key. The tape prints where I've actually used that tool.</p></div>
         <div class="skills-grid">
           <div class="calc">
             <div class="brandline"><span>HA-2029</span><span>AUDIT TAPE</span></div>
@@ -830,7 +975,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
           <p class="eyebrow">Remittance advice</p>
           <h2 id="contactTitle">Let's talk.</h2>
           <p>Recruiters, classmates, and VITA clients welcome. Email is the fastest way to reach me.</p>
-          <p class="micr tnum" aria-hidden="true">⑈ 2029 ⑈ 4.00 ⑆ SAMUELHA06.GITHUB.IO ⑈</p>
+          <p class="micr tnum" id="micr" aria-hidden="true"></p>
         </div>
         <div class="fields" id="contactFields"></div>
       </div>
@@ -838,7 +983,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   </div>
 </main>
 
-<footer><div class="wrap"><span id="footName">© Samuel Ha</span><button class="linkbtn replay" type="button" id="replayIntro">↻ Replay intro</button></div></footer>
+<footer><div class="wrap"><span id="footName">© Samuel Ha</span><span class="foot-tools"><button class="linkbtn" type="button" id="lamp" title="Switch between light and dark">Desk lamp: on</button><button class="linkbtn replay" type="button" id="replayIntro">↻ Replay intro</button></span></div></footer>
 
 <!-- Modal -->
 <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
@@ -855,7 +1000,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 </div>
 
 <!-- Intro -->
-<div class="intro" id="intro" hidden aria-label="Introduction">
+<div class="intro" id="intro" hidden role="dialog" aria-modal="true" aria-label="Introduction">
   <button class="btn skip" type="button" id="introSkip">Skip intro</button>
   <div class="machine">
     <div class="machine-body"><span>SH · ADDING MACHINE</span><span class="lamp" aria-hidden="true"></span></div>
@@ -876,68 +1021,102 @@ var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)")
 var store = {get:function(k){try{return localStorage.getItem(k)}catch(e){return null}}, set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 var initials = S.name.split(" ").map(function(w){return w[0]}).join("");
 
-function photoHTML(src, alt){
-  if(src) return '<img src="'+esc(src)+'" alt="'+esc(alt||"")+'" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'mono-ph\',textContent:\''+esc(initials)+'\'}))">';
+function photoHTML(src, alt, first){
+  if(src) return '<img src="'+esc(src)+'" alt="'+esc(alt||"")+'"'+(first?' fetchpriority="high"':' loading="lazy"')+' onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'mono-ph\',textContent:\''+esc(initials)+'\'}))">';
   return '<span class="mono-ph" aria-hidden="true">'+esc(initials)+'</span>';
 }
 
-/* ---------- Vouching (Bruno-style achievements) ---------- */
-var vouchKeys = [];
-S.experience.forEach(function(_,i){vouchKeys.push("exp"+i)});
-S.involvement.forEach(function(_,i){vouchKeys.push("inv"+i)});
-S.hobbies.filter(function(h){return h.photos && h.photos.length}).forEach(function(h){vouchKeys.push("hob-"+h.id)});
-vouchKeys.push("resume","playlist","map","passport","tape");
+/* While the intro or a pop-up is open, keep keyboard and screen reader users out of the page behind it. */
+function background(off){ ["#skipLink",".topbar","#main","footer"].forEach(function(s){ $(s).inert = off }); }
+function roleLabel(x){ return (x.status==="incoming" ? "Incoming " : "")+x.role; }
+
+/* ---------- Vouching: tick marks for everything a visitor opens ---------- */
+var vouchGroups = [
+  {label:"Career documents", go:"journal", keys:S.experience.map(function(x){return "exp-"+x.id})},
+  {label:"Campus involvement", go:"involvement", keys:S.involvement.map(function(x){return "inv-"+x.id})},
+  {label:"Photo receipts", go:"hobbies", keys:S.hobbies.filter(function(h){return h.photos && h.photos.length}).map(function(h){return "hob-"+h.id})},
+  {label:"Playlist", go:"hobbies", keys:["playlist"]},
+  {label:"Resume ledger", go:"home", keys:["resume"]},
+  {label:"Practice reconciliation", go:"practice", keys:["recon"]},
+  {label:"Travel map", go:"travel", keys:["map"]},
+  {label:"Passport", go:"passport", keys:["passport"]},
+  {label:"Calculator tape", go:"skills", keys:["tape"]}
+];
+var vouchKeys = vouchGroups.reduce(function(all,g){return all.concat(g.keys)}, []);
 var vouched = {};
 try{ vouched = JSON.parse(store.get("sh-vouched")||"{}")||{} }catch(e){ vouched = {} }
-function vouch(k){ if(vouchKeys.indexOf(k)<0||vouched[k]) return; vouched[k]=1; store.set("sh-vouched",JSON.stringify(vouched)); renderVouch(); renderJournal(); }
+function vouch(k){ if(vouchKeys.indexOf(k)<0||vouched[k]) return; vouched[k]=1; store.set("sh-vouched",JSON.stringify(vouched)); renderVouch(); markJournal(); }
 function renderVouch(){
   var n = vouchKeys.filter(function(k){return vouched[k]}).length, t=vouchKeys.length, b=$("#vouch");
   $("#vouchText").textContent = n>=t ? "AUDITED ✓" : "Vouched "+n+"/"+t;
   b.classList.toggle("done", n>=t);
   b.setAttribute("aria-label", n+" of "+t+" items reviewed");
 }
+function auditList(n, t){
+  return '<div class="doc"><h4>'+n+' of '+t+' items vouched</h4><p class="meta">Open an item to tick it off. Tick everything and you get to sign the audit report.</p><ul class="audit">'+vouchGroups.map(function(g){
+    var k = g.keys.filter(function(x){return vouched[x]}).length;
+    return '<li><span class="tick" aria-hidden="true">'+(k===g.keys.length?"✓":"")+'</span><a href="#'+g.go+'" data-close>'+esc(g.label)+'</a><span class="tnum">'+k+' / '+g.keys.length+'</span></li>';
+  }).join("")+'</ul></div>';
+}
+function auditReport(t){
+  var date = new Date().toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+  return '<div class="doc report"><span class="rubber">CLEAN OPINION</span><p class="eyebrow">Independent visitor\'s report</p><h4>To the readers of '+esc(S.name)+'\'s ledger</h4>'+
+    '<p>You examined all '+t+' items in these books, from the career documents and campus records to the passport stamps and the calculator tape.</p>'+
+    '<p>In your opinion, the ledger presents fairly, in all material respects, the work and interests of '+esc(S.name)+'.</p>'+
+    '<div class="signoff"><span>Signed<i>You, the auditor</i></span><span>'+esc(date)+'</span></div></div>'+
+    '<div class="nb-actions"><button class="btn" type="button" id="reaudit">Start a new audit</button></div>';
+}
 $("#vouch").addEventListener("click", function(){
-  var n = vouchKeys.filter(function(k){return vouched[k]}).length;
-  openModal([{title:"Audit progress", html:'<div class="doc"><h4>'+n+' of '+vouchKeys.length+' items vouched</h4><p class="meta">Open source documents, flip involvement cards, read receipts, stamp the passport and run the calculator. Everything you check gets a tick mark.</p></div>'}]);
+  var n = vouchKeys.filter(function(k){return vouched[k]}).length, t = vouchKeys.length;
+  openModal([n>=t ? {title:"Audit report", html:auditReport(t)} : {title:"Audit progress", html:auditList(n,t)}]);
+});
+$("#mBody").addEventListener("click", function(e){
+  if(!e.target.closest("#reaudit")) return;
+  vouched = {}; store.set("sh-vouched","{}"); renderVouch(); markJournal(); closeModal();
 });
 
 /* ---------- Home ---------- */
 function renderHome(){
   $("#brandName").textContent = S.name;
+  $("#brandDomain").textContent = S.domain;
+  $("#heroResume").href = S.resume;
   $("#heroName").textContent = S.preferredName;
   $("#heroLede").textContent = S.headline;
   $("#heroAbout").innerHTML = S.about.map(function(p){return "<p>"+esc(p)+"</p>"}).join("");
-  $("#heroPhoto").innerHTML = photoHTML(S.photo, "Portrait of "+S.name);
+  $("#heroPhoto").innerHTML = photoHTML(S.photo, "Portrait of "+S.name, true);
   var E = S.education;
-  $("#heroFile").innerHTML = [
-    ["School","Rutgers Business School"],["Program","Honors College"],["Major","Accounting & AIS"],["Minor","PPE"],["GPA",E.gpa],["Class of",E.expected]
-  ].map(function(r){return "<dt>"+esc(r[0])+"</dt><dd>"+esc(r[1])+"</dd>"}).join("");
+  $("#heroFile").innerHTML = E.file.map(function(r){return "<dt>"+esc(r[0])+"</dt><dd>"+esc(r[1])+"</dd>"}).join("");
+  $("#micr").textContent = "⑈ "+E.classYear+" ⑈ "+parseFloat(E.gpa).toFixed(2)+" ⑆ "+S.domain.toUpperCase()+" ⑈";
   $("#footName").textContent = "© "+new Date().getFullYear()+" "+S.name+" · "+S.domain;
 }
 function renderJournal(){
   $("#journalRows").innerHTML = S.experience.map(function(x,i){
     var refNo = "J-"+(i+1);
-    return '<button class="jrow" type="button" data-exp="'+i+'" aria-label="Open source document for '+esc(x.org)+'">'+
-      '<span class="jdate tnum">'+esc(x.dates)+'</span>'+
-      '<span class="jacct"><b>'+esc(x.org)+'</b><span><em>'+esc(x.role)+'.</em> '+esc(x.short)+'</span></span>'+
-      '<span class="jref"><span class="tick" aria-hidden="true">'+(vouched["exp"+i]?"✓":"")+'</span>'+refNo+'</span></button>';
+    return '<button class="jrow" type="button" data-exp="'+i+'">'+
+      '<span class="jdate tnum">'+esc(x.dates)+(x.status==="incoming"?'<br><span class="jstat" aria-hidden="true">Incoming</span>':'')+'</span>'+
+      '<span class="jacct"><b>'+esc(x.org)+'</b><span><em>'+esc(roleLabel(x))+'.</em> '+esc(x.short)+'</span></span>'+
+      '<span class="jref"><span class="tick" aria-hidden="true"></span><span class="sr">Open source document </span>'+refNo+'</span></button>';
   }).join("");
-  var seen = S.experience.filter(function(_,i){return vouched["exp"+i]}).length;
+  markJournal();
+}
+function markJournal(){
+  S.experience.forEach(function(x,i){ $("#journalRows [data-exp='"+i+"'] .tick").textContent = vouched["exp-"+x.id]?"✓":"" });
+  var seen = S.experience.filter(function(x){return vouched["exp-"+x.id]}).length;
   $("#journalFoot").textContent = S.experience.length+" entries · "+seen+" reviewed";
 }
 $("#journalRows").addEventListener("click", function(e){
   var r = e.target.closest(".jrow"); if(!r) return;
   var i = +r.dataset.exp;
-  openModal(S.experience.map(function(x,j){return {title:x.org, html:docHTML(x,j), key:"exp"+j}}), i);
+  openModal(S.experience.map(function(x,j){return {title:x.org, html:docHTML(x,j), key:"exp-"+x.id}}), i);
 });
 
 function docHTML(x,i){
   var ref = "J-"+(i+1), rows = (x.bullets||[]);
   var tbl = function(h1,h2){return '<table><thead><tr><th>'+h1+'</th><th style="text-align:right">'+h2+'</th></tr></thead><tbody>'+rows.map(function(b){return '<tr><td>'+esc(b.text)+'</td><td class="num">'+esc(b.metric||"")+'</td></tr>'}).join("")+'</tbody></table>'};
-  var head = '<h4>'+esc(x.role)+'</h4><p class="meta">'+esc(x.org)+' · '+esc(x.place)+' · '+esc(x.dates)+'</p>';
+  var head = '<h4>'+esc(roleLabel(x))+'</h4><p class="meta">'+esc(x.org)+' · '+esc(x.place)+' · '+esc(x.dates)+'</p>';
   var sign = '<div class="signoff"><span>Prepared by<i>S. Ha</i></span><span>Ref. '+ref+'</span></div>';
   switch(x.doc){
-    case "envelope": return '<div class="doc envelope"><div class="wax">'+esc(initials)+'</div><p class="eyebrow" style="color:inherit">Incoming · '+esc(x.dates)+'</p><h4>'+esc(x.org)+'</h4><p>'+esc(x.role)+'</p><p class="meta" style="color:inherit">'+esc(x.place)+' · '+esc(x.short)+'</p></div>';
+    case "envelope": return '<div class="doc envelope"><div class="wax">'+esc(initials)+'</div><p class="eyebrow" style="color:inherit">'+(x.status==="incoming"?"Incoming · ":"")+esc(x.dates)+'</p><h4>'+esc(x.org)+'</h4><p>'+esc(x.role)+'</p><p class="meta" style="color:inherit">'+esc(x.place)+' · '+esc(x.short)+'</p></div>';
     case "invoice": return '<div class="doc invoice"><span class="rubber">RECONCILED</span><p class="eyebrow">Invoice</p>'+head+tbl("Line item","Amount")+sign+'</div>';
     case "requisition": return '<div class="doc requisition"><span class="rubber">APPROVED</span><p class="eyebrow" style="color:var(--carbon)">Purchase requisition</p>'+head+tbl("Description","Qty / value")+sign+'</div>';
     case "workpaper": return '<div class="doc workpaper"><span class="rubber">REVIEWED</span><p class="eyebrow">Research working paper</p>'+head+tbl("Finding","n")+sign+'</div>';
@@ -947,23 +1126,27 @@ function docHTML(x,i){
 }
 
 function renderInvolvement(){
+  var n = S.involvement.length, wide = [0,4,2][n%3];
   $("#invGrid").innerHTML = S.involvement.map(function(x,i){
     var front;
-    if(x.object==="taxform") front = '<div class="fobj f-tax"><span class="eyebrow" style="color:var(--carbon)">Schedule VITA · Community service</span><div class="row"><b>1</b><span>'+esc(x.org)+'</span></div><div class="big">150+ returns reviewed</div><div class="sig">Preparer signature<i>'+esc(S.name)+'</i></div></div>';
+    if(x.object==="rolodex") front = '<div class="fobj f-rolo"><div class="rolo"><b>Contact record</b>'+x.cards.map(function(c){return '<span>'+esc(c[0])+'<i>'+esc(c[1])+'</i></span>'}).join("")+'</div></div>';
+    else if(x.object==="taxform") front = '<div class="fobj f-tax"><span class="eyebrow" style="color:var(--carbon)">Schedule VITA · Community service</span><div class="row"><b>1</b><span>'+esc(x.org)+'</span></div><div class="big">'+esc(x.highlight)+'</div><div class="sig">Preparer signature<i>'+esc(S.name)+'</i></div></div>';
     else if(x.object==="card") front = '<div class="fobj f-card"><div class="bc"><span>'+esc(x.org)+'</span><div><b>'+esc(S.name)+'</b><span>'+esc(x.role)+'</span></div></div></div>';
-    else if(x.object==="ticket") front = '<div class="fobj f-ticket"><div class="tk"><div class="main"><span>Admit one · Intercollegiate</span><b>400+ attendees</b><span>'+esc(x.role)+'</span></div><div class="stub">KSA · RAFFLE</div></div></div>';
+    else if(x.object==="ticket") front = '<div class="fobj f-ticket"><div class="tk"><div class="main"><span>'+esc(x.ticket)+'</span><b>'+esc(x.highlight)+'</b><span>'+esc(x.role)+'</span></div><div class="stub">KSA · RAFFLE</div></div></div>';
     else front = '<div class="fobj f-tag"><div class="nt"><b>HELLO</b><small>my name is</small><div>'+esc(S.name.split(" ")[0])+'</div></div></div>';
-    return '<button class="flip" type="button" data-inv="'+i+'" aria-pressed="false" aria-label="'+esc(x.role)+', '+esc(x.org)+'. Flip for details">'+
-      '<div class="flip-in"><div class="face">'+front+'<div class="front-cap">'+esc(x.role)+'<span>'+esc(x.org)+'</span></div></div>'+
-      '<div class="face back"><span class="dates">'+esc(x.dates)+'</span><h4>'+esc(x.role)+'</h4><p class="eyebrow" style="letter-spacing:.06em">'+esc(x.org)+'</p><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul><span class="flip-cue">Tap to flip back</span></div>'+
-      '</div></button>';
+    return '<div class="flip'+(i<wide?' wide':'')+(n%2 && i===0?' odd':'')+'" data-inv="'+i+'">'+
+      '<button class="flip-btn" type="button" aria-expanded="false" aria-label="'+esc(x.role)+', '+esc(x.org)+': details"></button>'+
+      '<div class="flip-in"><div class="face front" aria-hidden="true">'+front+'<div class="front-cap">'+esc(x.role)+'<span>'+esc(x.org)+'</span></div></div>'+
+      '<div class="face back" aria-hidden="true"><span class="dates">'+esc(x.dates)+'</span><h3>'+esc(x.role)+'</h3><p class="eyebrow" style="letter-spacing:.06em">'+esc(x.org)+'</p><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul><span class="flip-cue" aria-hidden="true">Tap to flip back</span></div>'+
+      '</div></div>';
   }).join("");
   $("#alsoLine").innerHTML = "<b>Also:</b> "+S.activities.map(esc).join(", ")+".";
 }
 $("#invGrid").addEventListener("click", function(e){
-  var b = e.target.closest(".flip"); if(!b) return;
-  var on = !b.classList.contains("on"); b.classList.toggle("on",on); b.setAttribute("aria-pressed",String(on));
-  vouch("inv"+b.dataset.inv);
+  var btn = e.target.closest(".flip-btn"); if(!btn) return;
+  var card = btn.parentNode, on = card.classList.toggle("on");
+  btn.setAttribute("aria-expanded",String(on)); $(".back",card).setAttribute("aria-hidden",String(!on));
+  vouch("inv-"+S.involvement[+card.dataset.inv].id);
 });
 
 var hobbyIcons = {
@@ -1005,11 +1188,12 @@ function galleryHTML(photos, label, layout){
 /* ---------- Resume notebook & playlist ---------- */
 function resumePages(){
   var E = S.education;
+  var pdf = '<div class="nb-actions"><a class="btn" href="'+esc(S.resume)+'" target="_blank" rel="noopener">Open the one-page PDF</a></div>';
   return [
-    {title:"Ledger · Education", key:"resume", html:'<div class="nb"><h4>Education</h4><div class="entry"><b>'+esc(E.school)+'</b><span>'+esc(E.place)+'</span><ul><li>'+esc(E.degree)+', expected '+esc(E.expected)+'</li><li>Minor in '+esc(E.minor)+'</li><li>GPA '+esc(E.gpa)+'</li><li>'+esc(E.cpa)+'</li><li>Honors: '+S.honors.map(esc).join(", ")+'</li><li>Coursework: '+S.coursework.map(esc).join(", ")+'</li></ul></div></div>'},
-    {title:"Ledger · Experience", key:"resume", html:'<div class="nb"><h4>Professional experience</h4>'+S.experience.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(x.role)+' · '+esc(x.place)+' · '+esc(x.dates)+'</span>'+(x.bullets.length?'<ul>'+x.bullets.map(function(b){return "<li>"+esc(b.text)+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div>'},
-    {title:"Ledger · Leadership", key:"resume", html:'<div class="nb"><h4>Leadership experience</h4>'+S.involvement.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(x.role)+' · '+esc(x.dates)+'</span><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>'},
-    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; interests</h4><div class="entry"><b>Skills</b><ul><li>Microsoft Excel, PowerPoint, Word, TaxSlayer Pro, Stripe, ServeManager, Grok Bot AI Agent Configuration</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+S.hobbies.map(function(h){return esc(h.title)}).join(", ")+'</li></ul></div></div>'}
+    {title:"Ledger · Education", key:"resume", html:'<div class="nb"><h4>Education</h4><div class="entry"><b>'+esc(E.school)+'</b><span>'+esc(E.place)+'</span><ul><li>'+esc(E.degree)+', expected '+esc(E.expected)+'</li><li>Minor in '+esc(E.minor)+'</li><li>GPA '+esc(E.gpa)+'</li><li>'+esc(E.cpa)+'</li><li>Honors: '+S.honors.map(esc).join(", ")+'</li><li>Coursework: '+S.coursework.map(function(c){return esc(c.name)+(c.when?" ("+esc(c.when)+")":"")}).join(", ")+'</li></ul></div></div>'+pdf},
+    {title:"Ledger · Experience", key:"resume", html:'<div class="nb"><h4>Professional experience</h4>'+S.experience.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(roleLabel(x))+' · '+esc(x.place)+' · '+esc(x.dates)+'</span>'+(x.bullets.length?'<ul>'+x.bullets.map(function(b){return "<li>"+esc(b.text)+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div>'+pdf},
+    {title:"Ledger · Leadership", key:"resume", html:'<div class="nb"><h4>Leadership experience</h4>'+S.involvement.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(x.role)+' · '+esc(x.dates)+'</span><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>'+pdf},
+    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; interests</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+S.hobbies.map(function(h){return esc(h.title)}).join(", ")+'</li></ul></div></div>'+pdf}
   ];
 }
 function playlistPage(){
@@ -1038,7 +1222,7 @@ $("#goJournal").addEventListener("click", function(e){ e.preventDefault(); $("#j
 var M = {items:[], i:0, last:null};
 function openModal(items, i){
   M.items = items; M.i = i||0; M.last = document.activeElement;
-  $("#modal").hidden = false; document.body.style.overflow = "hidden";
+  $("#modal").hidden = false; document.body.style.overflow = "hidden"; background(true);
   drawModal(); $("#mClose").focus();
 }
 function drawModal(){
@@ -1052,7 +1236,7 @@ function drawModal(){
   $("#mPrev").disabled = M.i===0; $("#mNext").disabled = M.i===M.items.length-1;
   if(it.key) vouch(it.key);
 }
-function closeModal(){ $("#modal").hidden = true; document.body.style.overflow = ""; if(M.last && M.last.focus) M.last.focus(); }
+function closeModal(){ $("#modal").hidden = true; document.body.style.overflow = ""; background(false); if(M.last && M.last.focus) M.last.focus(); }
 $("#mClose").addEventListener("click", closeModal);
 $("#mPrev").addEventListener("click", function(){ if(M.i>0){M.i--;drawModal()} });
 $("#mNext").addEventListener("click", function(){ if(M.i<M.items.length-1){M.i++;drawModal()} });
@@ -1076,13 +1260,60 @@ function renderProjects(){
   var tags = ["All"].concat(S.projects.map(function(p){return p.tag}).filter(function(t,i,a){return a.indexOf(t)===i}));
   $("#projFilters").innerHTML = tags.map(function(t){return '<button class="chip" type="button" aria-pressed="'+(t===projFilter)+'" data-tag="'+esc(t)+'">'+esc(t)+'</button>'}).join("");
   $("#wpGrid").innerHTML = S.projects.filter(function(p){return projFilter==="All"||p.tag===projFilter}).map(function(p){
-    return '<article class="wp"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h3>'+esc(p.title)+'</h3><p class="src">'+esc(p.source)+' · '+esc(p.dates)+'</p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
-      '<ul>'+p.facts.map(function(f){return '<li><span class="tick" aria-hidden="true">✓</span><span>'+esc(f)+'</span></li>'}).join("")+'</ul>'+
+    return '<article class="wp"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h2>'+esc(p.title)+'</h2><p class="src">'+esc(p.source)+' · '+esc(p.dates)+'</p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
+      '<ul>'+p.facts.map(function(f){return '<li>'+(p.basis==="prior"?'<span class="py" title="From an earlier resume">PY</span>':'<span class="tick" aria-hidden="true">✓</span>')+'<span>'+esc(f)+'</span></li>'}).join("")+'</ul>'+
+      (p.practice?'<p class="try"><a href="#practice">Try a sample version</a></p>':'')+
       (p.tools.length?'<div class="tools">'+p.tools.map(function(t){return "<span>"+esc(t)+"</span>"}).join("")+'</div>':'')+
       '<div class="prep"><span>Prepared by <i>S.H.</i></span><span>W/P '+esc(p.ref)+'</span></div></article>';
   }).join("");
 }
 $("#projFilters").addEventListener("click", function(e){ var c=e.target.closest(".chip"); if(!c) return; projFilter=c.dataset.tag; renderProjects(); });
+
+/* ---------- Practice reconciliation ---------- */
+var recon = {marks:{}, done:false};
+function dollars(n){ return "$"+n.toFixed(2); }
+function renderRecon(){
+  $("#reconRows").innerHTML = S.practice.map(function(r,i){
+    var want = r.issue ? "ex" : "ok", hit = recon.marks[i]===want;
+    var mark = function(v,text){ return '<button class="mk '+v+'" type="button" data-mark="'+v+'" aria-pressed="'+(recon.marks[i]===v)+'"'+(recon.done?" disabled":"")+'>'+text+'</button>' };
+    var note = r.issue ? (hit?"<strong>Good catch.</strong> ":"<strong>Missed.</strong> ")+esc(r.issue) : (hit?"<strong>Correct.</strong> ":"<strong>No exception here.</strong> ")+"The date and the amount both agree.";
+    return '<li class="rrow'+(recon.done && !hit?" miss":"")+'" data-row="'+i+'">'+
+      '<div><span class="no">Invoice '+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum"><span>Billed '+esc(r.billed)+'</span><span>'+dollars(r.amount)+'</span></span></div>'+
+      (r.served ? '<div><span class="no">Record '+esc(r.ref)+'</span><b>Served '+esc(r.served)+'</b><span class="amt tnum">Fee '+dollars(r.fee)+'</span></div>' : '<div class="none"><span class="no">Record '+esc(r.ref)+'</span><b>Nothing on file</b></div>')+
+      '<div class="marks" role="group" aria-label="Your mark for invoice '+esc(r.ref)+'">'+mark("ok","✓ Agrees")+mark("ex","✕ Exception")+'</div>'+
+      (recon.done?'<p class="rnote">'+note+'</p>':'')+'</li>';
+  }).join("");
+  countRecon(); drawReconTape();
+}
+function countRecon(){
+  var n = Object.keys(recon.marks).length, t = S.practice.length;
+  $("#reconCount").textContent = recon.done ? "Signed off. Sample data only." : n+" of "+t+" marked";
+  $("#reconSign").textContent = recon.done ? "Try again" : "Sign off";
+  $("#reconSign").disabled = !recon.done && n<t;
+}
+function drawReconTape(){
+  var tape = $("#reconTape");
+  if(!recon.done){ tape.innerHTML = '<div class="t-line"><span class="hint">Tape ready. Mark every pair, then sign off.</span><span></span></div>'; return; }
+  var line = function(a,b,cls){ return '<div class="t-line new'+(cls?" "+cls:"")+'"><span>'+esc(a)+'</span><span class="tnum">'+b+'</span></div>' };
+  var sum = function(key){ return S.practice.reduce(function(n,r){return n+r[key]},0) };
+  var billed = sum("amount"), served = sum("fee"), gap = billed-served;
+  var parts = S.practice.filter(function(r){return r.effect}), explained = parts.reduce(function(n,r){return n+r.amount-r.fee},0);
+  var right = S.practice.filter(function(r,i){return recon.marks[i]===(r.issue?"ex":"ok")}).length, all = S.practice.length;
+  tape.innerHTML = line("PER INVOICES", billed.toFixed(2)) + line("PER SERVICE RECORDS", "-"+served.toFixed(2)) + line("DIFFERENCE", gap.toFixed(2), "t-total") +
+    parts.map(function(r){ return line(r.effect+", "+r.ref, "-"+(r.amount-r.fee).toFixed(2)) }).join("") + line("UNEXPLAINED", (gap-explained).toFixed(2), "t-total") +
+    '<div class="t-line new"><span>YOUR MARKS</span><span class="tnum">'+right+' of '+all+' correct</span></div>' +
+    '<span class="rubber">'+(right===all?"TIED OUT":"REVIEW NOTES")+'</span>';
+}
+$("#reconRows").addEventListener("click", function(e){
+  var b = e.target.closest("[data-mark]"); if(!b || recon.done) return;
+  recon.marks[b.closest("[data-row]").dataset.row] = b.dataset.mark;
+  b.parentNode.querySelectorAll("[data-mark]").forEach(function(x){ x.setAttribute("aria-pressed", String(x===b)) });
+  countRecon();
+});
+$("#reconSign").addEventListener("click", function(){
+  if(recon.done) recon = {marks:{}, done:false}; else { recon.done = true; vouch("recon"); }
+  renderRecon();
+});
 
 /* ---------- Travel map ---------- */
 var W = JSON.parse(document.getElementById("worldmap").textContent);
@@ -1241,13 +1472,14 @@ function passportPages(){
   var pages = [];
   var langs = S.languages.map(function(l){return l.name}).join(", ");
   var home = S.places.filter(function(p){return p.type==="home"});
-  pages.push({html:'<h4>Identity page</h4><div class="idpage"><div class="photo">'+photoHTML(S.photo, S.name)+'</div><dl><dt>Surname / Given name</dt><dd>HA / SAMUEL</dd><dt>Home</dt><dd>'+esc((home[0]||{}).name||"")+'</dd><dt>Campus</dt><dd>'+esc((home[1]||{}).name||"")+'</dd><dt>Languages</dt><dd>'+esc(langs)+'</dd></dl></div><div class="mrz tnum">P&lt;HA&lt;&lt;SAMUEL&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>RUTGERS&lt;&lt;ACCT&lt;AIS&lt;&lt;2029&lt;&lt;&lt;&lt;</div>'});
+  var given = S.name.toUpperCase().split(" "), surname = given.pop(); given = given.join(" ");
+  pages.push({html:'<h3>Identity page</h3><div class="idpage"><div class="photo">'+photoHTML(S.photo, S.name)+'</div><dl><dt>Surname / Given name</dt><dd>'+esc(surname+" / "+given)+'</dd><dt>Home</dt><dd>'+esc((home[0]||{}).name||"")+'</dd><dt>Campus</dt><dd>'+esc((home[1]||{}).name||"")+'</dd><dt>Languages</dt><dd>'+esc(langs)+'</dd></dl></div><div class="mrz tnum">'+esc("P<"+surname+"<<"+given.replace(/ /g,"<")+"<<<<<<<<<<")+'<br>'+esc("RUTGERS<<ACCT<AIS<<"+S.education.classYear+"<<<<")+'</div>'});
   var entries = S.places.map(function(p,i){return [p,i]});
   var stampHeadings = {home:"Home & campus",visited:"Travel stamps",wishlist:"Wish list"};
   Object.keys(stampHeadings).forEach(function(t){
     var stamps = entries.filter(function(a){return a[0].type===t});
     for(var k=0;k<stamps.length;k+=2){
-      pages.push({html:'<h4>'+esc(stampHeadings[t])+'</h4><div class="stamps">'+stamps.slice(k,k+2).map(function(a){
+      pages.push({html:'<h3>'+esc(stampHeadings[t])+'</h3><div class="stamps">'+stamps.slice(k,k+2).map(function(a){
         var p=a[0];
         return '<button type="button" class="stamp '+p.type+'" data-stamp="'+a[1]+'"><span>'+esc(p.label||typeLabel[p.type])+'</span><b>'+esc(p.name.split(",")[0])+'</b><span>'+esc(p.when||placeCountry(p))+'</span></button>';
       }).join("")+'</div>'});
@@ -1344,9 +1576,9 @@ function renderSkills(){
   $("#keys").innerHTML = S.skills.map(function(s,i){return '<button class="key" type="button" data-sk="'+i+'">'+esc(s.key)+'</button>'}).join("")+
     '<button class="key op" type="button" data-sk="C" aria-label="Clear tape">C</button><button class="key" type="button" data-sk="ALL">Print all</button><button class="key eq" type="button" data-sk="=" aria-label="Total">=</button>';
   drawTape();
-  $("#certs").innerHTML = S.certifications.map(function(c){return '<div class="cert"><p class="eyebrow">Certificate</p><h4>'+esc(c.name)+'</h4><p class="who">'+esc([c.issuer,c.date].filter(Boolean).join(" · ")||"Listed on resume")+'</p><span class="seal" aria-hidden="true"></span></div>'}).join("");
+  $("#certs").innerHTML = S.certifications.map(function(c){return '<div class="cert"><p class="eyebrow">Certificate</p><h3>'+esc(c.name)+'</h3><p class="who">'+esc([c.issuer,c.date].filter(Boolean).join(" · ")||"Listed on resume")+'</p><span class="seal" aria-hidden="true"></span></div>'}).join("");
   $("#honors").innerHTML = ['<li>GPA<span class="tnum">'+esc(S.education.gpa)+'</span></li>'].concat(S.honors.map(function(h){return "<li>"+esc(h)+"</li>"})).join("");
-  $("#courses").innerHTML = S.coursework.map(function(c){return "<li>"+esc(c)+"</li>"}).join("");
+  $("#courses").innerHTML = S.coursework.map(function(c){return "<li>"+esc(c.name)+(c.when?"<span>"+esc(c.when)+"</span>":"")+"</li>"}).join("");
   $("#langs").innerHTML = S.languages.map(function(l){return "<li>"+esc(l.name)+"<span>"+esc(l.level)+"</span></li>"}).join("");
 }
 function drawTape(newIdx){
@@ -1368,8 +1600,9 @@ $("#keys").addEventListener("click", function(e){
 
 /* ---------- Contact ---------- */
 function renderContact(){
-  var rows = [["Email", '<a href="mailto:'+esc(S.email)+'">'+esc(S.email)+'</a>', S.email],
-              ["LinkedIn", '<a href="'+esc(S.linkedin)+'" target="_blank" rel="noopener">'+esc(S.linkedin.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))+'</a>', S.linkedin],
+  var rows = [["Email", '<a href="mailto:'+esc(S.email)+'">'+esc(S.email).replace("@","@<wbr>")+'</a>', S.email],
+              ["LinkedIn", '<a href="'+esc(S.linkedin)+'" target="_blank" rel="noopener">'+esc(S.linkedin.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"")).replace("/in/","/in/<wbr>")+'</a>', S.linkedin],
+              ["Resume", '<a href="'+esc(S.resume)+'" target="_blank" rel="noopener">One-page PDF</a>', null],
               ["Based in", esc(S.location), null]];
   if(S.phone) rows.splice(1,0,["Phone", '<a href="tel:+1'+esc(S.phone.replace(/\D/g,""))+'">'+esc(S.phone)+'</a>', S.phone]);
   $("#contactFields").innerHTML = rows.map(function(r,i){return '<div class="field"><span class="k">'+r[0]+'</span><span class="v">'+r[1]+'</span>'+(r[2]?'<button class="copy" type="button" data-copy="'+esc(r[2])+'">Copy</button>':'<span></span>')+'</div>'}).join("");
@@ -1382,30 +1615,46 @@ $("#contactFields").addEventListener("click", function(e){
 });
 
 /* ---------- Router ---------- */
-var routes = ["home","projects","travel","skills"], mapBuilt=false;
+var routes = ["home","projects","travel","skills"], mapBuilt=false, routed=false;
+// Sections that can be linked to directly, and the page each one is on
+var anchors = {journal:"home", involvement:"home", hobbies:"home", practice:"projects", passport:"travel"};
+var homeTitle = document.title, pageTitles = {projects:"Projects", travel:"Travel", skills:"Skills and certifications"};
 function route(){
-  var h = location.hash.replace("#",""); if(routes.indexOf(h)<0) h="home";
+  var raw = location.hash.replace("#",""), anchor = anchors.hasOwnProperty(raw) ? raw : "", h = anchor ? anchors[raw] : raw;
+  if(routes.indexOf(h)<0) h="home";
   document.querySelectorAll(".page").forEach(function(p){ p.hidden = p.dataset.page!==h });
   document.querySelectorAll(".tab").forEach(function(t){ if(t.dataset.route===h) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current") });
   if(h==="travel"){ if(!mapBuilt){ buildMap(); mapBuilt=true } renderPassport() }
-  window.scrollTo(0,0);
+  document.title = pageTitles[h] ? pageTitles[h]+" | "+S.name : homeTitle;
+  var target = anchor ? $("#"+anchor) : $("#page-"+h+" h1");
+  if(anchor) target.scrollIntoView(); else window.scrollTo({top:0, behavior:"instant"});
+  if(routed){ target.setAttribute("tabindex","-1"); target.focus({preventScroll:true}); }
+  routed = true;
 }
 window.addEventListener("hashchange", route);
+$("#skipLink").addEventListener("click", function(e){ e.preventDefault(); $("#main").focus(); });
+
+/* ---------- Desk lamp (light and dark) ---------- */
+var darkSetting = matchMedia("(prefers-color-scheme: dark)");
+function lampOn(){ var t = document.documentElement.getAttribute("data-theme"); return t ? t==="light" : !darkSetting.matches; }
+function drawLamp(){
+  var on = lampOn(); $("#lamp").textContent = "Desk lamp: "+(on?"on":"off");
+  if(document.documentElement.hasAttribute("data-theme")) document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){ m.content = on?"#dbe4dc":"#101915" });
+}
+$("#lamp").onclick = function(){ var on = !lampOn(); document.documentElement.setAttribute("data-theme", on?"light":"dark"); store.set("sh-lamp", on?"on":"off"); drawLamp(); };
+darkSetting.addEventListener("change", drawLamp);
 
 /* ---------- Intro (once per day, skippable, replayable) ---------- */
-var introLines = [
-  ["RUTGERS BUSINESS SCHOOL","HONORS"],["B.S. ACCOUNTING & AIS","2029"],["GPA","4.00"],
-  ["VITA RETURNS REVIEWED","150+"],["INVOICES RECONCILED","1,000+"],["STUDY ABROAD $ TRACKED","$9M+"],["PwC TAX INTERN","SUM 2028"]
-];
+var introLines = S.intro.lines;
 var introRun=0;
 function today(){ var d=new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); }
 function playIntro(){
   var el=$("#intro"), tape=$("#itape"), head=$("#phead"), body=$("#intro .machine-body");
   var run=++introRun;
   el.hidden=false; el.classList.remove("out"); $("#introActions").hidden=true; tape.innerHTML="";
-  document.body.style.overflow="hidden";
+  document.body.style.overflow="hidden"; background(true);
   var row=function(l){ return '<div class="l"><span class="a">'+esc(l[0])+'</span><span class="b tnum">'+esc(l[1])+'</span></div>' };
-  var outro='<div class="hello">Hi, I\'m '+esc(S.preferredName)+'.</div><p class="sub">Accounting student, tax volunteer, and incoming PwC intern. Welcome to my books.</p>';
+  var outro='<div class="hello">Hi, I\'m '+esc(S.preferredName)+'.</div><p class="sub">'+esc(S.intro.welcome)+'</p>';
   var done=function(){ $("#introActions").hidden=false; $("#introEnter").focus(); };
   if(reduce){ tape.innerHTML=introLines.map(row).join("")+'<div class="l tot"><span>TOTAL</span><span>'+esc(S.name.toUpperCase())+'</span></div>'+outro; done(); return; }
   $("#introSkip").focus();
@@ -1442,7 +1691,7 @@ function playIntro(){
 function closeIntro(){
   introRun++; store.set("sh-intro-day",today()); $("#phead").classList.remove("on");
   var el=$("#intro"); if(el.hidden) return;
-  document.body.style.overflow="";
+  document.body.style.overflow=""; background(false);
   if(reduce){ el.hidden=true; return }
   el.classList.add("out"); setTimeout(function(){ el.hidden=true; el.classList.remove("out") },480);
 }
@@ -1451,9 +1700,10 @@ $("#replayIntro").onclick=playIntro;
 document.addEventListener("keydown", function(e){ if(!$("#intro").hidden && e.key==="Escape") closeIntro(); });
 
 /* ---------- Boot ---------- */
-renderHome(); renderJournal(); renderInvolvement(); renderReceipts(); renderProjects(); renderSkills(); renderContact(); renderVouch(); route();
+renderHome(); renderJournal(); renderInvolvement(); renderReceipts(); renderProjects(); renderRecon(); renderSkills(); renderContact(); renderVouch(); drawLamp(); route();
 if(store.get("sh-intro-day")!==today()) playIntro();
 })();
 </script>
 
+</body>
 </html>

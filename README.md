@@ -1,18 +1,23 @@
 # Samuel Ha's portfolio
 
-The source for my personal website: https://samuelha06.github.io/
+The source for my personal website: https://hasamuelsarang.github.io/
 
 It is one HTML page with a folder of photos. There is no build step, framework, or package to install.
 
 ## Files
 
 - `index.html` holds the content, styles, and scripts.
-- `photos/` holds every image on the site.
+- `404.html` is the page shown for addresses that don't exist.
+- `photos/` holds every photo on the site.
+- `Samuel-Ha-Resume.pdf` is the resume that visitors can open.
+- `social-card.png`, `favicon.svg`, and `apple-touch-icon.png` are the link preview and icons.
 - `.nojekyll` tells GitHub Pages to serve the files as they are.
 
 ## Updating the site
 
-Most text lives in the `window.SITE` block near the top of `index.html`: the introduction, experience, projects, travel places, playlist, skills, and certifications. The browser tab title and search description are in the `<head>`, just above that block.
+All content lives in the `window.SITE` block in `index.html`: introduction, experience, projects, travel places, playlist, skills, certifications, and the sample reconciliation. Each job has a `status` of `incoming`, `current`, or `completed`, and changing it updates every place the job appears.
+
+The page title, search description, and link preview text are in the `<head>`, above that block. They need separate edits when the headline changes.
 
 To add a photo, put the file in `photos/` and use its relative path, such as `photos/travel-5.png`. Paths are case-sensitive once the site is online, so match the filename exactly.
 
