@@ -251,8 +251,12 @@ window.SITE = {
   ],
   certifications: [
     { name: "VITA/TCE Basic Certification", issuer: "Internal Revenue Service", date: "Feb 2026" },
+    { name: "VITA/TCE Site Coordinator", issuer: "Internal Revenue Service", date: "Feb 2026" },
+    { name: "VITA/TCE Intake/Interview & Quality Review", issuer: "Internal Revenue Service", date: "Feb 2026" },
+    { name: "VITA/TCE Volunteer Standards of Conduct", issuer: "Internal Revenue Service", date: "Feb 2026" },
     { name: "Business Tax Foundations", issuer: "LinkedIn Learning", date: "Nov 11, 2026" },
-    { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" }
+    { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" },
+    { name: "AI Fluency: Framework and foundations", issuer: "Anthropic", date: "Nov 2026" }
   ],
   honors: ["Beta Alpha Psi Academic Excellence Award", "Beta Alpha Psi Meritorious Award", "Dean's List (Every Term)"],
   // "when" labels courses that haven't finished yet. Remove it once a course is complete.
@@ -727,7 +731,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 .tape .t-total{border-top:2px solid var(--ink);margin-top:6px;padding-top:6px;font-weight:600;color:var(--red)}
 @keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 .tape .hint{color:var(--ink-soft)}
-.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+/* One, two, or four certificates per row. A short last row stretches to fill the width. */
+.certs{display:grid;gap:20px}
+@media (min-width:600px) and (max-width:1079px){.certs{grid-template-columns:1fr 1fr}.cert:last-child:nth-child(odd){grid-column:span 2}}
+@media (min-width:1080px){.certs{grid-template-columns:repeat(12,1fr)}.cert{grid-column:span 3}.cert:nth-child(4n+1):nth-last-child(3),.cert:nth-child(4n+1):nth-last-child(3)~.cert{grid-column:span 4}.cert:nth-child(4n+1):nth-last-child(2),.cert:nth-child(4n+1):nth-last-child(2)~.cert{grid-column:span 6}.cert:nth-child(4n+1):last-child{grid-column:span 12}}
 .cert{position:relative;background:var(--paper);box-shadow:var(--shadow);padding:22px 20px 20px 20px;border:1px solid var(--rule);outline:4px double var(--rule);outline-offset:-10px;min-height:170px;display:flex;flex-direction:column;gap:6px}
 .cert .seal{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,var(--gold) 55%,transparent 56%),repeating-conic-gradient(var(--gold) 0 10deg,transparent 10deg 20deg);opacity:.9}
 .cert h3{margin:4px 0 0;font:400 1.1rem/1.25 var(--f-display);padding-right:44px}
