@@ -36,7 +36,7 @@ window.SITE = {
   name: "Samuel Ha",
   preferredName: "Sam",
   domain: "hasamuelsarang.github.io",
-  headline: "Accounting & AIS student at Rutgers Business School. Incoming PwC Tax intern.",
+  headline: "Accounting & AIS student at Rutgers Business School. Incoming PwC Tax Intern.",
   location: "Hillsborough and New Brunswick, NJ",
   email: "hasamuelsarang@gmail.com",
   phone: "(740) 331-0590",
@@ -45,8 +45,8 @@ window.SITE = {
   resume: "Samuel-Ha-Resume.pdf",
 
   about: [
-    "I'm Samuel Ha, an Honors College student at Rutgers Business School studying Accounting & Accounting Information Systems, with a minor in Philosophy, Politics, and Economics. On campus, I direct community service for Beta Alpha Psi and corporate partnerships for Phi Chi Theta.",
-    "I like work where the numbers have to tie out: reconciling invoices, processing study-abroad transactions, and reviewing tax returns for low-income families through VITA. In summer 2028 I'll join PwC's New York Tax practice as a Tax Intern."
+    "I'm Samuel Ha, an Honors College student at Rutgers Business School studying Accounting and Accounting Information Systems, with a minor in Philosophy, Politics, and Economics. On campus, I direct community service for Beta Alpha Psi and corporate partnerships for Phi Chi Theta.",
+    "I like work where the numbers have to tie out: reconciling invoices, processing study abroad financial records, and reviewing tax returns for low-income residents through VITA. In summer 2028 I'll join PwC's New York Tax practice as a Tax Intern."
   ],
 
   // Adding-machine tape shown when the site opens: [label, figure]
@@ -61,7 +61,7 @@ window.SITE = {
   education: {
     school: "Rutgers University, Rutgers Business School, Honors College",
     place: "New Brunswick, NJ",
-    degree: "B.S. Accounting & Accounting Information Systems",
+    degree: "B.S. in Accounting and Accounting Information Systems",
     minor: "Philosophy, Politics, and Economics",
     expected: "May 2029",
     classYear: "2029",
@@ -92,14 +92,14 @@ window.SITE = {
 
   // Campus involvement. "object": rolodex, taxform, card, ticket, nametag. "highlight" prints on the front.
   involvement: [
-    { id: "pct", org: "Phi Chi Theta Professional Business Fraternity", role: "Director of Corporate Partnerships", dates: "Dec 2026 – Present", object: "rolodex",
+    { id: "pct", org: "Phi Chi Theta Professional Business Fraternity", chapter: "Alpha Omega Chapter", role: "Director of Corporate Partnerships", dates: "Dec 2026 – Present", object: "rolodex",
       cards: [["Prospective partner firms", "10"], ["Career panel invitations", "5"]],
       bullets: ["Manage outreach to 10 prospective partner firms and maintain a shared record of their recruiter and alumni contacts",
                 "Invite 5 employer representatives to speak on a spring career panel that will connect Rutgers students with recruiters"] },
-    { id: "bap", org: "Beta Alpha Psi International Honor Society", role: "Community Service Director", dates: "Apr 2026 – Present", object: "taxform", highlight: "150+ returns reviewed",
+    { id: "bap", org: "Beta Alpha Psi International Honor Society", chapter: "Theta Mu Chapter", role: "Community Service Director", dates: "Apr 2026 – Present", object: "taxform", highlight: "150+ returns reviewed",
       bullets: ["Oversee 100+ student volunteers administering the IRS-sponsored Volunteer Income Tax Assistance (VITA) program",
                 "Reviewed 150+ federal and state tax returns in TaxSlayer Pro for low-income residents, earning a promotion to director"] },
-    { id: "ascend", org: "Ascend Pan-Asian Leaders", role: "Social Chair", dates: "Apr 2026 – Present", object: "card",
+    { id: "ascend", org: "Ascend Pan-Asian Leaders", chapter: "Rutgers New Brunswick Chapter", role: "Social Chair", dates: "Apr 2026 – Present", object: "card",
       bullets: ["Engage the chapter's 60+ active student members by organizing networking and social events during the school year",
                 "Assembled 50+ hygiene kits for nonprofit Elijah's Promise while running the chapter's largest collaborative social event"] },
     { id: "ksa", org: "Rutgers University Korean Student Association", role: "Event Coordination Chair", dates: "Apr 2026 – Present", object: "ticket", highlight: "500+ attendees", ticket: "Admit one · Fall game show",
@@ -108,21 +108,21 @@ window.SITE = {
   ],
   activities: ["Rutgers Road to CPA", "Accounting Association", "Student Orientation Leader", "ENGin Ambassador and Mentor"],
 
-  // Hobbies with photos open galleries, the music receipt opens the playlist, and the soccer receipt opens the transfer desk.
+  // Titles use the wording on the resume's Interests line. Hobbies with photos open galleries, the music receipt opens the playlist, and the soccer receipt opens the transfer desk.
   // "transfer" is the made-up deal it starts with, in millions of dollars. Fees are multiples of 30 so every split comes out even.
   hobbies: [
-    { id: "travel", title: "International Travel", photos: [
+    { id: "travel", title: "Traveling in Asia", photos: [
       { src: "photos/travel-2.png", caption: "Among the torii gates" },
       { src: "photos/travel-4.png", caption: "A rainy day with the deer", position: "50% 66%" },
       { src: "photos/travel-3.png", caption: "A stop with Totoro", position: "50% 62%" },
       { src: "photos/travel-1.png", caption: "A shelf full of Yoshis", position: "50% 66%" }
     ] },
-    { id: "food", title: "East Asian Culinary Arts", photos: [
+    { id: "food", title: "Cooking East Asian Food", photos: [
       { src: "photos/cooking-3.png", caption: "Dumpling soup at home", position: "50% 66%" },
       { src: "photos/cooking-1.png", caption: "Rice and lettuce wraps" },
       { src: "photos/cooking-2.png", caption: "Noodles and dumplings" }
     ] },
-    { id: "anime", title: "Japanese Animation", photoLayout: "concert", photos: [
+    { id: "anime", title: "Anime", photoLayout: "concert", photos: [
       { src: "photos/animation-6.jpg", caption: "Howl’s Moving Castle in concert", position: "50% 72%" },
       { src: "photos/animation-5.jpg", caption: "Spirited Away in concert" },
       { src: "photos/animation-3.jpg", caption: "Kiki’s Delivery Service in concert" },
@@ -142,13 +142,13 @@ window.SITE = {
   playlist: [
     { rank: 4, song: "I CAN'T STOP ME", artist: "TWICE", genre: "K-Pop", cover: "photos/cat-sideeye.jpg", alt: "Pumpkin the cat giving the camera a wide-eyed side glance", url: "https://open.spotify.com/track/37ZtpRBkHcaq6hHy0X98zn" },
     { rank: 14, song: "Catch Catch", artist: "YENA", genre: "K-Pop", cover: "photos/cat-bag.jpg", alt: "Pumpkin the cat watching from inside a paper bag", url: "https://open.spotify.com/track/2O9bMJticxbQ8FH3NiQ7Xh" },
-    { rank: 15, song: "Gee", artist: "Girls' Generation", genre: "K-Pop", cover: "photos/cat-shelf.jpg", alt: "Pumpkin the cat looking up from a shelf", url: "https://open.spotify.com/track/0t7kjpVLgOYITrSfFCoBEA" },
+    { rank: 15, song: "Gee", artist: "Girls' Generation", genre: "K-Pop", cover: "photos/cat-shelf.jpg", alt: "Pumpkin the cat looking out from a corner", url: "https://open.spotify.com/track/0t7kjpVLgOYITrSfFCoBEA" },
     { rank: 17, song: "ETA", artist: "NewJeans", genre: "K-Pop", cover: "photos/cat-sheriff.jpg", alt: "Pumpkin the cat with a cartoon sheriff hat and mustache added", url: "https://open.spotify.com/track/56v8WEnGzLByGsDAXDiv4d" },
     { rank: 23, song: "Perfect Night", artist: "LE SSERAFIM", genre: "K-Pop", cover: "photos/cat-porch.jpg", alt: "Pumpkin the cat on a deck lit by string lights at night", url: "https://open.spotify.com/track/74X2u8JMVooG2QbjRxXwR8" },
-    { rank: 37, song: "Lose My Mind", artist: "Don Toliver & Doja Cat", genre: "Hip-Hop", cover: "photos/cat-sprawl.jpg", alt: "Pumpkin the cat stretched out asleep on its back", url: "https://open.spotify.com/track/02BcXEH1zJYbXSabPtNlKf" },
+    { rank: 37, song: "Lose My Mind", artist: "Don Toliver & Doja Cat", genre: "Hip-Hop", cover: "photos/cat-sprawl.jpg", alt: "Pumpkin the cat stretched out asleep on its side", url: "https://open.spotify.com/track/02BcXEH1zJYbXSabPtNlKf" },
     { rank: 45, song: "SHADOWS", artist: "John Summit & LAVINIA", genre: "House", cover: "photos/cat-closeup.jpg", alt: "Close view of Pumpkin the cat's green eyes and whiskers", url: "https://open.spotify.com/track/7esJ56tKqU6aWABAdJJrFR" },
     { rank: 51, song: "Where You Are", artist: "John Summit & HAYLA", genre: "House", cover: "photos/cat-path.jpg", alt: "Pumpkin the cat seen from behind, looking down a brick path", url: "https://open.spotify.com/track/3pUz2qJe5nqZemi3hhIxMk" },
-    { rank: 65, song: "Go Back", artist: "John Summit & Sub Focus", genre: "House", cover: "photos/cat-butterflies.jpg", alt: "Pumpkin the cat with purple butterflies added across the face", url: "https://open.spotify.com/track/4CfcXnwLf2MUfnjCnqUMvj" },
+    { rank: 65, song: "Go Back", artist: "John Summit, Sub Focus & Julia Church", genre: "House", cover: "photos/cat-butterflies.jpg", alt: "Pumpkin the cat with purple butterflies added across the face", url: "https://open.spotify.com/track/4CfcXnwLf2MUfnjCnqUMvj" },
     { rank: 66, song: "Clarity (BUNT. Remix)", artist: "Zedd & Foxes", genre: "House", cover: "photos/cat-shades.jpg", alt: "Pumpkin the cat peering over added sunglasses and a curly mustache", url: "https://open.spotify.com/track/13fVuFWEQOGlYY6EaxfQyj" },
     { rank: 76, song: "Shiver", artist: "John Summit & HAYLA", genre: "House", cover: "photos/cat-asleep.jpg", alt: "Pumpkin the cat fast asleep with its chin in the air", url: "https://open.spotify.com/track/32VIrOsJmwvqRm4rWFBCsi" },
     { rank: 89, song: "One Dance", artist: "Drake, Wizkid & Kyla", genre: "Hip-Hop", cover: "photos/cat-kitchen.jpg", alt: "Pumpkin the cat sitting upright on a tiled kitchen floor", url: "https://open.spotify.com/track/1zi7xx7UVEFkmKfv06H8x0" }
@@ -240,21 +240,21 @@ window.SITE = {
   // and "name" is the full name when the key is short.
   skills: [
     { key: "Excel", name: "Microsoft Excel", wp: "A-1", uses: "Logged Zelle payments and check deposits against overdue invoices" },
-    { key: "Stripe", wp: "A-1", uses: "Reconciled 1,000+ overdue invoices totaling $100K+" },
-    { key: "TaxSlayer Pro", wp: "C-1", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
-    { key: "ServeManager", wp: "A-2", uses: "Verified 200+ affidavits" },
-    { key: "RU Marketplace", wp: "A-3", uses: "Purchase order and requisition data behind $9M+ in transactions" },
+    { key: "PowerPoint", uses: "Microsoft Office" },
+    { key: "Word", uses: "Microsoft Office" },
     { key: "Claude Code", uses: "AI coding tool" },
     { key: "Grok Bot", uses: "AI agent configuration" },
-    { key: "PowerPoint", uses: "Microsoft Office" },
-    { key: "Word", uses: "Microsoft Office" }
+    { key: "TaxSlayer Pro", wp: "C-1", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
+    { key: "Stripe", wp: "A-1", uses: "Reconciled 1,000+ overdue invoices totaling $100K+" },
+    { key: "RU Marketplace", wp: "A-3", uses: "Purchase order and requisition data behind $9M+ in transactions" },
+    { key: "ServeManager", wp: "A-2", uses: "Verified 200+ affidavits" }
   ],
   certifications: [
     { name: "VITA/TCE Basic Certification", issuer: "Internal Revenue Service", date: "Feb 2026" },
-    { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" },
-    { name: "Business Tax Foundations", issuer: "LinkedIn Learning", date: "Nov 11, 2026" }
+    { name: "Business Tax Foundations", issuer: "LinkedIn Learning", date: "Nov 11, 2026" },
+    { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" }
   ],
-  honors: ["Dean's List (Every Term)", "Beta Alpha Psi Meritorious Award", "Beta Alpha Psi Academic Excellence Award"],
+  honors: ["Beta Alpha Psi Academic Excellence Award", "Beta Alpha Psi Meritorious Award", "Dean's List (Every Term)"],
   // "when" labels courses that haven't finished yet. Remove it once a course is complete.
   coursework: [
     { name: "Intermediate Accounting I" }, { name: "Intermediate Accounting II", when: "Spring 2027" },
@@ -936,7 +936,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
 </header>
 
 <main id="main" tabindex="-1">
-  <noscript><div class="wrap" style="padding-block:32px"><h1>Samuel Ha</h1><p>Accounting &amp; AIS student at Rutgers Business School. Incoming PwC Tax intern.</p><p><a href="Samuel-Ha-Resume.pdf">Resume (PDF)</a> · <a href="mailto:hasamuelsarang@gmail.com">hasamuelsarang@gmail.com</a> · <a href="https://www.linkedin.com/in/hasamuelsarang/">LinkedIn</a></p><p>The rest of this ledger needs JavaScript to open.</p></div></noscript>
+  <noscript><div class="wrap" style="padding-block:32px"><h1>Samuel Ha</h1><p>Accounting &amp; AIS student at Rutgers Business School. Incoming PwC Tax Intern.</p><p><a href="Samuel-Ha-Resume.pdf">Resume (PDF)</a> · <a href="mailto:hasamuelsarang@gmail.com">hasamuelsarang@gmail.com</a> · <a href="https://www.linkedin.com/in/hasamuelsarang/">LinkedIn</a></p><p>The rest of this ledger needs JavaScript to open.</p></div></noscript>
   <!-- HOME -->
   <section class="page" id="page-home" data-page="home">
     <div class="wrap">
@@ -1038,7 +1038,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justif
   <section class="page" id="page-skills" data-page="skills" hidden>
     <div class="wrap">
       <div class="section">
-        <div class="section-head"><h1>Skills</h1><p>Press a key. The tape prints where I've actually used that tool.</p></div>
+        <div class="section-head"><h1>Skills</h1><p>Press a key. The tape prints where I've used that tool, or what kind of tool it is, and cites the working paper when there is one.</p></div>
         <div class="skills-grid">
           <div class="calc">
             <div class="brandline"><span>HA-2029</span><span>AUDIT TAPE</span></div>
@@ -1224,9 +1224,9 @@ function docHTML(x,i){
   var sign = '<div class="signoff"><span>Prepared by<i>S. Ha</i></span><span>Ref. '+ref+'</span></div>';
   switch(x.doc){
     case "envelope": return '<div class="doc envelope"><div class="wax">'+esc(initials)+'</div><p class="eyebrow" style="color:inherit">'+(x.status==="incoming"?"Incoming · ":"")+esc(x.dates)+'</p><h4>'+esc(x.org)+'</h4><p>'+esc(x.role)+'</p><p class="meta" style="color:inherit">'+esc(x.place)+' · '+esc(x.short)+'</p></div>';
-    case "invoice": return '<div class="doc invoice"><span class="rubber">RECONCILED</span><p class="eyebrow">Invoice</p>'+head+tbl("Line item","Amount")+sign+'</div>';
+    case "invoice": return '<div class="doc invoice"><span class="rubber">RECONCILED</span><p class="eyebrow">Invoice</p>'+head+tbl("Line item","Qty / value")+sign+'</div>';
     case "requisition": return '<div class="doc requisition"><span class="rubber">APPROVED</span><p class="eyebrow" style="color:var(--carbon)">Purchase requisition</p>'+head+tbl("Description","Qty / value")+sign+'</div>';
-    case "workpaper": return '<div class="doc workpaper"><span class="rubber">REVIEWED</span><p class="eyebrow">Research working paper</p>'+head+tbl("Finding","n")+sign+'</div>';
+    case "workpaper": return '<div class="doc workpaper"><span class="rubber">REVIEWED</span><p class="eyebrow">Research working paper</p>'+head+tbl("Work","Count")+sign+'</div>';
     case "legalpad": return '<div class="doc legalpad"><span class="rubber">FILED</span>'+head+'<ul>'+rows.map(function(b){return "<li>"+esc(b.text)+"</li>"}).join("")+'</ul></div>';
     default: return '<div class="doc">'+head+tbl("Detail","")+'</div>';
   }
@@ -1237,9 +1237,9 @@ function renderInvolvement(){
   $("#invGrid").innerHTML = S.involvement.map(function(x,i){
     var front;
     if(x.object==="rolodex") front = '<div class="fobj f-rolo"><div class="rolo"><b>Contact record</b>'+x.cards.map(function(c){return '<span>'+esc(c[0])+'<i>'+esc(c[1])+'</i></span>'}).join("")+'</div></div>';
-    else if(x.object==="taxform") front = '<div class="fobj f-tax"><span class="eyebrow" style="color:var(--carbon)">Schedule VITA · Community service</span><div class="row"><b>1</b><span>'+esc(x.org)+'</span></div><div class="big">'+esc(x.highlight)+'</div><div class="sig">Preparer signature<i>'+esc(S.name)+'</i></div></div>';
+    else if(x.object==="taxform") front = '<div class="fobj f-tax"><span class="eyebrow" style="color:var(--carbon)">Schedule VITA · Community service</span><div class="row"><b>1</b><span>'+esc(x.org)+'</span></div><div class="big">'+esc(x.highlight)+'</div><div class="sig">Reviewer signature<i>'+esc(S.name)+'</i></div></div>';
     else if(x.object==="card") front = '<div class="fobj f-card"><div class="bc"><span>'+esc(x.org)+'</span><div><b>'+esc(S.name)+'</b><span>'+esc(x.role)+'</span></div></div></div>';
-    else if(x.object==="ticket") front = '<div class="fobj f-ticket"><div class="tk"><div class="main"><span>'+esc(x.ticket)+'</span><b>'+esc(x.highlight)+'</b><span>'+esc(x.role)+'</span></div><div class="stub">KSA · RAFFLE</div></div></div>';
+    else if(x.object==="ticket") front = '<div class="fobj f-ticket"><div class="tk"><div class="main"><span>'+esc(x.ticket)+'</span><b>'+esc(x.highlight)+'</b><span>'+esc(x.role)+'</span></div><div class="stub">KSA · FALL 2026</div></div></div>';
     else front = '<div class="fobj f-tag"><div class="nt"><b>HELLO</b><small>my name is</small><div>'+esc(S.name.split(" ")[0])+'</div></div></div>';
     return '<div class="flip'+(i<wide?' wide':'')+(n%2 && i===0?' odd':'')+'" data-inv="'+i+'">'+
       '<button class="flip-btn" type="button" aria-expanded="false" aria-label="'+esc(x.role)+', '+esc(x.org)+': details"></button>'+
@@ -1299,10 +1299,10 @@ function resumePages(){
   var E = S.education;
   var pdf = '<div class="nb-actions"><a class="btn" href="'+esc(S.resume)+'" target="_blank" rel="noopener">Open the one-page PDF</a></div>';
   return [
-    {title:"Ledger · Education", key:"resume", html:'<div class="nb"><h4>Education</h4><div class="entry"><b>'+esc(E.school)+'</b><span>'+esc(E.place)+'</span><ul><li>'+esc(E.degree)+', expected '+esc(E.expected)+'</li><li>Minor in '+esc(E.minor)+'</li><li>GPA '+esc(E.gpa)+'</li><li>'+esc(E.cpa)+'</li><li>Honors: '+S.honors.map(esc).join(", ")+'</li><li>Coursework: '+S.coursework.map(function(c){return esc(c.name)+(c.when?" ("+esc(c.when)+")":"")}).join(", ")+'</li></ul></div></div>'+pdf},
+    {title:"Ledger · Education", key:"resume", html:'<div class="nb"><h4>Education</h4><div class="entry"><b>'+esc(E.school)+'</b><span>'+esc(E.place)+'</span><ul><li>'+esc(E.degree)+', expected '+esc(E.expected)+'</li><li>Minor in '+esc(E.minor)+'</li><li>GPA '+esc(E.gpa)+'</li><li>'+esc(E.cpa)+'</li><li>Honors: '+S.honors.map(esc).join(", ")+'</li><li>Relevant coursework: '+S.coursework.map(function(c){return esc(c.name)+(c.when?" ("+esc(c.when)+")":"")}).join(", ")+'</li></ul></div></div>'+pdf},
     {title:"Ledger · Experience", key:"resume", html:'<div class="nb"><h4>Professional experience</h4>'+S.experience.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(roleLabel(x))+' · '+esc(x.place)+' · '+esc(x.dates)+'</span>'+(x.bullets.length?'<ul>'+x.bullets.map(function(b){return "<li>"+esc(b.text)+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div>'+pdf},
-    {title:"Ledger · Leadership", key:"resume", html:'<div class="nb"><h4>Leadership experience</h4>'+S.involvement.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(x.role)+' · '+esc(x.dates)+'</span><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>'+pdf},
-    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; interests</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+esc(S.interests)+'</li></ul></div></div>'+pdf}
+    {title:"Ledger · Leadership", key:"resume", html:'<div class="nb"><h4>Leadership experience</h4>'+S.involvement.map(function(x){return '<div class="entry"><b>'+esc(x.org+(x.chapter?", "+x.chapter:""))+'</b><span>'+esc(x.role)+' · '+esc(x.dates)+'</span><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>'+pdf},
+    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; activities</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+esc(S.interests)+'</li></ul></div></div>'+pdf}
   ];
 }
 function disc(src, alt){ return '<span class="disc">'+(src ? '<img src="'+esc(src)+'" alt="'+esc(alt||"")+'" loading="lazy">' : '')+'</span>'; }
@@ -1389,7 +1389,7 @@ function openTransfer(){
     '<div><label class="k" for="dealPrice"><span>Sale price</span><output id="dealPriceOut" for="dealPrice"></output></label><input type="range" id="dealPrice" min="0" max="150" step="5"></div></div>'+
     '<table><thead><tr><th>$ in millions</th><th>Charged</th><th>Left on books</th></tr></thead><tbody id="dealYears"></tbody><tbody id="dealSale"></tbody></table>'+
     '<div class="verdict"><p id="dealNote" role="status"></p><span class="rubber" id="dealStamp" aria-hidden="true"></span></div>'+
-    '<p class="fine"><span id="dealTie"></span><br>Real clubs spread fees this way, and UEFA limits the spread to five years however long the contract runs. Wages and agent fees are left out here.</p></div>'}]);
+    '<p class="fine"><span id="dealTie"></span><br>Real clubs spread fees this way. UEFA\'s spending rules cap the spread at five years, however long the contract runs. Wages and agent fees are left out here.</p></div>'}]);
   $("#dealPrice").value = deal.price;
   drawDeal();
 }
