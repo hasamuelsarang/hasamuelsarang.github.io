@@ -46,7 +46,7 @@ window.SITE = {
 
   about: [
     "I'm Samuel Ha, an Honors College student at Rutgers Business School studying Accounting and Accounting Information Systems, with a minor in Philosophy, Politics, and Economics. On campus, I direct community service for Beta Alpha Psi and corporate partnerships for Phi Chi Theta.",
-    "I like work where the numbers have to tie out: reconciling invoices, processing study abroad financial records, and reviewing tax returns for low-income residents through VITA. In summer 2028 I'll join PwC's New York Tax practice as a Tax Intern."
+    "I like work where the numbers have to tie out: reconciling invoices, processing study abroad financial records, and reviewing tax returns for VITA, the IRS program that prepares them for free. In summer 2028 I'll join PwC's New York Tax practice as a Tax Intern."
   ],
 
   // Adding-machine tape shown when the site opens: [label, figure]
@@ -79,14 +79,14 @@ window.SITE = {
     { id: "cjps", org: "Central Jersey Process Service", role: "Process Service Coordinator Intern", status: "completed", place: "New Brunswick, NJ", dates: "Sep 2026 – Dec 2026", short: "Reconciled 1,000+ overdue invoices and built AI agents to flag discrepancies.", doc: "invoice",
       bullets: [
         { text: "Reconciled 1,000+ overdue invoices totaling $100K+ in Stripe, logging Zelle payments and check deposits in Excel", metric: "$100K+" },
-        { text: "Verified 200+ ServeManager affidavits and built AI agents that flagged discrepancies between affidavits and invoices", metric: "200+" } ] },
+        { text: "Verified 200+ affidavits in ServeManager and built AI agents that flagged discrepancies between affidavits and invoices", metric: "200+" } ] },
     { id: "rgsa", org: "Rutgers Global Study Abroad", role: "Business Office Intern", status: "completed", place: "New Brunswick, NJ", dates: "Mar 2026 – Sep 2026", short: "Processed financial records for 90+ programs.", doc: "requisition",
       bullets: [
         { text: "Processed financial records for 90+ Rutgers study abroad programs, performing budgeting and account reconciliation", metric: "90+" },
         { text: "Supported tracking and reporting of $9M+ in transactions using RU Marketplace purchase order and requisition data", metric: "$9M+" } ] },
     { id: "nyu", org: "NYU GROW Research Group", role: "Research Assistant", status: "completed", place: "New York, NY (Remote)", dates: "Aug 2024 – Sep 2026", short: "Co-authored 2 studies on adolescent mental health.", doc: "workpaper",
       bullets: [
-        { text: "Co-authored 2 research studies, including an abstract accepted for presentation at the 2026 CLS Conference in the UK", metric: "2" },
+        { text: "Co-authored 2 research studies, one with an abstract accepted to University College London's 2026 CLS Conference", metric: "2" },
         { text: "Analyzed data from 7,000+ adolescents to compare mental health outcomes across ethnicity, sex, and social support", metric: "7,000+" } ] }
   ],
 
@@ -97,14 +97,14 @@ window.SITE = {
       bullets: ["Manage outreach to 10 prospective partner firms and maintain a shared record of their recruiter and alumni contacts",
                 "Invite 5 employer representatives to speak on a spring career panel that will connect Rutgers students with recruiters"] },
     { id: "bap", org: "Beta Alpha Psi International Honor Society", chapter: "Theta Mu Chapter", role: "Community Service Director", dates: "Apr 2026 – Present", object: "taxform", highlight: "150+ returns reviewed",
-      bullets: ["Oversee 100+ student volunteers administering the IRS-sponsored Volunteer Income Tax Assistance (VITA) program",
-                "Reviewed 150+ federal and state tax returns in TaxSlayer Pro for low-income residents, earning a promotion to director"] },
+      bullets: ["Oversee 100+ volunteers providing free tax preparation in the IRS Volunteer Income Tax Assistance (VITA) program",
+                "Reviewed 150+ federal and state tax returns in TaxSlayer Pro as a committee member, earning a promotion to director"] },
     { id: "ascend", org: "Ascend Pan-Asian Leaders", chapter: "Rutgers New Brunswick Chapter", role: "Social Chair", dates: "Apr 2026 – Present", object: "card",
-      bullets: ["Engage the chapter's 60+ active student members by organizing networking and social events during the school year",
-                "Assembled 50+ hygiene kits for nonprofit Elijah's Promise while running the chapter's largest collaborative social event"] },
+      bullets: ["Produced 50+ hygiene kits for nonprofit Elijah's Promise by running the chapter's largest collaborative social event",
+                "Engage 60+ active student members by organizing the chapter's networking and social events during the school year"] },
     { id: "ksa", org: "Rutgers University Korean Student Association", role: "Event Coordination Chair", dates: "Apr 2026 – Present", object: "ticket", highlight: "500+ attendees", ticket: "Admit one · Fall game show",
-      bullets: ["Co-planned and emceed a 500+ attendee, 12-contestant game show with the startup Inyo, the club's biggest fall event",
-                "Raised $3K+ in club funds alongside the fundraising team through bake sales and ticket sales across multiple events"] }
+      bullets: ["Co-planned and emceed a 500+ attendee game show, the club's biggest fall event, in partnership with the startup Inyo",
+                "Raised $3K+ in club funds alongside the fundraising team by holding bake sales and selling tickets at multiple events"] }
   ],
   activities: ["Rutgers Road to CPA", "Accounting Association", "Student Orientation Leader", "ENGin Ambassador and Mentor"],
 
@@ -155,31 +155,32 @@ window.SITE = {
   ],
 
   // Working papers. "from" is the id of the job or campus role behind the work, and links the two together.
-  // "practice" adds a link to the sample reconciliation.
+  // "practice" is the id of the sample round to link to.
   projects: [
     { ref: "A-1", from: "cjps", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
       facts: ["Reconciled 1,000+ overdue invoices totaling $100K+", "Logged Zelle payments and check deposits"], tools: ["Stripe", "Excel"] },
     { ref: "A-2", from: "cjps", tag: "Reconciliation", title: "Affidavit checks with AI agents", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
-      facts: ["Verified 200+ affidavits", "Built AI agents that flagged discrepancies between affidavits and invoices"], tools: ["ServeManager"], practice: true },
+      facts: ["Verified 200+ affidavits", "Built AI agents that flagged discrepancies between affidavits and invoices"], tools: ["ServeManager"], practice: "invoices" },
     { ref: "A-3", from: "rgsa", tag: "Reconciliation", title: "Study abroad budgeting & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
       facts: ["Processed financial records for 90+ study abroad programs", "Supported tracking and reporting of $9M+ in transactions", "Worked from purchase order and requisition data"], tools: ["RU Marketplace"] },
     { ref: "B-1", from: "nyu", tag: "Research", title: "Adolescent mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
-      facts: ["Co-authored 2 research studies", "Abstract accepted for presentation at the 2026 CLS Conference in the UK", "Compared outcomes for 7,000+ adolescents across ethnicity, sex, and social support"], tools: [] },
-    { ref: "C-1", from: "bap", tag: "Tax", title: "VITA free tax filing program", source: "Beta Alpha Psi", dates: "Apr 2026 – Present",
-      facts: ["Oversee 100+ student volunteers in the IRS-sponsored VITA program", "Reviewed 150+ federal and state returns for low-income residents", "Promoted to director"], tools: ["TaxSlayer Pro"] },
+      facts: ["Co-authored 2 research studies", "One abstract accepted to University College London's 2026 CLS Conference", "Compared outcomes for 7,000+ adolescents across ethnicity, sex, and social support"], tools: [] },
+    { ref: "C-1", from: "bap", tag: "Tax", title: "VITA free tax preparation", source: "Beta Alpha Psi", dates: "Apr 2026 – Present",
+      facts: ["Oversee 100+ volunteers providing free tax preparation", "Reviewed 150+ federal and state returns as a committee member", "Earned a promotion to director"], tools: ["TaxSlayer Pro"], practice: "return" },
     { ref: "D-1", from: "pct", tag: "Leadership", title: "Corporate partnerships outreach", source: "Phi Chi Theta", dates: "Dec 2026 – Present",
       facts: ["Manage outreach to 10 prospective partner firms", "Maintain a shared record of recruiter and alumni contacts", "Invite 5 employer representatives to a spring career panel"], tools: [] },
     { ref: "D-2", from: "ksa", tag: "Leadership", title: "KSA fall game show", source: "Rutgers University Korean Student Association", dates: "Nov 2026",
-      facts: ["Co-planned and emceed a 500+ attendee, 12-contestant show with the startup Inyo", "The club's biggest fall event"], tools: [] },
+      facts: ["Co-planned and emceed a 500+ attendee show in partnership with the startup Inyo", "The club's biggest fall event"], tools: [] },
     { ref: "D-3", from: "ascend", tag: "Leadership", title: "Hygiene kits for Elijah's Promise", source: "Ascend Pan-Asian Leaders", dates: "Apr 2026 – Present",
-      facts: ["Assembled 50+ kits for the nonprofit", "Ran the chapter's largest collaborative social event"], tools: [] }
+      facts: ["Ran the chapter's largest collaborative social event", "Produced 50+ kits for the nonprofit"], tools: [] }
   ],
 
   // Sample reconciliations on the Projects page. Every record is made up. Rows with a "side" are bank items, and "side"
-  // is the balance that needs the adjustment. In the invoice round, "issue" marks an exception and "effect" labels its
-  // dollar difference on the tape.
+  // is the balance that needs the adjustment. In the other rounds, "issue" marks an exception and "effect" labels its
+  // dollar difference on the tape. "tape" labels the two totals, and "agree" explains a line with no exception.
   practice: [
     { id: "invoices", tab: "Invoices", heads: ["Invoice", "Service record"], marks: [["ok", "✓ Agrees"], ["ex", "✕ Exception"]],
+      tape: ["PER INVOICES", "PER SERVICE RECORDS"], agree: "The date and the amount both agree.",
       intro: "Six sample invoices beside six sample service records, all made up. Mark each pair, then sign off to see how the books tie out.",
       rows: [
     { ref: "1041", job: "Summons and complaint", billed: "Oct 2", amount: 85, served: "Oct 2", fee: 85 },
@@ -207,6 +208,20 @@ window.SITE = {
           why: "The books counted money that never arrived, so they take it back out." },
         { ref: "Chk 4471", job: "Mystery check", amount: 60, side: "bank", story: "Charged to the account on October 27. The company's checks only go up to 119.",
           why: "The bank charged someone else's check to this account, so the bank has to put the money back." }
+      ] },
+    { id: "return", tab: "Tax return", heads: ["Income on the return", "Tax form in the folder"], marks: [["ok", "✓ Agrees"], ["ex", "✕ Exception"]],
+      tape: ["PER RETURN", "PER TAX FORMS"], agree: "The return matches the form.",
+      intro: "The income on a made-up tax return beside the made-up forms it came from. Review it the way a second set of eyes would, then sign off to see what the income should have been.",
+      rows: [
+        { ref: "1", job: "Wages, campus bookstore", amount: 9640, form: "W-2, box 1", fee: 9640 },
+        { ref: "2", job: "Wages, warehouse job", amount: 21500, form: "W-2, box 1", fee: 20640, also: "Box 3: $21,500.00", effect: "Wrong box",
+          issue: "Wrong box: $21,500 is box 3, the Social Security wages. Income tax starts from box 1, which is $860 lower because this worker put $860 into a 401(k)." },
+        { ref: "3", job: "Savings account interest", amount: 42, form: "1099-INT, box 1", fee: 42 },
+        { ref: "4", job: "Unemployment benefits", amount: 0, form: "1099-G, box 1", fee: 2310, effect: "Left off",
+          issue: "Left off: unemployment benefits count as income on a federal return, and the IRS gets its own copy of the 1099-G." },
+        { ref: "5", job: "Birthday money from grandparents", amount: 300, form: "", fee: 0, effect: "Not income",
+          issue: "Doesn't belong: a gift isn't income to the person who receives it, so it comes off the return." },
+        { ref: "6", job: "Stock dividends", amount: 18, form: "1099-DIV, box 1a", fee: 18 }
       ] }
   ],
 
@@ -1469,27 +1484,31 @@ function renderProjects(){
   $("#wpGrid").innerHTML = S.projects.filter(function(p){return projFilter==="All"||p.tag===projFilter}).map(function(p){
     return '<article class="wp" id="'+paperId(p.ref)+'"><div class="wp-top"><div><p class="eyebrow">'+esc(p.tag)+'</p><h2>'+esc(p.title)+'</h2><p class="src">'+esc(p.source)+' · <span>'+esc(p.dates)+'</span></p></div><span class="wpref">'+esc(p.ref)+'</span></div>'+
       '<ul>'+p.facts.map(function(f){return '<li><span class="tick" aria-hidden="true">✓</span><span>'+esc(f)+'</span></li>'}).join("")+'</ul>'+
-      (p.practice?'<p class="try"><a href="#practice">Try a sample version</a></p>':'')+
+      (p.practice?'<p class="try"><a href="#practice" data-practice="'+esc(p.practice)+'">Try a sample version</a></p>':'')+
       (p.tools.length?'<div class="tools">'+p.tools.map(function(t){return "<span>"+esc(t)+"</span>"}).join("")+'</div>':'')+
       '<div class="prep"><span>Prepared by <i>S.H.</i></span><span>Source: '+sourceLink(p)+'</span></div></article>';
   }).join("");
 }
 $("#projFilters").addEventListener("click", function(e){ var c=e.target.closest(".chip"); if(!c) return; projFilter=c.dataset.tag; renderProjects(); });
-$("#wpGrid").addEventListener("click", function(e){ var b=e.target.closest("[data-doc]"); if(b) openDocument(+b.dataset.doc); });
+$("#wpGrid").addEventListener("click", function(e){ var b=e.target.closest("[data-doc]"); if(b) openDocument(+b.dataset.doc);
+  var s=e.target.closest("[data-practice]"); if(s) startRound(S.practice.findIndex(function(p){return p.id===s.dataset.practice}));
+});
 
 /* ---------- Practice reconciliation ---------- */
 var recon = {round:0, marks:{}, done:false};
-function dollars(n){ return "$"+n.toFixed(2); }
+function dollars(n){ return "$"+figures(n); }
 function figures(n){ return (n<0?"-":"")+Math.abs(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,","); }
 function reconAnswer(r){ return r.side || (r.issue ? "ex" : "ok"); }
 function reconScore(rows){ return rows.filter(function(r,i){return recon.marks[i]===reconAnswer(r)}).length; }
 function reconNote(r, hit){
   if(r.side) return (hit?"<strong>Right side.</strong> ":"<strong>Other side.</strong> ")+esc(r.why);
   if(r.issue) return (hit?"<strong>Good catch.</strong> ":"<strong>Missed.</strong> ")+esc(r.issue);
-  return (hit?"<strong>Correct.</strong> ":"<strong>No exception here.</strong> ")+"The date and the amount both agree.";
+  return (hit?"<strong>Correct.</strong> ":"<strong>No exception here.</strong> ")+esc(S.practice[recon.round].agree);
 }
 function reconCells(r){
   if(r.side) return '<div><span class="no">'+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum">'+dollars(Math.abs(r.amount))+'</span></div><div class="story">'+esc(r.story)+'</div>';
+  if("form" in r) return '<div><span class="no">Line '+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum">'+(r.amount ? dollars(r.amount) : "Left blank")+'</span></div>'+
+    (r.form ? '<div><span class="no">Form</span><b>'+esc(r.form)+'</b><span class="amt tnum"><span>'+dollars(r.fee)+'</span>'+(r.also?"<span>"+esc(r.also)+"</span>":"")+'</span></div>' : '<div class="none"><span class="no">Form</span><b>None in the folder</b></div>');
   return '<div><span class="no">Invoice '+esc(r.ref)+'</span><b>'+esc(r.job)+'</b><span class="amt tnum"><span>Billed '+esc(r.billed)+'</span><span>'+dollars(r.amount)+'</span></span></div>'+
     (r.served ? '<div><span class="no">Record '+esc(r.ref)+'</span><b>Served '+esc(r.served)+'</b><span class="amt tnum">Fee '+dollars(r.fee)+'</span></div>' : '<div class="none"><span class="no">Record '+esc(r.ref)+'</span><b>Nothing on file</b></div>');
 }
@@ -1529,8 +1548,8 @@ function drawReconTape(){
   } else {
     var sum = function(key){ return rows.reduce(function(n,r){return n+r[key]},0) };
     var gap = sum("amount")-sum("fee"), parts = rows.filter(function(r){return r.effect}), explained = parts.reduce(function(n,r){return n+r.amount-r.fee},0);
-    out = line("PER INVOICES", figures(sum("amount")))+line("PER SERVICE RECORDS", figures(-sum("fee")))+line("DIFFERENCE", figures(gap), "t-total")+
-      parts.map(function(r){ return line(r.effect+", "+r.ref, figures(r.fee-r.amount)) }).join("")+line("UNEXPLAINED", figures(gap-explained), "t-total");
+    out = line(round.tape[0], figures(sum("amount")))+line(round.tape[1], figures(-sum("fee")))+line("DIFFERENCE", figures(gap), "t-total")+
+      parts.map(function(r){ return line(r.effect+", "+("form" in r?"line ":"")+r.ref, figures(r.fee-r.amount)) }).join("")+line("UNEXPLAINED", figures(gap-explained), "t-total");
   }
   var right = reconScore(rows);
   tape.innerHTML = out+line("YOUR MARKS", right+" of "+rows.length+" correct")+'<span class="rubber">'+(right===rows.length?"TIED OUT":"REVIEW NOTES")+'</span>';
