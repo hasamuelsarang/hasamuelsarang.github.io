@@ -79,7 +79,7 @@ window.SITE = {
     { id: "cjps", org: "Central Jersey Process Service", role: "Process Service Coordinator Intern", status: "completed", place: "New Brunswick, NJ", dates: "Sep 2026 – Dec 2026", short: "Reconciled 1,000+ overdue invoices and built 20+ AI agents that staff still use.", doc: "invoice",
       bullets: [
         { text: "Reconciled 1,000+ overdue invoices in Stripe and Excel, helping the team cut a $100K+ outstanding balance in half", metric: "$100K+" },
-        { text: "Verified 200+ affidavits and built 20+ AI agents that staff still use to reconcile records, set up invoices, and flag errors", metric: "20+" } ] },
+        { text: "Proposed and built 20+ AI agents that staff still use to reconcile records, set up jobs and invoices, and flag discrepancies", metric: "20+" } ] },
     { id: "rgsa", org: "Rutgers Global Study Abroad", role: "Business Office Intern", status: "completed", place: "New Brunswick, NJ", dates: "Mar 2026 – Sep 2026", short: "Tracked $9M+ in study abroad program transactions.", doc: "requisition",
       bullets: [
         { text: "Tracked $9M+ in program transactions and reported income and expenses in Excel to the finance and budgeting team", metric: "$9M+" },
@@ -159,8 +159,8 @@ window.SITE = {
   projects: [
     { ref: "A-1", from: "cjps", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
       facts: ["Reconciled 1,000+ overdue invoices", "Helped the team cut a $100K+ outstanding balance in half"], tools: ["Stripe", "Excel"] },
-    { ref: "A-2", from: "cjps", tag: "Reconciliation", title: "AI agents and affidavit checks", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
-      facts: ["Built 20+ AI agents that staff still use to reconcile records, set up invoices, and flag errors", "Verified 200+ affidavits"], tools: ["ServeManager"], practice: "invoices" },
+    { ref: "A-2", from: "cjps", tag: "Reconciliation", title: "AI agents for records and invoices", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
+      facts: ["Proposed and built 20+ AI agents", "Staff still use them to reconcile records, set up jobs and invoices, and flag discrepancies"], tools: [], practice: "invoices" },
     { ref: "A-3", from: "rgsa", tag: "Reconciliation", title: "Study abroad transactions & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
       facts: ["Tracked $9M+ in program transactions", "Reported income and expenses in Excel to the finance and budgeting team", "Reconciled accounts for 90+ programs to support program budgeting"], tools: ["RU Marketplace", "Excel"] },
     { ref: "B-1", from: "nyu", tag: "Research", title: "Teen mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
@@ -257,12 +257,12 @@ window.SITE = {
     { key: "Excel", name: "Microsoft Excel", wp: "A-1", uses: "Reconciled overdue invoices and reported program income and expenses" },
     { key: "PowerPoint", uses: "Microsoft Office" },
     { key: "Word", uses: "Microsoft Office" },
-    { key: "Claude Code", uses: "AI coding tool" },
-    { key: "Grok Bot", uses: "AI agent configuration" },
     { key: "TaxSlayer Pro", wp: "C-1", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
     { key: "Stripe", wp: "A-1", uses: "Reconciled 1,000+ overdue invoices" },
+    { key: "Claude Code", uses: "AI coding tool" },
+    { key: "Grok Bot", uses: "AI agent configuration" },
     { key: "RU Marketplace", wp: "A-3", uses: "Tracked $9M+ in study abroad program transactions" },
-    { key: "ServeManager", wp: "A-2", uses: "Verified 200+ affidavits" }
+    { key: "ServeManager", uses: "Process service software" }
   ],
   certifications: [
     { name: "VITA/TCE Basic Certification", issuer: "Internal Revenue Service", date: "Feb 2026" },
@@ -1324,7 +1324,7 @@ function resumePages(){
     {title:"Ledger · Education", key:"resume", html:'<div class="nb"><h4>Education</h4><div class="entry"><b>'+esc(E.school)+'</b><span>'+esc(E.place)+'</span><ul><li>'+esc(E.degree)+', expected '+esc(E.expected)+'</li><li>Minor in '+esc(E.minor)+'</li><li>GPA '+esc(E.gpa)+'</li><li>'+esc(E.cpa)+'</li><li>Honors: '+S.honors.map(esc).join(", ")+'</li><li>Relevant coursework: '+S.coursework.map(function(c){return esc(c.name)+(c.when?" ("+esc(c.when)+")":"")}).join(", ")+'</li></ul></div></div>'+pdf},
     {title:"Ledger · Experience", key:"resume", html:'<div class="nb"><h4>Professional experience</h4>'+S.experience.map(function(x){return '<div class="entry"><b>'+esc(x.org)+'</b><span>'+esc(roleLabel(x))+' · '+esc(x.place)+' · '+esc(x.dates)+'</span>'+(x.bullets.length?'<ul>'+x.bullets.map(function(b){return "<li>"+esc(b.text)+"</li>"}).join("")+'</ul>':'')+'</div>'}).join("")+'</div>'+pdf},
     {title:"Ledger · Leadership", key:"resume", html:'<div class="nb"><h4>Leadership experience</h4>'+S.involvement.map(function(x){return '<div class="entry"><b>'+esc(x.org+(x.chapter?", "+x.chapter:""))+'</b><span>'+esc(x.role)+' · '+esc(x.dates)+'</span><ul>'+x.bullets.map(function(b){return "<li>"+esc(b)+"</li>"}).join("")+'</ul></div>'}).join("")+'</div>'+pdf},
-    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; activities</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+esc(S.interests)+'</li></ul></div></div>'+pdf}
+    {title:"Ledger · Skills", key:"resume", html:'<div class="nb"><h4>Skills &amp; activities</h4><div class="entry"><b>Skills</b><ul><li>'+S.skills.map(function(s){return esc(s.name||s.key)}).join(", ")+'</li></ul></div><div class="entry"><b>Certifications</b><ul>'+S.certifications.map(function(c){return "<li>"+esc(c.name)+"</li>"}).join("")+'</ul></div><div class="entry"><b>Languages</b><ul><li>'+S.languages.map(function(l){return esc(l.name)+" ("+esc(l.level)+")"}).join(", ")+'</li></ul></div><div class="entry"><b>Activities</b><ul><li>'+S.activities.map(esc).join(", ")+'</li></ul></div><div class="entry"><b>Interests</b><ul><li>'+esc(S.interests)+'</li></ul></div></div>'+pdf}
   ];
 }
 function disc(src, alt){ return '<span class="disc">'+(src ? '<img src="'+esc(src)+'" alt="'+esc(alt||"")+'" loading="lazy">' : '')+'</span>'; }
