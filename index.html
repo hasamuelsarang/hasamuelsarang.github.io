@@ -76,35 +76,35 @@ window.SITE = {
   experience: [
     { id: "pwc", org: "PwC", role: "Tax Intern", status: "incoming", place: "New York, NY", dates: "Summer 2028", short: "Joining the New York City Tax practice.", doc: "envelope",
       bullets: [] },
-    { id: "cjps", org: "Central Jersey Process Service", role: "Process Service Coordinator Intern", status: "completed", place: "New Brunswick, NJ", dates: "Sep 2026 – Dec 2026", short: "Reconciled 1,000+ overdue invoices and built AI agents to flag discrepancies.", doc: "invoice",
+    { id: "cjps", org: "Central Jersey Process Service", role: "Process Service Coordinator Intern", status: "completed", place: "New Brunswick, NJ", dates: "Sep 2026 – Dec 2026", short: "Reconciled 1,000+ overdue invoices and built 20+ AI agents.", doc: "invoice",
       bullets: [
-        { text: "Reconciled 1,000+ overdue invoices totaling $100K+ in Stripe, logging Zelle payments and check deposits in Excel", metric: "$100K+" },
-        { text: "Verified 200+ affidavits in ServeManager and built AI agents that flagged discrepancies between affidavits and invoices", metric: "200+" } ] },
-    { id: "rgsa", org: "Rutgers Global Study Abroad", role: "Business Office Intern", status: "completed", place: "New Brunswick, NJ", dates: "Mar 2026 – Sep 2026", short: "Processed financial records for 90+ programs.", doc: "requisition",
+        { text: "Reconciled 1,000+ overdue invoices in Stripe and Excel, helping the team cut a $100K+ outstanding balance in half", metric: "$100K+" },
+        { text: "Proposed and built 20+ AI agents to reconcile records, set up invoices, and flag errors while verifying 200+ affidavits", metric: "20+" } ] },
+    { id: "rgsa", org: "Rutgers Global Study Abroad", role: "Business Office Intern", status: "completed", place: "New Brunswick, NJ", dates: "Mar 2026 – Sep 2026", short: "Tracked $9M+ in study abroad program transactions.", doc: "requisition",
       bullets: [
-        { text: "Processed financial records for 90+ Rutgers study abroad programs, performing budgeting and account reconciliation", metric: "90+" },
-        { text: "Supported tracking and reporting of $9M+ in transactions using RU Marketplace purchase order and requisition data", metric: "$9M+" } ] },
-    { id: "nyu", org: "NYU GROW Research Group", role: "Research Assistant", status: "completed", place: "New York, NY (Remote)", dates: "Aug 2024 – Sep 2026", short: "Co-authored 2 studies on adolescent mental health.", doc: "workpaper",
+        { text: "Tracked $9M+ in program transactions and helped improve an Excel income and expense report for the finance team", metric: "$9M+" },
+        { text: "Processed financial records for 90+ Rutgers study abroad programs, reconciling accounts to support program budgeting", metric: "90+" } ] },
+    { id: "nyu", org: "NYU GROW Research Group", role: "Research Assistant", status: "completed", place: "New York, NY (Remote)", dates: "Aug 2024 – Sep 2026", short: "Contributed to 2 studies on teen mental health.", doc: "workpaper",
       bullets: [
-        { text: "Co-authored 2 research studies, one with an abstract accepted to University College London's 2026 CLS Conference", metric: "2" },
-        { text: "Analyzed data from 7,000+ adolescents to compare mental health outcomes across ethnicity, sex, and social support", metric: "7,000+" } ] }
+        { text: "Contributed to 2 studies and co-authored an abstract accepted to University College London's 2026 CLS Conference", metric: "2" },
+        { text: "Researched mental health data on 7,000+ teens in the UK Millennium Cohort Study by ethnicity, sex, and social support", metric: "7,000+" } ] }
   ],
 
   // Campus involvement. "object": rolodex, taxform, card, ticket, nametag. "highlight" prints on the front.
   involvement: [
-    { id: "pct", org: "Phi Chi Theta Professional Business Fraternity", chapter: "Alpha Omega Chapter", role: "Director of Corporate Partnerships", dates: "Dec 2026 – Present", object: "rolodex",
-      cards: [["Prospective partner firms", "10"], ["Career panel invitations", "5"]],
-      bullets: ["Manage outreach to 10 prospective partner firms and maintain a shared record of their recruiter and alumni contacts",
-                "Invite 5 employer representatives to speak on a spring career panel that will connect Rutgers students with recruiters"] },
     { id: "bap", org: "Beta Alpha Psi International Honor Society", chapter: "Theta Mu Chapter", role: "Community Service Director", dates: "Apr 2026 – Present", object: "taxform", highlight: "150+ returns reviewed",
-      bullets: ["Oversee 100+ volunteers providing free tax preparation in the IRS Volunteer Income Tax Assistance (VITA) program",
+      bullets: ["Oversee 8 committee members and 100+ volunteers for an IRS VITA program that prepared 450+ tax returns last season",
                 "Reviewed 150+ federal and state tax returns in TaxSlayer Pro as a committee member, earning a promotion to director"] },
+    { id: "pct", org: "Phi Chi Theta Professional Business Fraternity", chapter: "Alpha Omega Chapter", role: "Director of Corporate Partnerships", dates: "Dec 2026 – Present", object: "rolodex",
+      cards: [["Firms to contact", "250"], ["Career panel speakers", "10"]],
+      bullets: ["Prepare a 250-firm spring outreach campaign using the chapter's scholarship package to build corporate partnerships",
+                "Plan a 10-speaker career panel for spring 2027 that will connect Rutgers students with corporate recruiters and alumni"] },
     { id: "ascend", org: "Ascend Pan-Asian Leaders", chapter: "Rutgers New Brunswick Chapter", role: "Social Chair", dates: "Apr 2026 – Present", object: "card",
       bullets: ["Produced 50+ hygiene kits for nonprofit Elijah's Promise by running the chapter's largest collaborative social event",
-                "Engage 60+ active student members by organizing the chapter's networking and social events during the school year"] },
+                "Led 3 networking and social events that drew up to 60 attendees each, connecting students across the Rutgers chapter"] },
     { id: "ksa", org: "Rutgers University Korean Student Association", role: "Event Coordination Chair", dates: "Apr 2026 – Present", object: "ticket", highlight: "500+ attendees", ticket: "Admit one · Fall game show",
       bullets: ["Co-planned and emceed a 500+ attendee game show, the club's biggest fall event, in partnership with the startup Inyo",
-                "Raised $3K+ in club funds alongside the fundraising team by holding bake sales and selling tickets at multiple events"] }
+                "Raised $3K+ in club funds by running bake sales and selling tickets at multiple events alongside the fundraising team"] }
   ],
   activities: ["Rutgers Road to CPA", "Accounting Association", "Student Orientation Leader", "ENGin Ambassador and Mentor"],
 
@@ -158,17 +158,17 @@ window.SITE = {
   // "practice" is the id of the sample round to link to.
   projects: [
     { ref: "A-1", from: "cjps", tag: "Reconciliation", title: "Overdue invoice reconciliation", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
-      facts: ["Reconciled 1,000+ overdue invoices totaling $100K+", "Logged Zelle payments and check deposits"], tools: ["Stripe", "Excel"] },
-    { ref: "A-2", from: "cjps", tag: "Reconciliation", title: "Affidavit checks with AI agents", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
-      facts: ["Verified 200+ affidavits", "Built AI agents that flagged discrepancies between affidavits and invoices"], tools: ["ServeManager"], practice: "invoices" },
-    { ref: "A-3", from: "rgsa", tag: "Reconciliation", title: "Study abroad budgeting & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
-      facts: ["Processed financial records for 90+ study abroad programs", "Supported tracking and reporting of $9M+ in transactions", "Worked from purchase order and requisition data"], tools: ["RU Marketplace"] },
-    { ref: "B-1", from: "nyu", tag: "Research", title: "Adolescent mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
-      facts: ["Co-authored 2 research studies", "One abstract accepted to University College London's 2026 CLS Conference", "Compared outcomes for 7,000+ adolescents across ethnicity, sex, and social support"], tools: [] },
+      facts: ["Reconciled 1,000+ overdue invoices", "Helped the team cut a $100K+ outstanding balance in half"], tools: ["Stripe", "Excel"] },
+    { ref: "A-2", from: "cjps", tag: "Reconciliation", title: "AI agents and affidavit checks", source: "Central Jersey Process Service", dates: "Sep 2026 – Dec 2026",
+      facts: ["Proposed and built 20+ AI agents to reconcile records, set up invoices, and flag errors", "Verified 200+ affidavits"], tools: ["ServeManager"], practice: "invoices" },
+    { ref: "A-3", from: "rgsa", tag: "Reconciliation", title: "Study abroad transactions & reconciliation", source: "Rutgers Global Study Abroad", dates: "Mar 2026 – Sep 2026",
+      facts: ["Tracked $9M+ in program transactions", "Helped improve an Excel income and expense report for the finance team", "Reconciled accounts for 90+ programs to support program budgeting"], tools: ["RU Marketplace", "Excel"] },
+    { ref: "B-1", from: "nyu", tag: "Research", title: "Teen mental health research", source: "NYU GROW Research Group", dates: "Aug 2024 – Sep 2026",
+      facts: ["Contributed to 2 studies", "Co-authored an abstract accepted to University College London's 2026 CLS Conference", "Researched data on 7,000+ teens in the UK Millennium Cohort Study"], tools: [] },
     { ref: "C-1", from: "bap", tag: "Tax", title: "VITA free tax preparation", source: "Beta Alpha Psi", dates: "Apr 2026 – Present",
-      facts: ["Oversee 100+ volunteers providing free tax preparation", "Reviewed 150+ federal and state returns as a committee member", "Earned a promotion to director"], tools: ["TaxSlayer Pro"], practice: "return" },
+      facts: ["Oversee 8 committee members and 100+ volunteers", "The program prepared 450+ tax returns last season", "Reviewed 150+ federal and state returns as a committee member, earning a promotion to director"], tools: ["TaxSlayer Pro"], practice: "return" },
     { ref: "D-1", from: "pct", tag: "Leadership", title: "Corporate partnerships outreach", source: "Phi Chi Theta", dates: "Dec 2026 – Present",
-      facts: ["Manage outreach to 10 prospective partner firms", "Maintain a shared record of recruiter and alumni contacts", "Invite 5 employer representatives to a spring career panel"], tools: [] },
+      facts: ["Prepare a 250-firm spring outreach campaign", "Use the chapter's scholarship package to build corporate partnerships", "Plan a 10-speaker career panel for spring 2027"], tools: [] },
     { ref: "D-2", from: "ksa", tag: "Leadership", title: "KSA fall game show", source: "Rutgers University Korean Student Association", dates: "Nov 2026",
       facts: ["Co-planned and emceed a 500+ attendee show in partnership with the startup Inyo", "The club's biggest fall event"], tools: [] },
     { ref: "D-3", from: "ascend", tag: "Leadership", title: "Hygiene kits for Elijah's Promise", source: "Ascend Pan-Asian Leaders", dates: "Apr 2026 – Present",
@@ -254,14 +254,14 @@ window.SITE = {
   // Calculator keys on the Skills page. "uses" prints on the tape, "wp" is the working paper that supports it,
   // and "name" is the full name when the key is short.
   skills: [
-    { key: "Excel", name: "Microsoft Excel", wp: "A-1", uses: "Logged Zelle payments and check deposits against overdue invoices" },
+    { key: "Excel", name: "Microsoft Excel", wp: "A-1", uses: "Reconciled overdue invoices and helped improve an income and expense report" },
     { key: "PowerPoint", uses: "Microsoft Office" },
     { key: "Word", uses: "Microsoft Office" },
     { key: "Claude Code", uses: "AI coding tool" },
     { key: "Grok Bot", uses: "AI agent configuration" },
     { key: "TaxSlayer Pro", wp: "C-1", uses: "Reviewed 150+ federal and state tax returns (VITA)" },
-    { key: "Stripe", wp: "A-1", uses: "Reconciled 1,000+ overdue invoices totaling $100K+" },
-    { key: "RU Marketplace", wp: "A-3", uses: "Purchase order and requisition data behind $9M+ in transactions" },
+    { key: "Stripe", wp: "A-1", uses: "Reconciled 1,000+ overdue invoices" },
+    { key: "RU Marketplace", wp: "A-3", uses: "Tracked $9M+ in study abroad program transactions" },
     { key: "ServeManager", wp: "A-2", uses: "Verified 200+ affidavits" }
   ],
   certifications: [
@@ -273,7 +273,7 @@ window.SITE = {
     { name: "Excel: Advanced Formulas and Functions (2025)", issuer: "LinkedIn Learning", date: "Oct 21, 2026" },
     { name: "AI Fluency: Framework and foundations", issuer: "Anthropic", date: "Nov 2026" }
   ],
-  honors: ["Beta Alpha Psi Academic Excellence Award", "Beta Alpha Psi Meritorious Award", "Dean's List (All Semesters)"],
+  honors: ["Dean's Scholarship", "Beta Alpha Psi Academic Excellence Award", "Beta Alpha Psi Meritorious Award", "Dean's List (All Semesters)"],
   // "when" labels courses that haven't finished yet. Remove it once a course is complete.
   coursework: [
     { name: "Intermediate Accounting I" }, { name: "Intermediate Accounting II", when: "Spring 2027" },
@@ -1258,7 +1258,7 @@ function renderInvolvement(){
   var n = S.involvement.length, wide = [0,4,2][n%3];
   $("#invGrid").innerHTML = S.involvement.map(function(x,i){
     var front;
-    if(x.object==="rolodex") front = '<div class="fobj f-rolo"><div class="rolo"><b>Contact record</b>'+x.cards.map(function(c){return '<span>'+esc(c[0])+'<i>'+esc(c[1])+'</i></span>'}).join("")+'</div></div>';
+    if(x.object==="rolodex") front = '<div class="fobj f-rolo"><div class="rolo"><b>Spring 2027 plan</b>'+x.cards.map(function(c){return '<span>'+esc(c[0])+'<i>'+esc(c[1])+'</i></span>'}).join("")+'</div></div>';
     else if(x.object==="taxform") front = '<div class="fobj f-tax"><span class="eyebrow" style="color:var(--carbon)">Schedule VITA · Community service</span><div class="row"><b>1</b><span>'+esc(x.org)+'</span></div><div class="big">'+esc(x.highlight)+'</div><div class="sig">Reviewer signature<i>'+esc(S.name)+'</i></div></div>';
     else if(x.object==="card") front = '<div class="fobj f-card"><div class="bc"><span>'+esc(x.org)+'</span><div><b>'+esc(S.name)+'</b><span>'+esc(x.role)+'</span></div></div></div>';
     else if(x.object==="ticket") front = '<div class="fobj f-ticket"><div class="tk"><div class="main"><span>'+esc(x.ticket)+'</span><b>'+esc(x.highlight)+'</b><span>'+esc(x.role)+'</span></div><div class="stub">KSA · FALL 2026</div></div></div>';
